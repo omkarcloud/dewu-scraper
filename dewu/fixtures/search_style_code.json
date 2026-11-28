@@ -1,0 +1,916 @@
+{
+ "msg": "성공",
+ "serviceTimeStamp": 1795779890731,
+ "code": 200,
+ "data": {
+  "noResultsTitle": "CW2288-111 관련 내용을 찾을 수 없습니다.",
+  "noResultsTips": "맞춤법을 확인하거나 다른 검색어로 검색해 보세요.",
+  "acmResp": {
+   "deyiInfo": "{\"queryWord\":\"CW2288-111\",\"prepWord\":\"CW2288-111\",\"deyiWord\":\"cw2288-111\",\"language\":\"en\",\"isTruncated\":false,\"translator\":\"cache\",\"searchSource\":\"\"}",
+   "requestId": "673bbeca9d530ce0"
+  },
+  "searchTracer": {
+   "deyiInfo": "{\"queryWord\":\"CW2288-111\",\"prepWord\":\"CW2288-111\",\"deyiWord\":\"cw2288-111\",\"language\":\"en\",\"isTruncated\":false,\"translator\":\"cache\",\"searchSource\":\"\"}",
+   "trackingInfo": "{\"request\":{\"keywords\":\"CW2288-111\",\"scene\":1,\"brandIds\":[],\"categoryIds\":[],\"frontLevel3CategoryIds\":[],\"seriesIds\":[],\"fitIds\":[],\"sortType\":0,\"sortMode\":1}}",
+   "requestId": "673bbeca9d530ce0"
+  },
+  "aggTotal": 12,
+  "sortTabInfo": {
+   "tabSortMappings": [
+    {
+     "sortType": 0,
+     "tabText": "추천",
+     "sortModes": [
+      {
+       "sortMode": 1
+      }
+     ]
+    },
+    {
+     "sortType": 1,
+     "tabText": "인기 상품순",
+     "sortModes": [
+      {
+       "sortMode": 1
+      }
+     ]
+    },
+    {
+     "sortType": 4,
+     "tabText": "가격",
+     "sortModes": [
+      {
+       "tabText": "올림차순",
+       "sortMode": 0
+      },
+      {
+       "tabText": "내림차순",
+       "sortMode": 1
+      }
+     ]
+    },
+    {
+     "sortType": 3,
+     "tabText": "신상품순",
+     "sortModes": [
+      {
+       "sortMode": 1
+      }
+     ]
+    }
+   ],
+   "sortTitle": "필터",
+   "sortType": 0,
+   "sortMode": 1
+  },
+  "facetList": [
+   {
+    "module": "filter_have_price",
+    "name": "품절 상품 제외",
+    "defaultShow": true,
+    "type": 5,
+    "items": [
+     {
+      "name": "품절 상품 제외",
+      "count": 0,
+      "btnType": 1,
+      "value": "0"
+     }
+    ],
+    "nested": false,
+    "key": "filterHavePrice",
+    "unfold": true
+   },
+   {
+    "module": "fit_type",
+    "name": "성별",
+    "defaultShow": true,
+    "type": 2,
+    "items": [
+     {
+      "name": "남성",
+      "count": 18,
+      "btnType": 1,
+      "value": "2"
+     },
+     {
+      "name": "여성",
+      "count": 6,
+      "btnType": 1,
+      "value": "3"
+     }
+    ],
+    "nested": false,
+    "key": "fitIds",
+    "unfold": true
+   },
+   {
+    "module": "category",
+    "name": "카테고리",
+    "defaultShow": true,
+    "items": [],
+    "nested": true,
+    "nestedFacets": [
+     {
+      "module": "l3_category_group_by_l1_500000091",
+      "name": "스니커즈",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000091",
+      "items": [
+       {
+        "name": "전체",
+        "count": 0,
+        "btnType": 2,
+        "value": "500000091"
+       },
+       {
+        "name": "스케이트보드",
+        "count": 10,
+        "btnType": 1,
+        "value": "500000371"
+       },
+       {
+        "name": "라이프스타일",
+        "count": 2,
+        "btnType": 1,
+        "value": "500000373"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     }
+    ],
+    "key": "frontCategoryIds",
+    "unfold": true
+   },
+   {
+    "module": "price_range",
+    "name": "가격",
+    "defaultShow": true,
+    "type": 1,
+    "items": [
+     {
+      "name": "₩ 최저",
+      "count": 0,
+      "btnType": 1,
+      "value": ""
+     },
+     {
+      "name": "₩ 최고",
+      "count": 0,
+      "btnType": 1,
+      "value": ""
+     }
+    ],
+    "nested": false,
+    "key": "priceRange",
+    "unfold": true
+   }
+  ],
+  "pageNum": 2,
+  "facetPanel": [
+   {
+    "module": "filter_have_price",
+    "name": "품절 상품 제외",
+    "defaultShow": true,
+    "type": 5,
+    "items": [
+     {
+      "name": "품절 상품 제외",
+      "count": 0,
+      "btnType": 1,
+      "value": "0"
+     }
+    ],
+    "nested": false,
+    "key": "filterHavePrice",
+    "unfold": true
+   },
+   {
+    "module": "fit_type",
+    "name": "성별",
+    "defaultShow": true,
+    "type": 2,
+    "items": [
+     {
+      "name": "남성",
+      "count": 18,
+      "btnType": 1,
+      "value": "2"
+     },
+     {
+      "name": "여성",
+      "count": 6,
+      "btnType": 1,
+      "value": "3"
+     }
+    ],
+    "nested": false,
+    "key": "fitIds",
+    "unfold": true
+   },
+   {
+    "module": "category",
+    "name": "카테고리",
+    "defaultShow": true,
+    "items": [],
+    "nested": true,
+    "nestedFacets": [
+     {
+      "module": "l3_category_group_by_l1_500000091",
+      "name": "스니커즈",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000091",
+      "items": [
+       {
+        "name": "전체",
+        "count": 0,
+        "btnType": 2,
+        "value": "500000091"
+       },
+       {
+        "name": "스케이트보드",
+        "count": 10,
+        "btnType": 1,
+        "value": "500000371"
+       },
+       {
+        "name": "라이프스타일",
+        "count": 2,
+        "btnType": 1,
+        "value": "500000373"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     }
+    ],
+    "key": "frontCategoryIds",
+    "unfold": true
+   },
+   {
+    "module": "price_range",
+    "name": "가격",
+    "defaultShow": true,
+    "type": 1,
+    "items": [
+     {
+      "name": "₩ 최저",
+      "count": 0,
+      "btnType": 1,
+      "value": ""
+     },
+     {
+      "name": "₩ 최고",
+      "count": 0,
+      "btnType": 1,
+      "value": ""
+     }
+    ],
+    "nested": false,
+    "key": "priceRange",
+    "unfold": true
+   }
+  ],
+  "showFavoriteSwitch": true,
+  "facets": [
+   {
+    "name": "카테고리",
+    "type": 2,
+    "items": [
+     {
+      "name": "스케이트보드",
+      "count": 10,
+      "value": "500000371"
+     },
+     {
+      "name": "라이프스타일",
+      "count": 2,
+      "value": "500000373"
+     }
+    ],
+    "key": "frontCategoryIds",
+    "unfold": true
+   },
+   {
+    "name": "성별/연령",
+    "type": 2,
+    "items": [
+     {
+      "name": "남성",
+      "count": 18,
+      "value": "2"
+     },
+     {
+      "name": "여성",
+      "count": 6,
+      "value": "3"
+     }
+    ],
+    "key": "fitIds",
+    "unfold": true
+   },
+   {
+    "name": "가격",
+    "type": 1,
+    "items": [
+     {
+      "name": "0원",
+      "count": 0,
+      "value": "0"
+     },
+     {
+      "name": "661,672원",
+      "count": 0,
+      "value": "661672"
+     }
+    ],
+    "key": "priceRange",
+    "unfold": true
+   }
+  ],
+  "facetCountInfo": {
+   "hitsCount": 12,
+   "hitsCountText": "12",
+   "hitsMax": false,
+   "hitsCountDisplayText": "12개 상품 보기"
+  },
+  "total": 12,
+  "requestId": "673bbeca9d530ce0",
+  "spuList": [
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "거래 266만",
+    "level2CategoryName": "캐주얼화",
+    "salesTags": [],
+    "level1CategoryName": "신발",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "108,900원",
+     "money": {
+      "amount": "108900",
+      "minUnitVal": 108900,
+      "currency": "KRW"
+     },
+     "amountText": "108,900",
+     "sign": "+",
+     "absText": "108,900"
+    },
+    "language": "ko",
+    "acm": "1.srh.spuid_60672682.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_6-rid_673bbeca9d530ce0-lev_unknown-acn_2,4,6-osc_kr|trans|product-ts_1795779890472",
+    "favoriteStatus": 0,
+    "title": "나이키 에어 포스 1 스니커즈 남성용 소가죽 로우탑 07",
+    "categoryName": "스니커즈",
+    "articleNumber": "CW2288-111",
+    "currency": "KRW",
+    "skuId": 879447851,
+    "level1CategoryId": 29,
+    "brandName": "나이키",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260703/dc5a5e9bac6c49afa2c6a34f25747312.jpg",
+    "url": "/product/nike-air-force-1-low-07-triple-white-60672682",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60672682,
+    "sellDate": 1613318400000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "거래 451",
+    "level2CategoryName": "캐주얼화",
+    "salesTags": [],
+    "level1CategoryName": "신발",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "661,672원",
+     "money": {
+      "amount": "661672",
+      "minUnitVal": 661672,
+      "currency": "KRW"
+     },
+     "amountText": "661,672",
+     "sign": "+",
+     "absText": "661,672"
+    },
+    "language": "ko",
+    "acm": "1.srh.spuid_71368216.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_6-rid_673bbeca9d530ce0-lev_unknown-acn_2,6-osc_kr|trans|product-ts_1795779890472",
+    "favoriteStatus": 0,
+    "title": "트래비스 스캇 x 나이키 에어포스 1 유토피아 로우탑 스케이트보드 신발 남성 화이트",
+    "categoryName": "스니커즈",
+    "articleNumber": "CW2288-111 TS",
+    "currency": "KRW",
+    "skuId": 958694087,
+    "level1CategoryId": 29,
+    "brandName": "나이키",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251205/035d67ce8d794c5a8d6abab57e64d823.jpg",
+    "url": "/product/travis-scott-x-nike-air-force-1-utopia-71368216",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 71368216,
+    "sellDate": 1692028800000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "거래 88만",
+    "level2CategoryName": "캐주얼화",
+    "salesTags": [],
+    "level1CategoryName": "신발",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "118,800원",
+     "money": {
+      "amount": "118800",
+      "minUnitVal": 118800,
+      "currency": "KRW"
+     },
+     "amountText": "118,800",
+     "sign": "+",
+     "absText": "118,800"
+    },
+    "language": "ko",
+    "acm": "1.srh.spuid_60672685.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_4-rid_673bbeca9d530ce0-lev_unknown-acn_4-osc_kr|trans|product-ts_1795779890472",
+    "favoriteStatus": 0,
+    "title": "나이키 에어 포스 1 스니커즈 남성용 빈티지 소가죽 로우탑 07 블랙",
+    "categoryName": "스니커즈",
+    "articleNumber": "CW2288-001",
+    "currency": "KRW",
+    "skuId": 879447891,
+    "level1CategoryId": 29,
+    "brandName": "나이키",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260706/8785459d874a4a6d845eacd57c7fac73.jpg",
+    "url": "/product/nike-air-force-1-07-triple-black-60672685",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60672685,
+    "sellDate": 1506009600000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "거래 38만",
+    "level2CategoryName": "캐주얼화",
+    "salesTags": [],
+    "level1CategoryName": "신발",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "122,200원",
+     "money": {
+      "amount": "122200",
+      "minUnitVal": 122200,
+      "currency": "KRW"
+     },
+     "amountText": "122,200",
+     "sign": "+",
+     "absText": "122,200"
+    },
+    "language": "ko",
+    "acm": "1.srh.spuid_60685390.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_4-rid_673bbeca9d530ce0-lev_unknown-acn_4-osc_kr|trans|product-ts_1795779890472",
+    "favoriteStatus": 0,
+    "title": "나이키 에어포스 1 화이트와 블랙 미끄럼 방지 로우탑 스케이트보드 신발 남성 화이트 블랙",
+    "categoryName": "스니커즈",
+    "articleNumber": "CT2302-100",
+    "currency": "KRW",
+    "skuId": 879537291,
+    "level1CategoryId": 29,
+    "brandName": "나이키",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251205/bf3157cdcc47473a9d30289d673b47d7.jpg",
+    "url": "/product/nike-air-force-1-07-white-black-60685390",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60685390,
+    "sellDate": 1597420800000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "거래 109만",
+    "level2CategoryName": "캐주얼화",
+    "salesTags": [],
+    "level1CategoryName": "신발",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "110,000원",
+     "money": {
+      "amount": "110000",
+      "minUnitVal": 110000,
+      "currency": "KRW"
+     },
+     "amountText": "110,000",
+     "sign": "+",
+     "absText": "110,000"
+    },
+    "language": "ko",
+    "acm": "1.srh.spuid_60708879.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_4-rid_673bbeca9d530ce0-lev_unknown-acn_4-osc_kr|trans|product-ts_1795779890472",
+    "favoriteStatus": 0,
+    "title": "나이키 에어포스 1 3중 화이트 키높이 로우탑 스케이트보드 신발 여성 퓨어 화이트",
+    "categoryName": "스니커즈",
+    "articleNumber": "DD8959-100",
+    "currency": "KRW",
+    "skuId": 879698126,
+    "level1CategoryId": 29,
+    "brandName": "나이키",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251207/219f3b12b39142f599520867d7831e76.jpg",
+    "url": "/product/nike-women-s-air-force-1-07-triple-white-60708879",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60708879,
+    "sellDate": 1610726400000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "거래 22만",
+    "level2CategoryName": "캐주얼화",
+    "salesTags": [],
+    "level1CategoryName": "신발",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "81,000원",
+     "money": {
+      "amount": "81000",
+      "minUnitVal": 81000,
+      "currency": "KRW"
+     },
+     "amountText": "81,000",
+     "sign": "+",
+     "absText": "81,000"
+    },
+    "language": "ko",
+    "acm": "1.srh.spuid_631062667.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_4-rid_673bbeca9d530ce0-lev_unknown-acn_4-osc_kr|trans|product-ts_1795779890472",
+    "favoriteStatus": 0,
+    "title": "나이키 덩크 스니커즈 남성용 LOW RETRO 얇은 밑창 로우탑 화이트",
+    "categoryName": "스니커즈",
+    "articleNumber": "HF5441-105",
+    "currency": "KRW",
+    "skuId": 2349344562,
+    "level1CategoryId": 29,
+    "brandName": "나이키",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251205/d3d8d591b1c84d89a8cf9fb036468c92.jpg",
+    "url": "/product/nike-dunk-low-white-light-smoke-grey-631062667",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 631062667,
+    "sellDate": 1734537600000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "거래 3.1만",
+    "level2CategoryName": "캐주얼화",
+    "salesTags": [],
+    "level1CategoryName": "신발",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "65,740원",
+     "money": {
+      "amount": "65740",
+      "minUnitVal": 65740,
+      "currency": "KRW"
+     },
+     "amountText": "65,740",
+     "sign": "+",
+     "absText": "65,740"
+    },
+    "language": "ko",
+    "acm": "1.srh.spuid_60888426.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_4-rid_673bbeca9d530ce0-lev_unknown-acn_4-osc_kr|trans|product-ts_1795779890472",
+    "favoriteStatus": 0,
+    "title": "나이키 에어 줌 스피리돈 케이지 2 로우탑 캐주얼화 남성 실버",
+    "categoryName": "캐주얼화",
+    "articleNumber": "CJ1288-001",
+    "currency": "KRW",
+    "skuId": 881092712,
+    "level1CategoryId": 29,
+    "brandName": "나이키",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251211/a5449fa10b454fd18c2bdb0dda62bc12.jpg",
+    "url": "/product/nike-zoom-spiridon-caged-2-metallic-silver-60888426",
+    "displayRecommendLabels": [],
+    "contentCategory": 1001189,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60888426,
+    "sellDate": 1580486400000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1001189,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "거래 24만",
+    "level2CategoryName": "캐주얼화",
+    "salesTags": [],
+    "level1CategoryName": "신발",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "91,300원",
+     "money": {
+      "amount": "91300",
+      "minUnitVal": 91300,
+      "currency": "KRW"
+     },
+     "amountText": "91,300",
+     "sign": "+",
+     "absText": "91,300"
+    },
+    "language": "ko",
+    "acm": "1.srh.spuid_64690574.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_4-rid_673bbeca9d530ce0-lev_unknown-acn_4-osc_kr|trans|product-ts_1795779890472",
+    "favoriteStatus": 0,
+    "title": "나이키 덩크 스니커즈 여성용 합성가죽 로우탑 Surfaces In Brown And Sail 초콜릿",
+    "categoryName": "스니커즈",
+    "articleNumber": "DD1503-124",
+    "currency": "KRW",
+    "skuId": 905927052,
+    "level1CategoryId": 29,
+    "brandName": "나이키",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251206/6c8447a89bc24797a6429732cc71ab5d.jpg",
+    "url": "/product/nike-dunk-low-cacao-wow-women-s-64690574",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 64690574,
+    "sellDate": 1690473600000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "거래 13만",
+    "level2CategoryName": "캐주얼화",
+    "salesTags": [],
+    "level1CategoryName": "신발",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "131,990원",
+     "money": {
+      "amount": "131990",
+      "minUnitVal": 131990,
+      "currency": "KRW"
+     },
+     "amountText": "131,990",
+     "sign": "+",
+     "absText": "131,990"
+    },
+    "language": "ko",
+    "acm": "1.srh.spuid_577369769.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_4-rid_673bbeca9d530ce0-lev_unknown-acn_4-osc_kr|trans|product-ts_1795779890472",
+    "favoriteStatus": 0,
+    "title": "나이키 에어포스 1 소가죽 로우탑 스케이트보드 신발 여성 위트",
+    "categoryName": "스니커즈",
+    "articleNumber": "FZ7372-200",
+    "currency": "KRW",
+    "skuId": 1512362788,
+    "level1CategoryId": 29,
+    "brandName": "나이키",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251205/c823995516694029b38e18d6d9d6556a.jpg",
+    "url": "/product/nike-air-force-1-flax-wheat-women-s-577369769",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 577369769,
+    "sellDate": 1699977600000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "거래 114만",
+    "level2CategoryName": "캐주얼화",
+    "salesTags": [],
+    "level1CategoryName": "신발",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "130,900원",
+     "money": {
+      "amount": "130900",
+      "minUnitVal": 130900,
+      "currency": "KRW"
+     },
+     "amountText": "130,900",
+     "sign": "+",
+     "absText": "130,900"
+    },
+    "language": "ko",
+    "acm": "1.srh.spuid_60988270.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_4-rid_673bbeca9d530ce0-lev_unknown-acn_4-osc_kr|trans|product-ts_1795779890472",
+    "favoriteStatus": 0,
+    "title": "나이키 나이키 에어포스 1 07 LV8 Workboot 무광 가죽 미끄럼방지, 내마모성, 가벼움, 통기성 좋은 로우탑 스케이트보드 신발 남성 위트",
+    "categoryName": "스니커즈",
+    "articleNumber": "CJ9179-200",
+    "currency": "KRW",
+    "skuId": 881975701,
+    "level1CategoryId": 29,
+    "brandName": "나이키",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251205/cce47a111e60409ba6e4c1b4ebf0c1d1.jpg",
+    "url": "/product/nike-air-force-1-low-flax-wheat-60988270",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60988270,
+    "sellDate": 1571068800000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "거래 239만",
+    "level2CategoryName": "캐주얼화",
+    "salesTags": [],
+    "level1CategoryName": "신발",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "77,000원",
+     "money": {
+      "amount": "77000",
+      "minUnitVal": 77000,
+      "currency": "KRW"
+     },
+     "amountText": "77,000",
+     "sign": "+",
+     "absText": "77,000"
+    },
+    "language": "ko",
+    "acm": "1.srh.spuid_61055134.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_4-rid_673bbeca9d530ce0-lev_unknown-acn_4-osc_kr|trans|product-ts_1795779890472",
+    "favoriteStatus": 0,
+    "title": "나이키 에어 모나크 4 청키 스니커즈 남성용 분할 소가죽 직물 합성가죽 로우탑 블루 화이트 White Navy",
+    "categoryName": "청키 스니커즈",
+    "articleNumber": "415445-102",
+    "currency": "KRW",
+    "skuId": 882609157,
+    "level1CategoryId": 29,
+    "brandName": "나이키",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251209/82dfe339d5ab4ecda1717de90ba89335.jpg",
+    "url": "/product/nike-air-monarch-iv-white-navy-61055134",
+    "displayRecommendLabels": [],
+    "contentCategory": 36,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 61055134,
+    "sellDate": 1514736000000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 36,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "거래 114",
+    "level2CategoryName": "캐주얼화",
+    "salesTags": [],
+    "level1CategoryName": "신발",
+    "language": "ko",
+    "acm": "1.srh.spuid_8300217097623747.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_6-rid_673bbeca9d530ce0-lev_unknown-acn_2,6-osc_kr|trans|product-ts_1795779890472",
+    "favoriteStatus": 0,
+    "title": "나이키 소가죽 쿠셔닝, 통기성, 좋은 지지력 로우탑 스케이트보드 신발 남성 퓨어 화이트",
+    "categoryName": "스니커즈",
+    "articleNumber": "CW2288-111-全新微瑕",
+    "currency": "KRW",
+    "level1CategoryId": 29,
+    "brandName": "나이키",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260924/b3612f4bd0b0449bb2578444f76984a8.png",
+    "url": "/product/nike-cow-leather-cushioning-breathable-support-low-top-skateboard-shoes-men-s-pure-white-8300217097623747",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300217097623747,
+    "sellDate": 1613318400000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   }
+  ],
+  "searchAcmResp": "{\"searchExperienceOptimizeExpValue\":\"1\"}",
+  "aggTotalText": "12",
+  "notFirstSearchNoResult": "결과가 없습니다. 다른 상품을 확인해 보세요!",
+  "filterTagList": [],
+  "fallBackSpuListTitle": "추천"
+ },
+ "status": 200
+}

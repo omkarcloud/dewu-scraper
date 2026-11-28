@@ -1,0 +1,1003 @@
+{
+ "msg": "Successful",
+ "serviceTimeStamp": 1795779448811,
+ "code": 200,
+ "data": {
+  "total": 22,
+  "pages": 2,
+  "contents": [
+   {
+    "images": [],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233755_3",
+    "publishDate": "Aug 12, 2025",
+    "bodyParamList": [],
+    "likeCount": 0,
+    "userName": "X***e",
+    "userId": 348013010,
+    "tagList": [
+     {
+      "tagId": 2036,
+      "tagName": "착용감"
+     },
+     {
+      "tagId": 2194,
+      "tagName": "스타일"
+     }
+    ],
+    "score": "5.0",
+    "originType": 3,
+    "reviewData": [
+     "편안함은 그저 그래요. 아무래도 가죽이라서 어느 정도 길들여야 할 것 같아요. 디자인은 정말 클래식하고 예뻐요!"
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 270",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/8fc92cf7-2d17-0f2e-d4ae-1402b67811e6-160-160.png",
+    "firstLetter": "X",
+    "categoryId": 38,
+    "trackingId": "348013010"
+   },
+   {
+    "images": [
+     {
+      "imageUrl": "https://image-cdn.poizon.com/app/2025/community/1541012370_byte1029520byte_595d003ffa76119c80e27ed26f1c68ae_iOS_w1080h1574.jpg",
+      "width": 1080,
+      "mediaType": 1,
+      "height": 1574
+     },
+     {
+      "imageUrl": "https://image-cdn.poizon.com/app/2025/community/1541012370_byte1070330byte_365808724ec67e2eca85f56b9da5f7c8_iOS_w1080h1751.jpg",
+      "width": 1080,
+      "mediaType": 1,
+      "height": 1751
+     }
+    ],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233756_3",
+    "publishDate": "Aug 12, 2025",
+    "bodyParamList": [],
+    "likeCount": 0,
+    "userName": "B***r",
+    "userId": 348006671,
+    "tagList": [
+     {
+      "tagId": 2082,
+      "tagName": "가성비"
+     },
+     {
+      "tagId": 2132,
+      "tagName": "제작 품질"
+     },
+     {
+      "tagId": 2194,
+      "tagName": "스타일"
+     },
+     {
+      "tagId": 2298,
+      "tagName": "사이즈"
+     }
+    ],
+    "score": "5.0",
+    "originType": 3,
+    "reviewData": [
+     "정품이고, 신발이 정말 잘 어울려요. 가격도 저렴하고, 강력 추천해요! 마감도 아주 정교해서 이 신발이 정말 마음에 들어요. 사이즈도 정확하고, 신었을 때 정말 잘 맞아요!"
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 260",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/efb16cdc-d30b-0e59-7288-c47f10d684c4-160-160.png",
+    "firstLetter": "B",
+    "categoryId": 38,
+    "trackingId": "348006671"
+   },
+   {
+    "images": [
+     {
+      "imageUrl": "https://image-cdn.poizon.com/app/2025/community/189250283_modelPGT-AN00model_byte1066692byte_9b87e42753a2d2decf0b71dc4465da7b_1754971213929_du_android_w1536_h1920.webp",
+      "width": 1536,
+      "mediaType": 1,
+      "height": 1920
+     },
+     {
+      "imageUrl": "https://image-cdn.poizon.com/app/2025/community/189250283_modelPGT-AN00model_byte1221910byte_3ec1ceeac79aef7a37c78ae7ca0813e7_1754971213929_du_android_w1536_h1920.webp",
+      "width": 1536,
+      "mediaType": 1,
+      "height": 1920
+     }
+    ],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233757_3",
+    "publishDate": "Aug 12, 2025",
+    "bodyParamList": [],
+    "likeCount": 0,
+    "userName": "M***r",
+    "userId": 347977199,
+    "tagList": [
+     {
+      "tagId": 2194,
+      "tagName": "스타일"
+     }
+    ],
+    "score": "5.0",
+    "originType": 3,
+    "reviewData": [
+     "신발이 편하고 어울려요. 역시 클래식한 디자인답네요. 나이키 신발을 자주 신는데, 정말 마음에 들어요."
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 270",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/c61b9726-2d11-7ae2-8510-8f9b059e0b22-160-160.png",
+    "firstLetter": "M",
+    "categoryId": 38,
+    "trackingId": "347977199"
+   },
+   {
+    "images": [],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233758_3",
+    "publishDate": "Aug 12, 2025",
+    "bodyParamList": [],
+    "likeCount": 0,
+    "userName": "P***6",
+    "userId": 347966907,
+    "tagList": [
+     {
+      "tagId": 2024,
+      "tagName": "디자인"
+     },
+     {
+      "tagId": 2036,
+      "tagName": "착용감"
+     },
+     {
+      "tagId": 2064,
+      "tagName": "소재"
+     }
+    ],
+    "score": "5.0",
+    "originType": 3,
+    "reviewData": [
+     "POIZON에서 구매하면 정말 안심돼요. 앞으로도 또 구매할 거예요. 착용감 좋고, 디자인 예쁘고, 소재도 좋아요. 정품이에요."
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 245",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/19bc58a7-0868-8a91-9da8-dd683575ab17-160-160.png",
+    "firstLetter": "P",
+    "categoryId": 38,
+    "trackingId": "347966907"
+   },
+   {
+    "images": [],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233759_3",
+    "publishDate": "Aug 12, 2025",
+    "bodyParamList": [
+     {
+      "optionContent": "280mm",
+      "isJumpSpuFlag": false,
+      "questionName": "Foot Length"
+     }
+    ],
+    "likeCount": 0,
+    "userName": "D***5",
+    "userId": 347923235,
+    "tagList": [
+     {
+      "tagId": 2036,
+      "tagName": "착용감"
+     }
+    ],
+    "score": "5.0",
+    "originType": 3,
+    "reviewData": [
+     "편하고 자주 입게 돼요."
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 275",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/c35055d5-b825-c289-28b7-4dff0ceb3382-160-160.png",
+    "firstLetter": "D",
+    "categoryId": 38,
+    "trackingId": "347923235"
+   },
+   {
+    "images": [
+     {
+      "imageUrl": "https://image-cdn.poizon.com/app/2025/community/1871513161_modelV2285Amodel_byte216008byte_be7936e5eabb1c47354b218bd85f25a0_1754956758601_du_android_w1080_h1440.webp",
+      "width": 1080,
+      "mediaType": 1,
+      "height": 1440
+     },
+     {
+      "imageUrl": "https://image-cdn.poizon.com/app/2025/community/1871513161_modelV2285Amodel_byte267786byte_40c4ebcaca2be3b1970e66c57d61dcf4_1754956758601_du_android_w1080_h1440.webp",
+      "width": 1080,
+      "mediaType": 1,
+      "height": 1440
+     }
+    ],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233760_3",
+    "publishDate": "Aug 12, 2025",
+    "bodyParamList": [],
+    "likeCount": 0,
+    "userName": "L***a",
+    "userId": 347919601,
+    "tagList": [
+     {
+      "tagId": 2194,
+      "tagName": "스타일"
+     }
+    ],
+    "score": "5.0",
+    "originType": 3,
+    "reviewData": [
+     "예뻐요, 어울리다, 그리고 착용감이 비교적 좋아요."
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 270",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/090ce24c-d823-39d5-a53f-e0200eb6c1bf-160-160.png",
+    "firstLetter": "L",
+    "categoryId": 38,
+    "trackingId": "347919601"
+   },
+   {
+    "images": [],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233761_3",
+    "publishDate": "Aug 11, 2025",
+    "bodyParamList": [],
+    "likeCount": 0,
+    "userName": "C***6",
+    "userId": 347892871,
+    "tagList": [
+     {
+      "tagId": 2024,
+      "tagName": "디자인"
+     },
+     {
+      "tagId": 2036,
+      "tagName": "착용감"
+     },
+     {
+      "tagId": 2132,
+      "tagName": "제작 품질"
+     }
+    ],
+    "score": "5.0",
+    "originType": 3,
+    "reviewData": [
+     "특히 예쁘고, 기대 이상이에요. 착화감도 좋고, 마감도 정교해요."
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 265",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/04c001a6-7369-7088-06c6-366e351a54e5-160-160.png",
+    "firstLetter": "C",
+    "categoryId": 38,
+    "trackingId": "347892871"
+   },
+   {
+    "images": [],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233762_3",
+    "publishDate": "Aug 11, 2025",
+    "bodyParamList": [
+     {
+      "optionContent": "262mm",
+      "isJumpSpuFlag": false,
+      "questionName": "Foot Length"
+     }
+    ],
+    "likeCount": 0,
+    "userName": "X***Q",
+    "userId": 347824823,
+    "tagList": [
+     {
+      "tagId": 2194,
+      "tagName": "스타일"
+     }
+    ],
+    "score": "5.0",
+    "originType": 3,
+    "reviewData": [
+     "조금 딱딱한 감이 있지만, 외모가 정말 뛰어나고 잘 어울려요. 굉장히 젊고 활기찬 느낌이라 정말 마음에 들어요."
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 270",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/a34a9a06-2ac1-9fd7-910e-f0e7a8d9e932-160-160.png",
+    "firstLetter": "X",
+    "categoryId": 38,
+    "trackingId": "347824823"
+   },
+   {
+    "images": [],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233763_3",
+    "publishDate": "Aug 10, 2025",
+    "bodyParamList": [],
+    "likeCount": 0,
+    "userName": "W***a",
+    "userId": 347490823,
+    "tagList": [
+     {
+      "tagId": 2117,
+      "tagName": "코디 활용도"
+     }
+    ],
+    "score": "5.0",
+    "originType": 3,
+    "reviewData": [
+     "너무 잘 어울려요!"
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 265",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/2e8e5355-70ae-8c89-8cf2-885c177483e4-160-160.png",
+    "firstLetter": "W",
+    "categoryId": 38,
+    "trackingId": "347490823"
+   },
+   {
+    "images": [],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233764_3",
+    "publishDate": "Aug 10, 2025",
+    "bodyParamList": [],
+    "likeCount": 0,
+    "userName": "D***5",
+    "userId": 347468670,
+    "tagList": [],
+    "score": "5.0",
+    "originType": 3,
+    "reviewData": [
+     "예뻐요"
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 270",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/01c36785-7c30-01b7-8938-e19c2a70f8fb-160-160.png",
+    "firstLetter": "D",
+    "categoryId": 38,
+    "trackingId": "347468670"
+   },
+   {
+    "images": [
+     {
+      "imageUrl": "https://image-cdn.poizon.com/app/2025/community/1741107845_byte1994369byte_1f08a90377b096c232705670833437be_iOS_w1440h1920.jpg",
+      "width": 1440,
+      "mediaType": 1,
+      "height": 1920
+     },
+     {
+      "imageUrl": "https://image-cdn.poizon.com/app/2025/community/1741107845_byte2208630byte_50bc414a18ddba566430323f6f1c0de8_iOS_w1440h1920.jpg",
+      "width": 1440,
+      "mediaType": 1,
+      "height": 1920
+     }
+    ],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233765_3",
+    "publishDate": "Aug 10, 2025",
+    "bodyParamList": [],
+    "likeCount": 0,
+    "userName": "I***o",
+    "userId": 347225340,
+    "tagList": [
+     {
+      "tagId": 2082,
+      "tagName": "가성비"
+     }
+    ],
+    "score": "5.0",
+    "originType": 3,
+    "reviewData": [
+     "예쁘고 질리지 않아요. 가성비도 좋고 캐주얼하게 입기에도 적합해요. 나들이 갈 때도 좋아요."
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 265",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/8fc92cf7-2d17-0f2e-d4ae-1402b67811e6-160-160.png",
+    "firstLetter": "I",
+    "categoryId": 38,
+    "trackingId": "347225340"
+   },
+   {
+    "images": [],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233766_3",
+    "publishDate": "Aug 10, 2025",
+    "bodyParamList": [],
+    "likeCount": 0,
+    "userName": "A***2",
+    "userId": 347219217,
+    "tagList": [
+     {
+      "tagId": 2194,
+      "tagName": "스타일"
+     }
+    ],
+    "score": "5.0",
+    "originType": 3,
+    "reviewData": [
+     "예뻐요"
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 255",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/87dcd31e-e7ed-61e1-4fee-1a26b2ea78c9-160-160.png",
+    "firstLetter": "A",
+    "categoryId": 38,
+    "trackingId": "347219217"
+   },
+   {
+    "images": [],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233767_3",
+    "publishDate": "Aug 09, 2025",
+    "bodyParamList": [
+     {
+      "optionContent": "242mm",
+      "isJumpSpuFlag": false,
+      "questionName": "Foot Length"
+     }
+    ],
+    "likeCount": 0,
+    "userName": "T***9",
+    "userId": 347201580,
+    "tagList": [
+     {
+      "tagId": 2925,
+      "tagName": "신발 무게"
+     }
+    ],
+    "score": "5.0",
+    "originType": 3,
+    "reviewData": [
+     "전에 샀던 에어 포스 1이랑 똑같이 묵직해서 굉장히 안심되는 느낌이에요. 하하하. 품질 관리도 괜찮은 편이고 큰 하자는 없어요."
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 270",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/d1236e6e-361a-2d45-ef0d-6ed34332365d-160-160.png",
+    "firstLetter": "T",
+    "categoryId": 38,
+    "trackingId": "347201580"
+   },
+   {
+    "images": [
+     {
+      "imageUrl": "https://image-cdn.poizon.com/app/2025/community/70373997_byte1587486byte_20dda4556c58fb3e406f320922b7839a_iOS_w1080h1440.jpg",
+      "width": 1080,
+      "mediaType": 1,
+      "height": 1440
+     },
+     {
+      "imageUrl": "https://image-cdn.poizon.com/app/2025/community/70373997_byte1638683byte_09022ab2a105c14c3c08f730d97409d6_iOS_w1080h1440.jpg",
+      "width": 1080,
+      "mediaType": 1,
+      "height": 1440
+     }
+    ],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233768_3",
+    "publishDate": "Aug 09, 2025",
+    "bodyParamList": [
+     {
+      "optionContent": "260mm",
+      "isJumpSpuFlag": false,
+      "questionName": "Foot Length"
+     }
+    ],
+    "likeCount": 0,
+    "userName": "Y***j",
+    "userId": 347193170,
+    "tagList": [
+     {
+      "tagId": 2024,
+      "tagName": "디자인"
+     },
+     {
+      "tagId": 2117,
+      "tagName": "코디 활용도"
+     },
+     {
+      "tagId": 2219,
+      "tagName": "오염 내구성"
+     },
+     {
+      "tagId": 2936,
+      "tagName": "신발 소프트니스"
+     }
+    ],
+    "score": "5.0",
+    "originType": 3,
+    "reviewData": [
+     "신발 외관이 훌륭하고, 갑피가 부드럽고 통기성이 좋아요. 처음 신을 때는 약간 딱딱한 느낌이 있었지만, 조금 신다 보니 괜찮아졌어요. 바지와도 잘 어울리고, 화이트 색상이라 쉽게 더러워질 수 있다는 점만 빼면 전체적으로 매우 만족스러워요!"
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 255",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/16070279-8746-c09f-321a-df3d47894822-160-160.png",
+    "firstLetter": "Y",
+    "categoryId": 38,
+    "trackingId": "347193170"
+   },
+   {
+    "images": [
+     {
+      "imageUrl": "https://image-cdn.poizon.com/app/2025/community/1925231925_model22041216Cmodel_byte468322byte_3a6075445ce43d9ec1d515acb3a52518_du_android_w1080_h1920.webp",
+      "width": 1080,
+      "mediaType": 1,
+      "height": 1920
+     }
+    ],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233769_3",
+    "publishDate": "Aug 09, 2025",
+    "bodyParamList": [],
+    "likeCount": 0,
+    "userName": "X***l",
+    "userId": 347170712,
+    "tagList": [
+     {
+      "tagId": 2194,
+      "tagName": "스타일"
+     },
+     {
+      "tagId": 2298,
+      "tagName": "사이즈"
+     }
+    ],
+    "score": "4.0",
+    "originType": 3,
+    "reviewData": [
+     "사이즈가 딱 맞아요. 저는 평소 신발 사이즈보다 반 사이즈 작게 구매했어요. 에어 포스 1과 정말 잘 어울리고, 질리지 않는 디자인이에요. 다만 처음 착용감이 조금 딱딱한데, 신다 보면 착화감이 더 좋아질 것 같아요. 이 신발 정말 마음에 들어요👍🏻👍🏻"
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 255",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/406d577f-7616-5888-8afe-044842389877-160-160.png",
+    "firstLetter": "X",
+    "categoryId": 38,
+    "trackingId": "347170712"
+   },
+   {
+    "images": [],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233991_3",
+    "publishDate": "Aug 09, 2025",
+    "bodyParamList": [],
+    "likeCount": 0,
+    "userName": "L***n",
+    "userId": 347111295,
+    "tagList": [
+     {
+      "tagId": 2936,
+      "tagName": "신발 소프트니스"
+     }
+    ],
+    "score": "4.0",
+    "originType": 3,
+    "reviewData": [
+     "막 사온 신발 밑창이 조금 딱딱해요. 그 외에는 다 괜찮아요."
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 270",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/c61b9726-2d11-7ae2-8510-8f9b059e0b22-160-160.png",
+    "firstLetter": "L",
+    "categoryId": 38,
+    "trackingId": "347111295"
+   },
+   {
+    "images": [
+     {
+      "imageUrl": "https://image-cdn.poizon.com/app/2025/community/79010210_byte1887120byte_4bbf3f5298d143559577891d1acf9f00_iOS_w1440h1920.jpg",
+      "width": 1440,
+      "mediaType": 1,
+      "height": 1920
+     }
+    ],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233992_3",
+    "publishDate": "Aug 09, 2025",
+    "bodyParamList": [
+     {
+      "optionContent": "270mm",
+      "isJumpSpuFlag": false,
+      "questionName": "Foot Length"
+     }
+    ],
+    "likeCount": 0,
+    "userName": "H***_",
+    "userId": 346997736,
+    "tagList": [
+     {
+      "tagId": 2117,
+      "tagName": "코디 활용도"
+     },
+     {
+      "tagId": 2532,
+      "tagName": "미끄럼 방지"
+     }
+    ],
+    "score": "4.0",
+    "originType": 3,
+    "reviewData": [
+     "여전히 잘 어울려요. 착용감이 약간 헐렁하고, 미끄럼 방지도 돼요. 구매 추천해요, 어떤 바지와도 잘 어울려요."
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 280",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/8fc92cf7-2d17-0f2e-d4ae-1402b67811e6-160-160.png",
+    "firstLetter": "H",
+    "categoryId": 38,
+    "trackingId": "346997736"
+   },
+   {
+    "images": [],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233993_3",
+    "publishDate": "Aug 09, 2025",
+    "bodyParamList": [],
+    "likeCount": 0,
+    "userName": "X***u",
+    "userId": 346984710,
+    "tagList": [
+     {
+      "tagId": 2117,
+      "tagName": "코디 활용도"
+     }
+    ],
+    "score": "5.0",
+    "originType": 3,
+    "reviewData": [
+     "조금 더 작게 선택해도 괜찮은데 정말 잘 어울려요. 질리지도 않고, 좋아하는 사람들은 다 알 거예요. 계속 재구매하게 돼요."
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 265",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/8fc92cf7-2d17-0f2e-d4ae-1402b67811e6-160-160.png",
+    "firstLetter": "X",
+    "categoryId": 38,
+    "trackingId": "346984710"
+   },
+   {
+    "images": [
+     {
+      "imageUrl": "https://image-cdn.poizon.com/app/2025/community/2299206049_byte1786367byte_0d9a0ce652beb605cdbcd3e6d77de842_iOS_w1080h1440.jpg",
+      "width": 1080,
+      "mediaType": 1,
+      "height": 1440
+     }
+    ],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233994_3",
+    "publishDate": "Aug 09, 2025",
+    "bodyParamList": [],
+    "likeCount": 0,
+    "userName": "D***5",
+    "userId": 346975411,
+    "tagList": [
+     {
+      "tagId": 2194,
+      "tagName": "스타일"
+     }
+    ],
+    "score": "5.0",
+    "originType": 3,
+    "reviewData": [
+     "클래식 아니면 클래식이에요!"
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 275",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/090ce24c-d823-39d5-a53f-e0200eb6c1bf-160-160.png",
+    "firstLetter": "D",
+    "categoryId": 38,
+    "trackingId": "346975411"
+   },
+   {
+    "images": [
+     {
+      "imageUrl": "https://image-cdn.poizon.com/app/2025/community/1672051738_byte1734502byte_c3d92f1cdd6740d5fc36db46f4987341_iOS_w1440h1920.jpg",
+      "width": 1440,
+      "mediaType": 1,
+      "height": 1920
+     },
+     {
+      "imageUrl": "https://image-cdn.poizon.com/app/2025/community/1672051738_byte2060004byte_35a18f4af24c500b1ee035a029e0c7ea_iOS_w1440h1920.jpg",
+      "width": 1440,
+      "mediaType": 1,
+      "height": 1920
+     }
+    ],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233995_3",
+    "publishDate": "Aug 09, 2025",
+    "bodyParamList": [
+     {
+      "optionContent": "270mm",
+      "isJumpSpuFlag": false,
+      "questionName": "Foot Length"
+     }
+    ],
+    "likeCount": 0,
+    "userName": "D***m",
+    "userId": 346938800,
+    "tagList": [
+     {
+      "tagId": 2082,
+      "tagName": "가성비"
+     }
+    ],
+    "score": "5.0",
+    "originType": 3,
+    "reviewData": [
+     "계속 재구매하고 있어요. 1년에 같은 신발을 세 켤레씩 사요. 한 켤레는 작업화로, 한 켤레는 평소에 신고, 한 켤레는 새 신발로 두고, 새것과 오래된 것을 교체하며 사용해요. 1년 내내 이 패턴이 변하지 않았어요. 이 시리즈만 살 수밖에 없어요. 다른 건 너무 비싸요."
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 275",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/441821bc-8f2f-0850-d29c-0e0ba2eb449e-160-160.png",
+    "firstLetter": "D",
+    "categoryId": 38,
+    "trackingId": "346938800"
+   }
+  ],
+  "extra": {
+   "score": "5.0",
+   "enableVoiceSwitch": false,
+   "scoreNumber": "5.0",
+   "tagIds": [
+    2194,
+    2024,
+    2036,
+    2117,
+    2082,
+    2132,
+    2298,
+    2936,
+    2064,
+    2219,
+    2532,
+    2925
+   ],
+   "count": "22",
+   "enableLikeShare": true,
+   "title": "REVIEWS",
+   "noResultWithMultiFilterMsg": "Sorry, we couldn't find any reviews matching your current filter criteria for this item.",
+   "noResultWithSpuMsg": "No reviews for this product yet. See what buyers say about similar products.",
+   "sizeFeelingModule": [],
+   "categoryId": 38,
+   "desc": "Customer reviews, complete with star ratings, offer a wealth of detailed insights into our items, helping customers determine if it meets their needs. \nTo ensure the validity and accuracy of reviews and ratings, we utilize sophisticated machine learning algorithms rather than basic averaging. These algorithms take into account multiple factors, such as the recency and relevance of the content, to provide a more nuanced evaluation of the feedback's authenticity and reliability. By employing multidimensional criteria, we are committed to delivering a more authentic shopping guide for our users, ensuring their experience is as informed and reliable as possible."
+  },
+  "pageSize": 20,
+  "pageNum": 1
+ },
+ "status": 200
+}

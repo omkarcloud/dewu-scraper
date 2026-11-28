@@ -1,0 +1,2959 @@
+{
+ "msg": "Successful",
+ "serviceTimeStamp": 1795779356869,
+ "code": 200,
+ "data": {
+  "noResultsTitle": "No results for \"nike\"",
+  "noResultsTips": "Please check the spelling or use more general keywords.",
+  "acmResp": {
+   "deyiInfo": "{\"queryWord\":\"nike\",\"prepWord\":\"nike\",\"deyiWord\":\"nike\",\"language\":\"en\",\"isTruncated\":false,\"translator\":\"cache\",\"searchSource\":\"\"}",
+   "requestId": "0583498ced368dcd"
+  },
+  "searchTracer": {
+   "deyiInfo": "{\"queryWord\":\"nike\",\"prepWord\":\"nike\",\"deyiWord\":\"nike\",\"language\":\"en\",\"isTruncated\":false,\"translator\":\"cache\",\"searchSource\":\"\"}",
+   "trackingInfo": "{\"request\":{\"keywords\":\"nike\",\"scene\":1,\"brandIds\":[],\"categoryIds\":[],\"frontLevel3CategoryIds\":[],\"seriesIds\":[],\"fitIds\":[],\"sortType\":0,\"sortMode\":1}}",
+   "requestId": "0583498ced368dcd"
+  },
+  "aggTotal": 1500,
+  "sortTabInfo": {
+   "tabSortMappings": [
+    {
+     "sortType": 0,
+     "tabText": "Recommended",
+     "sortModes": [
+      {
+       "sortMode": 1
+      }
+     ]
+    },
+    {
+     "sortType": 1,
+     "tabText": "Best Selling",
+     "sortModes": [
+      {
+       "sortMode": 1
+      }
+     ]
+    },
+    {
+     "sortType": 4,
+     "tabText": "Price",
+     "sortModes": [
+      {
+       "tabText": "low to high",
+       "sortMode": 0
+      },
+      {
+       "tabText": "high to low",
+       "sortMode": 1
+      }
+     ]
+    },
+    {
+     "sortType": 3,
+     "tabText": "New In",
+     "sortModes": [
+      {
+       "sortMode": 1
+      }
+     ]
+    }
+   ],
+   "sortTitle": "Sort By",
+   "sortType": 0,
+   "sortMode": 1
+  },
+  "facetList": [],
+  "pageNum": 3,
+  "facetPanel": [],
+  "showFavoriteSwitch": true,
+  "facets": [],
+  "facetCountInfo": {
+   "hitsCount": 1200,
+   "hitsCountText": "60K",
+   "hitsMax": true,
+   "hitsCountDisplayText": "View 60K items"
+  },
+  "total": 1200,
+  "requestId": "0583498ced368dcd",
+  "spuList": [
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "2K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "72,020원",
+     "money": {
+      "amount": "72020",
+      "minUnitVal": 72020,
+      "currency": "KRW"
+     },
+     "amountText": "72,020",
+     "sign": "+",
+     "absText": "72,020"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300056716753176.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Court Vision Textile, Synthetic Leather, Split Cow Leather Mid top Skateboard Shoes Men's Olive Green",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "DR7882-300",
+    "currency": "KRW",
+    "skuId": 8301182652573176,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251204/642a5d5a9add4f989fb2aa9a090c16da.png",
+    "url": "/product/nike-court-vision-mid-top-skateboard-shoes-men-s-olive-green-8300056716753176",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300056716753176,
+    "sellDate": 1759248000000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "19K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "71,940원",
+     "money": {
+      "amount": "71940",
+      "minUnitVal": 71940,
+      "currency": "KRW"
+     },
+     "amountText": "71,940",
+     "sign": "+",
+     "absText": "71,940"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_579540420.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Waffle Nav Casual Shoes Men's Low Top Black",
+    "categoryName": "Casual Shoes",
+    "articleNumber": "FJ4195-001",
+    "currency": "KRW",
+    "skuId": 1532336910,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251209/7de2e5e76608420794adafda7899c5c4.jpg",
+    "url": "/product/nike-waffle-debut-black-off-noir-579540420",
+    "displayRecommendLabels": [],
+    "contentCategory": 1001189,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 579540420,
+    "sellDate": 1702569600000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1001189,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "284 sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "95,700원",
+     "money": {
+      "amount": "95700",
+      "minUnitVal": 95700,
+      "currency": "KRW"
+     },
+     "amountText": "95,700",
+     "sign": "+",
+     "absText": "95,700"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300173322064890.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike AVA EDGE Breathable Low-top Running Shoes Men's Black",
+    "categoryName": "Running Shoes",
+    "articleNumber": "IM1973-004",
+    "currency": "KRW",
+    "skuId": 8303606132774890,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260523/a2c2a28cd4824875ac6c50e7de594f13.jpg",
+    "url": "/product/nike-running-shoes-black-breathable-lace-up-round-tip-im1973-004-8300173322064890",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300173322064890,
+    "sellDate": 1784736000000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing > Shirts & Tops",
+    "saleTag": "18K sold",
+    "level2CategoryName": "Tops",
+    "salesTags": [],
+    "level1CategoryName": "Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "64,900원",
+     "money": {
+      "amount": "64900",
+      "minUnitVal": 64900,
+      "currency": "KRW"
+     },
+     "amountText": "64,900",
+     "sign": "+",
+     "absText": "64,900"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_59970967.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike T-Shirts Men's Black Stand Collar Moderate Straight Fit",
+    "categoryName": "T-Shirts",
+    "articleNumber": "DD4757-010",
+    "currency": "KRW",
+    "skuId": 874184874,
+    "level1CategoryId": 2,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250304/3ce68f8e2ca748209a32162c01ffafb1.jpg",
+    "url": "/product/nike-t-shirts-men-s-black-59970967",
+    "displayRecommendLabels": [],
+    "contentCategory": 4,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 59970967,
+    "sellDate": 1634227200000,
+    "level2CategoryId": 3,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 4,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "13K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "132,550원",
+     "money": {
+      "amount": "132550",
+      "minUnitVal": 132550,
+      "currency": "KRW"
+     },
+     "amountText": "132,550",
+     "sign": "+",
+     "absText": "132,550"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300155711571045.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Ja 3 Rebound Grip Low top Basketball Shoes Men's Yellow",
+    "categoryName": "Basketball Shoes",
+    "articleNumber": "HF2794-702",
+    "currency": "KRW",
+    "skuId": 8303255343631045,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260506/30dd3a2186444043bd1d7adfee9842cf.jpg",
+    "url": "/product/nike-ja-morant-3-basketball-shoes-unisex-yellow-8300155711571045",
+    "displayRecommendLabels": [],
+    "contentCategory": 31,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300155711571045,
+    "sellDate": 1778083200000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 31,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "69K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "126,980원",
+     "money": {
+      "amount": "126980",
+      "minUnitVal": 126980,
+      "currency": "KRW"
+     },
+     "amountText": "126,980",
+     "sign": "+",
+     "absText": "126,980"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_628643094.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Zoom Fly 6 Fabric Slip Resistant Support Rebound Low top Carbon Plate Marathon Training Long Distance Running",
+    "categoryName": "Running Shoes",
+    "articleNumber": "FN8454-001",
+    "currency": "KRW",
+    "skuId": 2239977068,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251209/9cc24bc1709a4a098ab22a9e12e7e719.jpg",
+    "url": "/product/nike-zoom-fly-6-black-smoke-grey-628643094",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 628643094,
+    "sellDate": 1723651200000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing > Outerwear > Coats & Jackets",
+    "saleTag": "310K sold",
+    "level2CategoryName": "Outerwear",
+    "salesTags": [],
+    "level1CategoryName": "Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "165,000원",
+     "money": {
+      "amount": "165000",
+      "minUnitVal": 165000,
+      "currency": "KRW"
+     },
+     "amountText": "165,000",
+     "sign": "+",
+     "absText": "165,000"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_61878805.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Men's Logo Print Zip-Up Pocket Hooded Down Jacket Black",
+    "categoryName": "Down Jackets",
+    "articleNumber": "DV1132-010",
+    "currency": "KRW",
+    "skuId": 889698829,
+    "level1CategoryId": 2,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250401/4c68b74f86704ce6bb818c58f43ed0e7.jpg",
+    "url": "/product/nike-men-s-logo-print-zip-up-pocket-hooded-down-jacket-black-61878805",
+    "displayRecommendLabels": [],
+    "contentCategory": 12,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 61878805,
+    "sellDate": 1665763200000,
+    "level2CategoryId": 1002606,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 12,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "38K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "166,020원",
+     "money": {
+      "amount": "166020",
+      "minUnitVal": 166020,
+      "currency": "KRW"
+     },
+     "amountText": "166,020",
+     "sign": "+",
+     "absText": "166,020"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300081314226258.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Ja 3 Basketball Shoes Men's Pink Asian Version",
+    "categoryName": "Basketball Shoes",
+    "articleNumber": "HF2794-601",
+    "currency": "KRW",
+    "skuId": 8301636724516258,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260303/97e94f99344d4562857c806b552be35c.jpg",
+    "url": "/product/nike-ja-morant-3-basketball-shoes-men-s-pink-8300081314226258",
+    "displayRecommendLabels": [],
+    "contentCategory": 31,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300081314226258,
+    "sellDate": 1767196800000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 31,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Luggage & Bags > Backpacks",
+    "saleTag": "1K sold",
+    "level2CategoryName": "Bags",
+    "salesTags": [],
+    "level1CategoryName": "Bags & Luggage",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "111,560원",
+     "money": {
+      "amount": "111560",
+      "minUnitVal": 111560,
+      "currency": "KRW"
+     },
+     "amountText": "111,560",
+     "sign": "+",
+     "absText": "111,560"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_626740636.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Fabric Backpacks Unisex Orange",
+    "categoryName": "Backpacks",
+    "articleNumber": "FZ7311-643",
+    "currency": "KRW",
+    "skuId": 2204015530,
+    "level1CategoryId": 48,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240929/fddd09acf2ee4b8193d418cccec1d952.jpg",
+    "url": "/product/nike-fabric-backpack-regular-unisex-orange-626740636",
+    "displayRecommendLabels": [],
+    "contentCategory": 50,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 626740636,
+    "sellDate": 0,
+    "level2CategoryId": 49,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 50,
+    "status": 1
+   },
+   {
+    "saleTag": "7K sold",
+    "level2CategoryName": "Sandals & Slippers",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "136,350원",
+     "money": {
+      "amount": "136350",
+      "minUnitVal": 136350,
+      "currency": "KRW"
+     },
+     "amountText": "136,350",
+     "sign": "+",
+     "absText": "136,350"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300068574614262.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Mind 001 Closed Toe Slippers Men's Red",
+    "categoryName": "Closed Toe Slippers",
+    "articleNumber": "HQ4307-600",
+    "currency": "KRW",
+    "skuId": 8301388979074262,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260109/f7e783b988a14e5ba2bd458b70fb5fbd.jpg",
+    "url": "/product/nike-mind-001-no-special-function-closed-toe-slippers-men-s-red-8300068574614262",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300068574614262,
+    "sellDate": 1793462400000,
+    "level2CategoryId": 410,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1002453,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "3.4K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "73,830원",
+     "money": {
+      "amount": "73830",
+      "minUnitVal": 73830,
+      "currency": "KRW"
+     },
+     "amountText": "73,830",
+     "sign": "+",
+     "absText": "73,830"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60036365.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Air Max Torch 4 White Hyper Blue",
+    "categoryName": "Running Shoes",
+    "articleNumber": "CW7026-100",
+    "currency": "KRW",
+    "skuId": 874688640,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251209/56ec2f4e65834d5886ac0bcb627246a7.jpg",
+    "url": "/product/nike-air-max-torch-4-white-hyper-blue-60036365",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60036365,
+    "sellDate": 1628956800000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "12K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "314,117원",
+     "money": {
+      "amount": "314117",
+      "minUnitVal": 314117,
+      "currency": "KRW"
+     },
+     "amountText": "314,117",
+     "sign": "+",
+     "absText": "314,117"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_631488647.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Air Zoom Alphafly Next% 3 Breathable Low top Marathon Training Long Distance Running Shoes Men's Red",
+    "categoryName": "Running Shoes",
+    "articleNumber": "FD8311-600",
+    "currency": "KRW",
+    "skuId": 2489528815,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251210/dc8f2435290f4be4b70a183575451298.jpg",
+    "url": "/product/nike-air-zoom-alphafly-next-3-bright-crimson-lime-blast-mint-foam-cave-purple-631488647",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 631488647,
+    "sellDate": 1739376000000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "727 sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "66,000원",
+     "money": {
+      "amount": "66000",
+      "minUnitVal": 66000,
+      "currency": "KRW"
+     },
+     "amountText": "66,000",
+     "sign": "+",
+     "absText": "66,000"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300082793563350.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike LD 1000 Casual Running Shoes Men's Brown",
+    "categoryName": "Running Shoes",
+    "articleNumber": "IM1651-200",
+    "currency": "KRW",
+    "skuId": 8301666211873350,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251209/1b172ac18bd345c78170ee4a3ccc9312.jpg",
+    "url": "/product/nike-ld-1000-casual-running-shoes-men-s-brown-8300082793563350",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300082793563350,
+    "sellDate": 1767196800000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "419 sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "99,380원",
+     "money": {
+      "amount": "99380",
+      "minUnitVal": 99380,
+      "currency": "KRW"
+     },
+     "amountText": "99,380",
+     "sign": "+",
+     "absText": "99,380"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300087547541795.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Air Max Plus Breathable Low-top Casual Running Shoes Men's White Blue",
+    "categoryName": "Running Shoes",
+    "articleNumber": "DM0032-107",
+    "currency": "KRW",
+    "skuId": 8301764324101795,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251225/48d37287b2eb492e853b6d0675497a34.jpg",
+    "url": "/product/nike-air-max-plus-running-shoes-lace-up-platform-round-tip-white-dm0032-107-8300087547541795",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300087547541795,
+    "sellDate": 1776182400000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "3.2K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "119,900원",
+     "money": {
+      "amount": "119900",
+      "minUnitVal": 119900,
+      "currency": "KRW"
+     },
+     "amountText": "119,900",
+     "sign": "+",
+     "absText": "119,900"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300030701565021.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike x Kobe Bryant Air Force 1 Abrasion Resistant Abrasion Resistant Low top Skateboard Shoes Unisex White Red",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "IB0018-101",
+    "currency": "KRW",
+    "skuId": 8300585502285021,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260507/9dc2e5f0857845118aa9185d7569591d.jpg",
+    "url": "/product/kobe-bryant-x-nike-air-force-1-abrasion-resistant-low-top-skateboard-shoes-unisex-white-red-8300030701565021",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300030701565021,
+    "sellDate": 1774195200000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Luggage & Bags > Backpacks",
+    "saleTag": "1.3K sold",
+    "level2CategoryName": "Bags",
+    "salesTags": [],
+    "level1CategoryName": "Bags & Luggage",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "151,810원",
+     "money": {
+      "amount": "151810",
+      "minUnitVal": 151810,
+      "currency": "KRW"
+     },
+     "amountText": "151,810",
+     "sign": "+",
+     "absText": "151,810"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300152762070247.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Varsity Elite Polyester Backpacks Men's White & Preppy Gray",
+    "categoryName": "Backpacks",
+    "articleNumber": "IH7965-100",
+    "currency": "KRW",
+    "skuId": 8303191942860247,
+    "level1CategoryId": 48,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260330/3c78d8e24c244163bf8e31d9ca81b6cf.jpg",
+    "url": "/product/nike-backpacks-mesh-pocket-polyester-polyester-regular-zip-closure-ih7965-100-8300152762070247",
+    "displayRecommendLabels": [],
+    "contentCategory": 50,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300152762070247,
+    "sellDate": 0,
+    "level2CategoryId": 49,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 50,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing > Outerwear > Coats & Jackets",
+    "saleTag": "5.7K sold",
+    "level2CategoryName": "Outerwear",
+    "salesTags": [],
+    "level1CategoryName": "Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "139,700원",
+     "money": {
+      "amount": "139700",
+      "minUnitVal": 139700,
+      "currency": "KRW"
+     },
+     "amountText": "139,700",
+     "sign": "+",
+     "absText": "139,700"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300061292146244.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike WINDRUNNER Down Jacket Men's",
+    "categoryName": "Down Jackets",
+    "articleNumber": "HQ7791-061",
+    "currency": "KRW",
+    "skuId": 8301254636266244,
+    "level1CategoryId": 2,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250919/2a55fa89a1b244b88c6523dde6e1748d.png",
+    "url": "/product/nike-windrunner-down-jacket-men-s-8300061292146244",
+    "displayRecommendLabels": [],
+    "contentCategory": 12,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300061292146244,
+    "sellDate": 1759248000000,
+    "level2CategoryId": 1002606,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 12,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "4.1K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "113,790원",
+     "money": {
+      "amount": "113790",
+      "minUnitVal": 113790,
+      "currency": "KRW"
+     },
+     "amountText": "113,790",
+     "sign": "+",
+     "absText": "113,790"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300147431299045.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Zoom Fly 6 Rebound Running Shoes Men's White Black",
+    "categoryName": "Running Shoes",
+    "articleNumber": "FN8454-300",
+    "currency": "KRW",
+    "skuId": 8303082799919045,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260317/982858a5972347cfa44f6efc780707c8.jpg",
+    "url": "/product/nike-zoom-fly-6-running-shoes-black-lace-up-low-top-platform-round-tip-white-fn8454-300-8300147431299045",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300147431299045,
+    "sellDate": 1775404800000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "792 sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "99,030원",
+     "money": {
+      "amount": "99030",
+      "minUnitVal": 99030,
+      "currency": "KRW"
+     },
+     "amountText": "99,030",
+     "sign": "+",
+     "absText": "99,030"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300097084705876.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike A'One Basketball Shoes Unisex Pink",
+    "categoryName": "Basketball Shoes",
+    "articleNumber": "FZ8606-610",
+    "currency": "KRW",
+    "skuId": 8301971431545876,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260727/108142e5c1014cf0a0d7d3364caea95c.jpg",
+    "url": "/product/nike-a-one-basketball-shoes-lace-up-pink-platform-round-tip-fz8606-610-8300097084705876",
+    "displayRecommendLabels": [],
+    "contentCategory": 31,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300097084705876,
+    "sellDate": 1771084800000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 31,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "7.5K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "141,850원",
+     "money": {
+      "amount": "141850",
+      "minUnitVal": 141850,
+      "currency": "KRW"
+     },
+     "amountText": "141,850",
+     "sign": "+",
+     "absText": "141,850"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_622676524.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike ZOOM VOMERO ROAM Low top Casual Trail Running Training City Commuting Running Shoes Unisex White",
+    "categoryName": "Running Shoes",
+    "articleNumber": "HV5951-100",
+    "currency": "KRW",
+    "skuId": 2207520652,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251209/112fb3ae277c403d8b445753cd8a6b49.jpg",
+    "url": "/product/nike-zoom-vomero-roam-summit-white-light-bone-light-iron-ore-622676524",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 622676524,
+    "sellDate": 1728057600000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "803 sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "94,600원",
+     "money": {
+      "amount": "94600",
+      "minUnitVal": 94600,
+      "currency": "KRW"
+     },
+     "amountText": "94,600",
+     "sign": "+",
+     "absText": "94,600"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300053720309202.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike x SUSAN FANG Dunk Synthetic Leather Skateboard Shoes Women's Light Blue",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "HV8575-100",
+    "currency": "KRW",
+    "skuId": 8301117429599202,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251205/d038aaa2d2cc4193b29c5a55e26e40c0.jpg",
+    "url": "/product/susan-fang-x-nike-dunk-skateboard-shoes-women-s-light-blue-8300053720309202",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300053720309202,
+    "sellDate": 1757606400000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "1.3K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "170,500원",
+     "money": {
+      "amount": "170500",
+      "minUnitVal": 170500,
+      "currency": "KRW"
+     },
+     "amountText": "170,500",
+     "sign": "+",
+     "absText": "170,500"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300081408641557.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Air Zoom Gaia Dome Support Cushioning High top Outdoor Shoes Men's Gray",
+    "categoryName": "Outdoor Shoes",
+    "articleNumber": "DD2858-002",
+    "currency": "KRW",
+    "skuId": 8301638578951557,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251203/50706a454f7346dfb41273a284a4d45f.jpg",
+    "url": "/product/nike-air-zoom-gaia-dome-slip-resistant-abrasion-resistant-support-rebound-high-top-outdoor-shoes-unisex-gray-8300081408641557",
+    "displayRecommendLabels": [],
+    "contentCategory": 1000276,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300081408641557,
+    "sellDate": 1760457600000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1000276,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "2.9K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "82,500원",
+     "money": {
+      "amount": "82500",
+      "minUnitVal": 82500,
+      "currency": "KRW"
+     },
+     "amountText": "82,500",
+     "sign": "+",
+     "absText": "82,500"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300059866477069.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Air Max Fire Textile, Synthetic Leather Breathable Low top Casual Shoes Men's Black",
+    "categoryName": "Casual Shoes",
+    "articleNumber": "IO4510-003",
+    "currency": "KRW",
+    "skuId": 8301233324017069,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251210/0639d80678a8486681b536fc83273ba8.jpg",
+    "url": "/product/nike-air-max-fire-abrasion-resistant-breathable-low-top-casual-shoes-men-s-black-8300059866477069",
+    "displayRecommendLabels": [],
+    "contentCategory": 1001189,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300059866477069,
+    "sellDate": 1755187200000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1001189,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "421 sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "141,850원",
+     "money": {
+      "amount": "141850",
+      "minUnitVal": 141850,
+      "currency": "KRW"
+     },
+     "amountText": "141,850",
+     "sign": "+",
+     "absText": "141,850"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300203444440913.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Ja 4 Low-top Basketball Shoes Men's Purple Blue",
+    "categoryName": "Basketball Shoes",
+    "articleNumber": "IM4136-501",
+    "currency": "KRW",
+    "skuId": 8304226716460913,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20261103/88dcbcc3fa1d4062b2afc038be771612.jpg",
+    "url": "/product/nike-ja-morant-4th-generation-basketball-shoes-unisex-low-top-purple-blue-8300203444440913",
+    "displayRecommendLabels": [],
+    "contentCategory": 31,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300203444440913,
+    "sellDate": 1794758400000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 31,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "6.1K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "171,910원",
+     "money": {
+      "amount": "171910",
+      "minUnitVal": 171910,
+      "currency": "KRW"
+     },
+     "amountText": "171,910",
+     "sign": "+",
+     "absText": "171,910"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300016805983981.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Vomero Plus Black White",
+    "categoryName": "Running Shoes",
+    "articleNumber": "HV8150-002",
+    "currency": "KRW",
+    "skuId": 8300320479613981,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260327/38561790856f43b69a1ff53745d5fa68.jpg",
+    "url": "/product/nike-vomero-plus-black-white-8300016805983981",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300016805983981,
+    "sellDate": 1754496000000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "22K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "105,600원",
+     "money": {
+      "amount": "105600",
+      "minUnitVal": 105600,
+      "currency": "KRW"
+     },
+     "amountText": "105,600",
+     "sign": "+",
+     "absText": "105,600"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300176945055470.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Air Force 1 Skate Shoes Men's Low-top White Blue",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "IV5732-100",
+    "currency": "KRW",
+    "skuId": 8303679701855470,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260601/e971e3ddd1a84f28b0515ee9463a0a0f.jpg",
+    "url": "/product/nike-air-force-1-skateboard-shoes-lace-up-leather-low-top-platform-round-tip-white-iv5732-100-8300176945055470",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300176945055470,
+    "sellDate": 1781452800000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "22K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "111,100원",
+     "money": {
+      "amount": "111100",
+      "minUnitVal": 111100,
+      "currency": "KRW"
+     },
+     "amountText": "111,100",
+     "sign": "+",
+     "absText": "111,100"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_649999007.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0,2-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Vomero 18 Slip Resistant, Abrasion Resistant, Breathable Low top ReactX Foam Casual Sprint Racing Running Shoes",
+    "categoryName": "Running Shoes",
+    "articleNumber": "HM6803-007",
+    "currency": "KRW",
+    "skuId": 2634208439,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251210/0f8b829644a249259b3057993e44e2ef.jpg",
+    "url": "/product/nike-vomero-18-black-coconut-milk-light-iron-ore-summit-white-649999007",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 649999007,
+    "sellDate": 1743436800000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing > Shirts & Tops",
+    "saleTag": "360 sold",
+    "level2CategoryName": "Tops",
+    "salesTags": [],
+    "level1CategoryName": "Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "92,940원",
+     "money": {
+      "amount": "92940",
+      "minUnitVal": 92940,
+      "currency": "KRW"
+     },
+     "amountText": "92,940",
+     "sign": "+",
+     "absText": "92,940"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300039440850572.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike T-Shirts Men's Black/White/White V-neck Moderate",
+    "categoryName": "T-Shirts",
+    "articleNumber": "HV1138-010",
+    "currency": "KRW",
+    "skuId": 8300790952250572,
+    "level1CategoryId": 2,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260107/9398ec8678c248d59db609e477de15da.jpg",
+    "url": "/product/jordan-t-shirts-men-s-black-white-white-8300039440850572",
+    "displayRecommendLabels": [],
+    "contentCategory": 4,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300039440850572,
+    "sellDate": 1746028800000,
+    "level2CategoryId": 3,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 4,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing > Outerwear > Coats & Jackets",
+    "saleTag": "15K sold",
+    "level2CategoryName": "Outerwear",
+    "salesTags": [],
+    "level1CategoryName": "Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "182,600원",
+     "money": {
+      "amount": "182600",
+      "minUnitVal": 182600,
+      "currency": "KRW"
+     },
+     "amountText": "182,600",
+     "sign": "+",
+     "absText": "182,600"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_575577181.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0,2,4-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike THERMA FIT ADV Jacket Men's Black",
+    "categoryName": "Jackets",
+    "articleNumber": "FB7557-010",
+    "currency": "KRW",
+    "skuId": 1495464506,
+    "level1CategoryId": 2,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250402/375711f3e21943ee99f3988bcfb5b165.jpg",
+    "url": "/product/nike-jackets-men-s-black-575577181",
+    "displayRecommendLabels": [],
+    "contentCategory": 7,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 575577181,
+    "sellDate": 1728921600000,
+    "level2CategoryId": 1002606,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 7,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "1.4K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "225,500원",
+     "money": {
+      "amount": "225500",
+      "minUnitVal": 225500,
+      "currency": "KRW"
+     },
+     "amountText": "225,500",
+     "sign": "+",
+     "absText": "225,500"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300079151366799.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Air Zoom Alphafly Next% 3 Breathable Low top Casual Marathon Running Shoes Men's Orange",
+    "categoryName": "Running Shoes",
+    "articleNumber": "FD8311-800",
+    "currency": "KRW",
+    "skuId": 8301597590256799,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251124/f6ddc7b906cd414e88bf7371a935e909.jpg",
+    "url": "/product/nike-alphafly-3-casual-running-shoes-unisex-orange-8300079151366799",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300079151366799,
+    "sellDate": 1769875200000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing > Outerwear > Vests",
+    "saleTag": "615 sold",
+    "level2CategoryName": "Outerwear",
+    "salesTags": [],
+    "level1CategoryName": "Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "127,900원",
+     "money": {
+      "amount": "127900",
+      "minUnitVal": 127900,
+      "currency": "KRW"
+     },
+     "amountText": "127,900",
+     "sign": "+",
+     "absText": "127,900"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300058838782237.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike THERMA FIT ADV AS M NK TFADV REFLECT VEST Men's",
+    "categoryName": "Vests",
+    "articleNumber": "IM6279-027",
+    "currency": "KRW",
+    "skuId": 8301215541852237,
+    "level1CategoryId": 2,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250912/434b20d91b1a41fa928b235fe1b63d50.jpg",
+    "url": "/product/nike-as-m-nk-tfadv-reflect-vest-men-s-8300058838782237",
+    "displayRecommendLabels": [],
+    "contentCategory": 272,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300058838782237,
+    "sellDate": 1760457600000,
+    "level2CategoryId": 1002606,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 272,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "88K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "61,660원",
+     "money": {
+      "amount": "61660",
+      "minUnitVal": 61660,
+      "currency": "KRW"
+     },
+     "amountText": "61,660",
+     "sign": "+",
+     "absText": "61,660"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60897889.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Blazer 77 Vintage Comfortable Mid-top Skateboard Shoes Women's Vintage White",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "CZ1055-100",
+    "currency": "KRW",
+    "skuId": 881168431,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251206/e5c53277f51e415db233deb1b2cb2f24.jpg",
+    "url": "/product/nike-blazer-mid-77-vintage-white-black-women-s-60897889",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60897889,
+    "sellDate": 1579881600000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "7.7K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "98,990원",
+     "money": {
+      "amount": "98990",
+      "minUnitVal": 98990,
+      "currency": "KRW"
+     },
+     "amountText": "98,990",
+     "sign": "+",
+     "absText": "98,990"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300023255750399.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike S.T. Flare Comfortable And Lightweight Abrasion Resistant Low top Basketball Shoes Unisex Black",
+    "categoryName": "Basketball Shoes",
+    "articleNumber": "IH7327-080",
+    "currency": "KRW",
+    "skuId": 8300448181040399,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251208/09959010862a4e9597d1cca3018fbb05.jpg",
+    "url": "/product/nike-s-t-flare-abrasion-resistant-low-top-basketball-shoes-unisex-black-8300023255750399",
+    "displayRecommendLabels": [],
+    "contentCategory": 31,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300023255750399,
+    "sellDate": 1751299200000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 31,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "3.1K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "110,000원",
+     "money": {
+      "amount": "110000",
+      "minUnitVal": 110000,
+      "currency": "KRW"
+     },
+     "amountText": "110,000",
+     "sign": "+",
+     "absText": "110,000"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300153454545351.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Zoom Fly 6 Slip Resistant Lightweight Low top Training Running Shoes Men's White",
+    "categoryName": "Running Shoes",
+    "articleNumber": "II7285-100",
+    "currency": "KRW",
+    "skuId": 8303205845595351,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260401/d769c837fdad4db8be1c83fd6a72ba93.jpg",
+    "url": "/product/nike-zoom-fly-6-running-shoes-lace-up-mesh-platform-round-tip-training-white-ii7285-100-8300153454545351",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300153454545351,
+    "sellDate": 1776182400000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "5.8K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "72,600원",
+     "money": {
+      "amount": "72600",
+      "minUnitVal": 72600,
+      "currency": "KRW"
+     },
+     "amountText": "72,600",
+     "sign": "+",
+     "absText": "72,600"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300025029692814.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike V5 RNR Breathable Low top Casual Running Shoes Men's Blue",
+    "categoryName": "Running Shoes",
+    "articleNumber": "IH3649-006",
+    "currency": "KRW",
+    "skuId": 8300480441982814,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251210/092548bdb1e74e1993fbf965ee4f6b15.jpg",
+    "url": "/product/nike-v5-rnr-abrasion-resistant-low-top-casual-running-shoes-men-s-blue-8300025029692814",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300025029692814,
+    "sellDate": 1755187200000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "1.3K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "66,000원",
+     "money": {
+      "amount": "66000",
+      "minUnitVal": 66000,
+      "currency": "KRW"
+     },
+     "amountText": "66,000",
+     "sign": "+",
+     "absText": "66,000"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300046766255298.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Dunk Classic And Versatile Low top Skateboard Shoes Women's Red",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "HV4388-600",
+    "currency": "KRW",
+    "skuId": 8300959803115298,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251205/beb22e4619d244c89a5febf92533bc0a.jpg",
+    "url": "/product/nike-dunk-low-top-skateboard-shoes-women-s-red-8300046766255298",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300046766255298,
+    "sellDate": 1759248000000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Luggage & Bags > Backpacks",
+    "saleTag": "305 sold",
+    "level2CategoryName": "Bags",
+    "salesTags": [],
+    "level1CategoryName": "Bags & Luggage",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "248,952원",
+     "money": {
+      "amount": "248952",
+      "minUnitVal": 248952,
+      "currency": "KRW"
+     },
+     "amountText": "248,952",
+     "sign": "+",
+     "absText": "248,952"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300018661052848.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Polyester Backpacks Unisex Blue",
+    "categoryName": "Backpacks",
+    "articleNumber": "HM9965-410",
+    "currency": "KRW",
+    "skuId": 8300357174932848,
+    "level1CategoryId": 48,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250519/bcd41c0980b245ce985e09d35dceb4c6.jpg",
+    "url": "/product/nike-varsity-elite-backpack-32l-8300018661052848",
+    "displayRecommendLabels": [],
+    "contentCategory": 50,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300018661052848,
+    "sellDate": 0,
+    "level2CategoryId": 49,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 50,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "2.1K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "45,100원",
+     "money": {
+      "amount": "45100",
+      "minUnitVal": 45100,
+      "currency": "KRW"
+     },
+     "amountText": "45,100",
+     "sign": "+",
+     "absText": "45,100"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300013035244868.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0,2-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Killshot 2 Slip Resistant Abrasion Resistant Slip Resistant Abrasion Resistant Low top Skateboard Shoes Unisex",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "IM4842-099",
+    "currency": "KRW",
+    "skuId": 8300257814884868,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251206/fe452cc110af44eeb1e2c82f8ec8e9be.jpg",
+    "url": "/product/nike-killshot-2-anti-slip-wear-resistant-low-top-skateboard-shoes-unisex-silver-8300013035244868",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300013035244868,
+    "sellDate": 1753977600000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "16K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "99,780원",
+     "money": {
+      "amount": "99780",
+      "minUnitVal": 99780,
+      "currency": "KRW"
+     },
+     "amountText": "99,780",
+     "sign": "+",
+     "absText": "99,780"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300192806003642.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Court Vision Skate Shoes Men's Low-top Tan",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "IQ9749-700",
+    "currency": "KRW",
+    "skuId": 8303992851973642,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260714/7627d2fe5ef34dbca157683587a702a1.jpg",
+    "url": "/product/nike-court-vision-skateboard-shoes-unisex-low-top-tan-8300192806003642",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300192806003642,
+    "sellDate": 1784044800000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "3.8K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "90,200원",
+     "money": {
+      "amount": "90200",
+      "minUnitVal": 90200,
+      "currency": "KRW"
+     },
+     "amountText": "90,200",
+     "sign": "+",
+     "absText": "90,200"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300084831865540.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Shox TL Casual Shoes Women's Silver Gray",
+    "categoryName": "Casual Shoes",
+    "articleNumber": "IB1087-002",
+    "currency": "KRW",
+    "skuId": 8301709410025540,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251215/4e69b4b4977c49d586aba2fc4ebf03c6.jpg",
+    "url": "/product/nike-shox-tl-series-breathable-support-rebound-casual-running-shoes-women-s-silver-gray-8300084831865540",
+    "displayRecommendLabels": [],
+    "contentCategory": 1001189,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300084831865540,
+    "sellDate": 1767196800000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1001189,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "1K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "63,800원",
+     "money": {
+      "amount": "63800",
+      "minUnitVal": 63800,
+      "currency": "KRW"
+     },
+     "amountText": "63,800",
+     "sign": "+",
+     "absText": "63,800"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300149602119767.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Ava Rover Breathable Low top Running Shoes Men's",
+    "categoryName": "Running Shoes",
+    "articleNumber": "DX4215-306",
+    "currency": "KRW",
+    "skuId": 8303130041569767,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260323/1545272cbbd946d1b8f1282b3efb22ae.jpg",
+    "url": "/product/nike-ava-rover-running-shoes-unisex-low-top-light-army-green-dark-smoke-gray-dark-smoke-gray-pink-smoky-8300149602119767",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300149602119767,
+    "sellDate": 1781452800000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "3.7K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "74,800원",
+     "money": {
+      "amount": "74800",
+      "minUnitVal": 74800,
+      "currency": "KRW"
+     },
+     "amountText": "74,800",
+     "sign": "+",
+     "absText": "74,800"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300026812187789.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Juniper Trail 3 Abrasion Resistant Abrasion Resistant Low top Trail Running Shoes Men's Black",
+    "categoryName": "Running Shoes",
+    "articleNumber": "FQ0904-006",
+    "currency": "KRW",
+    "skuId": 8300511399167789,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250612/b2b74ef3b2ba4aa4a3821fd7ba2074d3.jpg",
+    "url": "/product/nike-juniper-trail-3-abrasion-resistant-low-top-trail-running-shoes-unisex-black-8300026812187789",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300026812187789,
+    "sellDate": 0,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "48K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "121,000원",
+     "money": {
+      "amount": "121000",
+      "minUnitVal": 121000,
+      "currency": "KRW"
+     },
+     "amountText": "121,000",
+     "sign": "+",
+     "absText": "121,000"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_644508593.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Air Force 1 Low Cow Leather Low top Skateboard Shoes Men's White Blue",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "HQ2037-100",
+    "currency": "KRW",
+    "skuId": 2523541057,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251206/d9e6545808bb4ebb9f2b8d4a0137babb.jpg",
+    "url": "/product/nike-air-force-1-low-07-lv8-white-deep-royal-blue-644508593",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 644508593,
+    "sellDate": 1743004800000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "saleTag": "5.6K sold",
+    "level2CategoryName": "Sandals & Slippers",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "177,840원",
+     "money": {
+      "amount": "177840",
+      "minUnitVal": 177840,
+      "currency": "KRW"
+     },
+     "amountText": "177,840",
+     "sign": "+",
+     "absText": "177,840"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300101516239048.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Mind 001 No Special Function Closed Toe Slippers Unisex Geode Blue Green",
+    "categoryName": "Closed Toe Slippers",
+    "articleNumber": "HQ4307-301",
+    "currency": "KRW",
+    "skuId": 8302066517089048,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260603/cb5cabf825c7413c9706c056f75ce2d8.jpg",
+    "url": "/product/nike-mind-001-no-special-function-closed-toe-slippers-unisex-geode-blue-green-8300101516239048",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300101516239048,
+    "sellDate": 1780588800000,
+    "level2CategoryId": 410,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1002453,
+    "status": 1
+   },
+   {
+    "saleTag": "7.1K sold",
+    "level2CategoryName": "Outerwear",
+    "salesTags": [],
+    "level1CategoryName": "Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "63,630원",
+     "money": {
+      "amount": "63630",
+      "minUnitVal": 63630,
+      "currency": "KRW"
+     },
+     "amountText": "63,630",
+     "sign": "+",
+     "absText": "63,630"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_579751954.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike FW23 Velvet feel Coat Men's Team Red Color",
+    "categoryName": "Fleece Jackets",
+    "articleNumber": "FZ6194-677",
+    "currency": "KRW",
+    "skuId": 1534461881,
+    "level1CategoryId": 2,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250402/d17f7282d86c4bf48310805737347be2.jpg",
+    "url": "/product/nike-fw23-velvet-feel-coat-men-s-team-red-color-579751954",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 579751954,
+    "sellDate": 1703260800000,
+    "level2CategoryId": 1002606,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1002607,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "3.1K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "66,870원",
+     "money": {
+      "amount": "66870",
+      "minUnitVal": 66870,
+      "currency": "KRW"
+     },
+     "amountText": "66,870",
+     "sign": "+",
+     "absText": "66,870"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300042449275072.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike A'One Basketball Shoes Unisex Red Yellow",
+    "categoryName": "Basketball Shoes",
+    "articleNumber": "HQ1733-001",
+    "currency": "KRW",
+    "skuId": 8300864291535072,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251207/1d5a0822b48d4bb59f1dbdacdc5852e2.jpg",
+    "url": "/product/nike-a-one-breathable-support-basketball-shoes-unisex-red-yellow-8300042449275072",
+    "displayRecommendLabels": [],
+    "contentCategory": 31,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300042449275072,
+    "sellDate": 1751299200000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 31,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "97K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "83,600원",
+     "money": {
+      "amount": "83600",
+      "minUnitVal": 83600,
+      "currency": "KRW"
+     },
+     "amountText": "83,600",
+     "sign": "+",
+     "absText": "83,600"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_74950015.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0,2-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Court Vision 1 Low White Black Gum",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "FQ8075-133",
+    "currency": "KRW",
+    "skuId": 1826148681,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251205/d378e3f2702c4636a52014f067e40915.jpg",
+    "url": "/product/nike-court-vision-1-low-white-black-gum-74950015",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 74950015,
+    "sellDate": 1694707200000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "81K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "85,510원",
+     "money": {
+      "amount": "85510",
+      "minUnitVal": 85510,
+      "currency": "KRW"
+     },
+     "amountText": "85,510",
+     "sign": "+",
+     "absText": "85,510"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_588317201.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike V2K Run Black Anthracite",
+    "categoryName": "Running Shoes",
+    "articleNumber": "HJ4497-001",
+    "currency": "KRW",
+    "skuId": 1630716246,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251210/429f33f2a5414c2c95a92e7a537dd4ac.jpg",
+    "url": "/product/nike-v2k-run-black-anthracite-588317201",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 588317201,
+    "sellDate": 1714492800000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "835 sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "99,820원",
+     "money": {
+      "amount": "99820",
+      "minUnitVal": 99820,
+      "currency": "KRW"
+     },
+     "amountText": "99,820",
+     "sign": "+",
+     "absText": "99,820"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300054553976718.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Book 1 Low top Skateboard Shoes Men's Gray",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "IO9704-001",
+    "currency": "KRW",
+    "skuId": 8301137652696718,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251205/52e3c7f6229344658a266b9617e4dd1b.jpg",
+    "url": "/product/nike-book-1-low-top-skateboard-shoes-men-s-gray-8300054553976718",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300054553976718,
+    "sellDate": 1757001600000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "578K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "80,760원",
+     "money": {
+      "amount": "80760",
+      "minUnitVal": 80760,
+      "currency": "KRW"
+     },
+     "amountText": "80,760",
+     "sign": "+",
+     "absText": "80,760"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60903954.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Flight Legacy Red White",
+    "categoryName": "Basketball Shoes",
+    "articleNumber": "BQ4212-100",
+    "currency": "KRW",
+    "skuId": 881213583,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260720/3c469419eb3b4c088cc29252a820d4b5.jpeg",
+    "url": "/product/nike-flight-legacy-red-white-60903954",
+    "displayRecommendLabels": [],
+    "contentCategory": 31,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60903954,
+    "sellDate": 1565798400000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 31,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "161 sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "213,400원",
+     "money": {
+      "amount": "213400",
+      "minUnitVal": 213400,
+      "currency": "KRW"
+     },
+     "amountText": "213,400",
+     "sign": "+",
+     "absText": "213,400"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300215096872855.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Vomero Premium Abrasion-Resistant Breathable Low-top Running Shoes Men's Black Blue",
+    "categoryName": "Running Shoes",
+    "articleNumber": "IQ6943-001",
+    "currency": "KRW",
+    "skuId": 8304469096062855,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260924/ef173e1780474db5b87d7d713558a635.jpg",
+    "url": "/product/nike-vomero-premium-running-shoes-artificial-leather-black-lace-up-low-top-round-tip-iq6943-001-8300215096872855",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300215096872855,
+    "sellDate": 1789920000000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing > Outerwear > Coats & Jackets",
+    "saleTag": "63 sold",
+    "level2CategoryName": "Outerwear",
+    "salesTags": [],
+    "level1CategoryName": "Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "71,660원",
+     "money": {
+      "amount": "71660",
+      "minUnitVal": 71660,
+      "currency": "KRW"
+     },
+     "amountText": "71,660",
+     "sign": "+",
+     "absText": "71,660"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300150958443923.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike WINDRUNNER Sportswear Therma FIT Futura Puffer Jacket Men's",
+    "categoryName": "Puffer Jackets",
+    "articleNumber": "FB8196-077-服",
+    "currency": "KRW",
+    "skuId": 8303154807543923,
+    "level1CategoryId": 2,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260326/a4303b8910f14109b0e978efd750563a.jpeg",
+    "url": "/product/nike-windrunner-puffer-jackets-letter-moderate-polyester-polyester-raglan-sleeve-zip-closure-8300150958443923",
+    "displayRecommendLabels": [],
+    "contentCategory": 9,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300150958443923,
+    "sellDate": 0,
+    "level2CategoryId": 1002606,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 9,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "1.3K sold",
+    "level2CategoryName": "Boots",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "107,800원",
+     "money": {
+      "amount": "107800",
+      "minUnitVal": 107800,
+      "currency": "KRW"
+     },
+     "amountText": "107,800",
+     "sign": "+",
+     "absText": "107,800"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_67277524.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Magmascape Sp Sacai Varsity Royal",
+    "categoryName": "Outdoor Boots",
+    "articleNumber": "FN0563-400",
+    "currency": "KRW",
+    "skuId": 1575696888,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251209/ad4e0be94b344976b1b404153ba27eb6.jpg",
+    "url": "/product/nike-magmascape-sp-sacai-varsity-royal-67277524",
+    "displayRecommendLabels": [],
+    "contentCategory": 43,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 67277524,
+    "sellDate": 1701878400000,
+    "level2CategoryId": 292,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 43,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "19K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "96,800원",
+     "money": {
+      "amount": "96800",
+      "minUnitVal": 96800,
+      "currency": "KRW"
+     },
+     "amountText": "96,800",
+     "sign": "+",
+     "absText": "96,800"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300090660114503.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Sabrina 3 Low top Basketball Shoes Unisex Pink White",
+    "categoryName": "Basketball Shoes",
+    "articleNumber": "HF2882-600",
+    "currency": "KRW",
+    "skuId": 8301830312184503,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260106/96a7b2f1070941f28e8e1eb803e1203a.jpg",
+    "url": "/product/nike-sabrina-3-breathable-basketball-shoes-unisex-pink-white-8300090660114503",
+    "displayRecommendLabels": [],
+    "contentCategory": 31,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300090660114503,
+    "sellDate": 1769529600000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 31,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "5.2K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "100,130원",
+     "money": {
+      "amount": "100130",
+      "minUnitVal": 100130,
+      "currency": "KRW"
+     },
+     "amountText": "100,130",
+     "sign": "+",
+     "absText": "100,130"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300083945245440.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike P 6000 Running Shoes Men's Gray Gold",
+    "categoryName": "Running Shoes",
+    "articleNumber": "IH0946-201",
+    "currency": "KRW",
+    "skuId": 8301691981955440,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251211/26f72961f638415fa67e98c05a16be36.jpg",
+    "url": "/product/nike-p-6000-running-shoes-unisex-gray-gold-8300083945245440",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300083945245440,
+    "sellDate": 1769875200000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "6.2K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "210,360원",
+     "money": {
+      "amount": "210360",
+      "minUnitVal": 210360,
+      "currency": "KRW"
+     },
+     "amountText": "210,360",
+     "sign": "+",
+     "absText": "210,360"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300066031476514.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Vomero Premium Breathable Low top Running Shoes Unisex White",
+    "categoryName": "Running Shoes",
+    "articleNumber": "HQ2050-101",
+    "currency": "KRW",
+    "skuId": 8301336730896514,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260408/da10738d99334c3ca57dd9b81fbbb8d5.jpg",
+    "url": "/product/nike-running-shoes-unisex-white-8300066031476514",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300066031476514,
+    "sellDate": 1777564800000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing > Shirts & Tops",
+    "saleTag": "38 sold",
+    "level2CategoryName": "Tops",
+    "salesTags": [],
+    "level1CategoryName": "Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "57,700원",
+     "money": {
+      "amount": "57700",
+      "minUnitVal": 57700,
+      "currency": "KRW"
+     },
+     "amountText": "57,700",
+     "sign": "+",
+     "absText": "57,700"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_575755037.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike T-Shirts Men's Purple Crew Neck Moderate Straight Fit",
+    "categoryName": "T-Shirts",
+    "articleNumber": "FD9963-566",
+    "currency": "KRW",
+    "skuId": 1497167502,
+    "level1CategoryId": 2,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250310/26fcb6ac7aa04e99962606fb3e35616c.jpg",
+    "url": "/product/nike-t-shirts-men-s-purple-575755037",
+    "displayRecommendLabels": [],
+    "contentCategory": 4,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 575755037,
+    "sellDate": 1692028800000,
+    "level2CategoryId": 3,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 4,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "5.5K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "88,160원",
+     "money": {
+      "amount": "88160",
+      "minUnitVal": 88160,
+      "currency": "KRW"
+     },
+     "amountText": "88,160",
+     "sign": "+",
+     "absText": "88,160"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300093246672880.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0,2-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike P 6000 Low top Casual Running Shoes Men's White",
+    "categoryName": "Running Shoes",
+    "articleNumber": "IO8711-101",
+    "currency": "KRW",
+    "skuId": 8301888368722880,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260123/ae61a84013af410880921870bb76ac13.jpg",
+    "url": "/product/nike-p-6000-casual-running-shoes-men-s-white-8300093246672880",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300093246672880,
+    "sellDate": 1769875200000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "saleTag": "14K sold",
+    "level2CategoryName": "Sandals & Slippers",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "52,800원",
+     "money": {
+      "amount": "52800",
+      "minUnitVal": 52800,
+      "currency": "KRW"
+     },
+     "amountText": "52,800",
+     "sign": "+",
+     "absText": "52,800"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_635809987.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike ReactX Rejuven8 Clogs Unisex Green",
+    "categoryName": "Clogs",
+    "articleNumber": "HV5060-300",
+    "currency": "KRW",
+    "skuId": 2363983624,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251208/29acc447c6ce41b7afd9afc93a87f3ec.jpg",
+    "url": "/product/nike-reactx-rejuven8-green-strike-635809987",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 635809987,
+    "sellDate": 1738339200000,
+    "level2CategoryId": 410,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1002183,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "129K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "80,300원",
+     "money": {
+      "amount": "80300",
+      "minUnitVal": 80300,
+      "currency": "KRW"
+     },
+     "amountText": "80,300",
+     "sign": "+",
+     "absText": "80,300"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_61055605.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_0583498ced368dcd-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779354896",
+    "favoriteStatus": 0,
+    "title": "Nike Killshot 2 'Midnight Navy'",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "432997-107",
+    "currency": "KRW",
+    "skuId": 882616233,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251206/46dffca6e55f410d9bfab68350d7dcfb.jpg",
+    "url": "/product/nike-killshot-2-midnight-navy-61055605",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 61055605,
+    "sellDate": 1519488000000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   }
+  ],
+  "aggTotalText": "1.5K",
+  "notFirstSearchNoResult": "No results found. Check out other options!",
+  "filterTagList": [],
+  "fallBackSpuListTitle": "RECOMMENDED"
+ },
+ "status": 200
+}

@@ -1,0 +1,3281 @@
+{
+ "msg": "Successful",
+ "serviceTimeStamp": 1795779316924,
+ "code": 200,
+ "data": {
+  "sellButton": {
+   "style": "stretch_buy_btn",
+   "buttonList": [
+    {
+     "canClick": true,
+     "fullText": "List Now",
+     "type": "Sell"
+    },
+    {
+     "canClick": true,
+     "partText": "Buy for",
+     "type": "Buy"
+    }
+   ]
+  },
+  "abTest": {
+   "skuBizTagAbValue": true,
+   "krSearchSimilarValue": true,
+   "pickUpAbValue": true
+  },
+  "itemDetailsShowNum": 6,
+  "imageAndText": [],
+  "loginFlag": false,
+  "seriesItemsModel": [],
+  "detailImageList": [
+   {
+    "width": 694,
+    "genericType": "WASH_INTRO_INFO_all",
+    "genericTypeSort": 10,
+    "imgEvenTrace": "{\"position\":\"image_text_floor\",\"typeKey\":\"WASH_INTRO_INFO\"}",
+    "url": "https://cdn.poizon.com/node-common/12952313-8da3-9fba-3190-fc4be7127c36-694-832.png",
+    "height": 832
+   }
+  ],
+  "buyDialogModel": {
+   "saleImages": {
+    "2212992697": [
+     {
+      "modelWear": false,
+      "imageId": 1005016119507506,
+      "propertyValueId": 2212992697,
+      "channel": 1,
+      "sort": 1,
+      "label": 0,
+      "genericTypeSort": 1,
+      "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+      "url": "https://cdn.poizon.com/pro-img/origin-img/20260703/dc5a5e9bac6c49afa2c6a34f25747312.jpg",
+      "colorStyle": "FFFFFF",
+      "genericType": "PHOTO_white",
+      "imgType": 0,
+      "burialImgType": 0
+     },
+     {
+      "modelWear": false,
+      "imageId": 1005016119527506,
+      "propertyValueId": 2212992697,
+      "channel": 1,
+      "sort": 2,
+      "label": 0,
+      "genericTypeSort": 1,
+      "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+      "url": "https://cdn.poizon.com/pro-img/origin-img/20260703/93137bf1c1ec4c4f9598f26356e177c4.jpg",
+      "colorStyle": "FFFFFF",
+      "genericType": "PHOTO_white",
+      "imgType": 0,
+      "burialImgType": 0
+     },
+     {
+      "modelWear": false,
+      "imageId": 1005016119547506,
+      "propertyValueId": 2212992697,
+      "channel": 1,
+      "sort": 3,
+      "label": 0,
+      "genericTypeSort": 1,
+      "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+      "url": "https://cdn.poizon.com/pro-img/origin-img/20260703/825b87703e5d4a028e348c381c02731a.jpg",
+      "colorStyle": "FFFFFF",
+      "genericType": "PHOTO_white",
+      "imgType": 0,
+      "burialImgType": 0
+     },
+     {
+      "modelWear": false,
+      "imageId": 1005016217337506,
+      "propertyValueId": 2212992697,
+      "channel": 1,
+      "sort": 4,
+      "label": 0,
+      "genericTypeSort": 1,
+      "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+      "url": "https://cdn.poizon.com/pro-img/origin-img/20260703/902a9a68c5b0448d9e39d7fd116f3675.jpg",
+      "colorStyle": "FFFFFF",
+      "genericType": "PHOTO_white",
+      "imgType": 0,
+      "burialImgType": 0
+     },
+     {
+      "modelWear": false,
+      "imageId": 1005016119567506,
+      "propertyValueId": 2212992697,
+      "channel": 1,
+      "sort": 5,
+      "label": 0,
+      "genericTypeSort": 1,
+      "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+      "url": "https://cdn.poizon.com/pro-img/origin-img/20260703/c0dda72251544159bcb7816a09ad0657.jpg",
+      "colorStyle": "FFFFFF",
+      "genericType": "PHOTO_white",
+      "imgType": 0,
+      "burialImgType": 0
+     },
+     {
+      "modelWear": false,
+      "imageId": 1005016217367506,
+      "propertyValueId": 2212992697,
+      "channel": 1,
+      "sort": 6,
+      "label": 0,
+      "genericTypeSort": 1,
+      "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+      "url": "https://cdn.poizon.com/pro-img/origin-img/20260703/c06e56ba0097484cb3cb27e93377c2d1.jpg",
+      "colorStyle": "FFFFFF",
+      "genericType": "PHOTO_white",
+      "imgType": 0,
+      "burialImgType": 0
+     }
+    ]
+   },
+   "buyForTitle": "Buy for",
+   "googleProductCategory": "Apparel & Accessories > Shoes",
+   "skus": [
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 240 (US 6)",
+     "skuSpeedInfo": [
+      {
+       "minDay": 9,
+       "speedInfoTip": "9-12 days",
+       "labelInfo": {
+        "name": "International"
+       },
+       "saleInventoryNo": "KR137708928406-8529",
+       "maxDay": 12,
+       "tradeLabel": "International",
+       "trackingMap": {
+        "freeShipping": "free_delivery"
+       },
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "166,830원",
+        "money": {
+         "amount": "166830",
+         "minUnitVal": 166830,
+         "currency": "KRW"
+        },
+        "amountText": "166,830",
+        "sign": "+",
+        "absText": "166,830"
+       },
+       "tradeLabelId": 2,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 06 – Dec 09$(freightInfo)해외 무료 배송"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "166,830원",
+      "money": {
+       "amount": "166830",
+       "minUnitVal": 166830,
+       "currency": "KRW"
+      },
+      "amountText": "166,830",
+      "sign": "+",
+      "absText": "166,830"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 601597137,
+     "bizTagList": [
+      {
+       "name": "Lowest in 7 days",
+       "type": 1,
+       "tracking": "{\"labelName\":\"最低价标签\",\"labelType\":\"1\",\"labelSubType\":\"a08\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 879447846,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212995134
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 255",
+     "skuSpeedInfo": [
+      {
+       "minDay": 6,
+       "speedInfoTip": "6-9 days",
+       "labelInfo": {
+        "name": "Local"
+       },
+       "saleInventoryNo": "KR1525188339668-145",
+       "maxDay": 9,
+       "tradeLabel": "Local",
+       "trackingMap": {},
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "132,000원",
+        "money": {
+         "amount": "132000",
+         "minUnitVal": 132000,
+         "currency": "KRW"
+        },
+        "amountText": "132,000",
+        "sign": "+",
+        "absText": "132,000"
+       },
+       "tradeLabelId": 1,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 03 – Dec 06$(freightInfo)일반배송 2,500 원"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "132,000원",
+      "money": {
+       "amount": "132000",
+       "minUnitVal": 132000,
+       "currency": "KRW"
+      },
+      "amountText": "132,000",
+      "sign": "+",
+      "absText": "132,000"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 601597140,
+     "subscribeFlag": false,
+     "skuId": 879447847,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212992655
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 265",
+     "skuSpeedInfo": [
+      {
+       "minDay": 7,
+       "speedInfoTip": "7-10 days",
+       "labelInfo": {
+        "name": "International"
+       },
+       "saleInventoryNo": "KR1517929951190-40783",
+       "maxDay": 10,
+       "tradeLabel": "International",
+       "trackingMap": {
+        "freeShipping": "free_delivery"
+       },
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "141,110원",
+        "money": {
+         "amount": "141110",
+         "minUnitVal": 141110,
+         "currency": "KRW"
+        },
+        "amountText": "141,110",
+        "sign": "+",
+        "absText": "141,110"
+       },
+       "tradeLabelId": 2,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 04 – Dec 07$(freightInfo)해외 무료 배송"
+      },
+      {
+       "minDay": 6,
+       "speedInfoTip": "6-9 days",
+       "labelInfo": {
+        "name": "Local"
+       },
+       "saleInventoryNo": "KR1523800119218-173",
+       "maxDay": 9,
+       "tradeLabel": "Local",
+       "trackingMap": {},
+       "speedType": 12,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "141,900원",
+        "money": {
+         "amount": "141900",
+         "minUnitVal": 141900,
+         "currency": "KRW"
+        },
+        "amountText": "141,900",
+        "sign": "+",
+        "absText": "141,900"
+       },
+       "tradeLabelId": 1,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 03 – Dec 06$(freightInfo)일반배송 2,500 원"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "141,110원",
+      "money": {
+       "amount": "141110",
+       "minUnitVal": 141110,
+       "currency": "KRW"
+      },
+      "amountText": "141,110",
+      "sign": "+",
+      "absText": "141,110"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 601597142,
+     "subscribeFlag": false,
+     "skuId": 879447848,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212995388
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 260",
+     "skuSpeedInfo": [
+      {
+       "minDay": 9,
+       "speedInfoTip": "9-12 days",
+       "labelInfo": {
+        "name": "International"
+       },
+       "saleInventoryNo": "KR137710123335-66165",
+       "maxDay": 12,
+       "tradeLabel": "International",
+       "trackingMap": {
+        "freeShipping": "free_delivery"
+       },
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "139,990원",
+        "money": {
+         "amount": "139990",
+         "minUnitVal": 139990,
+         "currency": "KRW"
+        },
+        "amountText": "139,990",
+        "sign": "+",
+        "absText": "139,990"
+       },
+       "tradeLabelId": 2,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 06 – Dec 09$(freightInfo)해외 무료 배송"
+      },
+      {
+       "minDay": 6,
+       "speedInfoTip": "6-9 days",
+       "labelInfo": {
+        "name": "Local"
+       },
+       "saleInventoryNo": "KR1523799520903-173",
+       "maxDay": 9,
+       "tradeLabel": "Local",
+       "trackingMap": {},
+       "speedType": 12,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "141,900원",
+        "money": {
+         "amount": "141900",
+         "minUnitVal": 141900,
+         "currency": "KRW"
+        },
+        "amountText": "141,900",
+        "sign": "+",
+        "absText": "141,900"
+       },
+       "tradeLabelId": 1,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 03 – Dec 06$(freightInfo)일반배송 2,500 원"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "139,990원",
+      "money": {
+       "amount": "139990",
+       "minUnitVal": 139990,
+       "currency": "KRW"
+      },
+      "amountText": "139,990",
+      "sign": "+",
+      "absText": "139,990"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 601597141,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 879447849,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212994185
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 275",
+     "skuSpeedInfo": [
+      {
+       "minDay": 6,
+       "speedInfoTip": "6-9 days",
+       "labelInfo": {
+        "name": "Local"
+       },
+       "saleInventoryNo": "KR1517953481472-241",
+       "maxDay": 9,
+       "tradeLabel": "Local",
+       "trackingMap": {},
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "137,500원",
+        "money": {
+         "amount": "137500",
+         "minUnitVal": 137500,
+         "currency": "KRW"
+        },
+        "amountText": "137,500",
+        "sign": "+",
+        "absText": "137,500"
+       },
+       "tradeLabelId": 1,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 03 – Dec 06$(freightInfo)일반배송 2,500 원"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "137,500원",
+      "money": {
+       "amount": "137500",
+       "minUnitVal": 137500,
+       "currency": "KRW"
+      },
+      "amountText": "137,500",
+      "sign": "+",
+      "absText": "137,500"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 601597144,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 879447850,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212992637
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 270",
+     "skuSpeedInfo": [
+      {
+       "minDay": 6,
+       "speedInfoTip": "6-9 days",
+       "labelInfo": {
+        "name": "Local"
+       },
+       "saleInventoryNo": "KR1533826150793-3",
+       "maxDay": 9,
+       "tradeLabel": "Local",
+       "trackingMap": {},
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "108,900원",
+        "money": {
+         "amount": "108900",
+         "minUnitVal": 108900,
+         "currency": "KRW"
+        },
+        "amountText": "108,900",
+        "sign": "+",
+        "absText": "108,900"
+       },
+       "tradeLabelId": 1,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 03 – Dec 06$(freightInfo)일반배송 2,500 원"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "108,900원",
+      "money": {
+       "amount": "108900",
+       "minUnitVal": 108900,
+       "currency": "KRW"
+      },
+      "amountText": "108,900",
+      "sign": "+",
+      "absText": "108,900"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 601597143,
+     "subscribeFlag": false,
+     "skuId": 879447851,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212993245
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 300",
+     "skuSpeedInfo": [
+      {
+       "minDay": 6,
+       "speedInfoTip": "6-9 days",
+       "labelInfo": {
+        "name": "Local"
+       },
+       "saleInventoryNo": "KR1524795526532-153",
+       "maxDay": 9,
+       "tradeLabel": "Local",
+       "trackingMap": {},
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "145,200원",
+        "money": {
+         "amount": "145200",
+         "minUnitVal": 145200,
+         "currency": "KRW"
+        },
+        "amountText": "145,200",
+        "sign": "+",
+        "absText": "145,200"
+       },
+       "tradeLabelId": 1,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 03 – Dec 06$(freightInfo)일반배송 2,500 원"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "145,200원",
+      "money": {
+       "amount": "145200",
+       "minUnitVal": 145200,
+       "currency": "KRW"
+      },
+      "amountText": "145,200",
+      "sign": "+",
+      "absText": "145,200"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 601597148,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 879447852,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212993597
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 290",
+     "skuSpeedInfo": [
+      {
+       "minDay": 6,
+       "speedInfoTip": "6-9 days",
+       "labelInfo": {
+        "name": "Local"
+       },
+       "saleInventoryNo": "KR1532006407460-29",
+       "maxDay": 9,
+       "tradeLabel": "Local",
+       "trackingMap": {},
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "139,700원",
+        "money": {
+         "amount": "139700",
+         "minUnitVal": 139700,
+         "currency": "KRW"
+        },
+        "amountText": "139,700",
+        "sign": "+",
+        "absText": "139,700"
+       },
+       "tradeLabelId": 1,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 03 – Dec 06$(freightInfo)일반배송 2,500 원"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "139,700원",
+      "money": {
+       "amount": "139700",
+       "minUnitVal": 139700,
+       "currency": "KRW"
+      },
+      "amountText": "139,700",
+      "sign": "+",
+      "absText": "139,700"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 601597147,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 879447853,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212994879
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 310",
+     "skuSpeedInfo": [
+      {
+       "minDay": 6,
+       "speedInfoTip": "6-9 days",
+       "labelInfo": {
+        "name": "Local"
+       },
+       "saleInventoryNo": "KR1531374892327-43",
+       "maxDay": 9,
+       "tradeLabel": "Local",
+       "trackingMap": {},
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "137,500원",
+        "money": {
+         "amount": "137500",
+         "minUnitVal": 137500,
+         "currency": "KRW"
+        },
+        "amountText": "137,500",
+        "sign": "+",
+        "absText": "137,500"
+       },
+       "tradeLabelId": 1,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 03 – Dec 06$(freightInfo)일반배송 2,500 원"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "137,500원",
+      "money": {
+       "amount": "137500",
+       "minUnitVal": 137500,
+       "currency": "KRW"
+      },
+      "amountText": "137,500",
+      "sign": "+",
+      "absText": "137,500"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 601597149,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 879447854,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212995628
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 250",
+     "skuSpeedInfo": [
+      {
+       "minDay": 9,
+       "speedInfoTip": "9-12 days",
+       "labelInfo": {
+        "name": "International"
+       },
+       "saleInventoryNo": "KR1517929761155-19367",
+       "maxDay": 12,
+       "tradeLabel": "International",
+       "trackingMap": {
+        "freeShipping": "free_delivery"
+       },
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "150,240원",
+        "money": {
+         "amount": "150240",
+         "minUnitVal": 150240,
+         "currency": "KRW"
+        },
+        "amountText": "150,240",
+        "sign": "+",
+        "absText": "150,240"
+       },
+       "tradeLabelId": 2,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 06 – Dec 09$(freightInfo)해외 무료 배송"
+      },
+      {
+       "minDay": 6,
+       "speedInfoTip": "6-9 days",
+       "labelInfo": {
+        "name": "Local"
+       },
+       "saleInventoryNo": "KR1533944434488",
+       "maxDay": 9,
+       "tradeLabel": "Local",
+       "trackingMap": {},
+       "speedType": 12,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "155,100원",
+        "money": {
+         "amount": "155100",
+         "minUnitVal": 155100,
+         "currency": "KRW"
+        },
+        "amountText": "155,100",
+        "sign": "+",
+        "absText": "155,100"
+       },
+       "tradeLabelId": 1,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 03 – Dec 06$(freightInfo)일반배송 2,500 원"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "150,240원",
+      "money": {
+       "amount": "150240",
+       "minUnitVal": 150240,
+       "currency": "KRW"
+      },
+      "amountText": "150,240",
+      "sign": "+",
+      "absText": "150,240"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 601597139,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 879447855,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212992809
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 245",
+     "skuSpeedInfo": [
+      {
+       "minDay": 9,
+       "speedInfoTip": "9-12 days",
+       "labelInfo": {
+        "name": "International"
+       },
+       "saleInventoryNo": "KR137710110118-12941",
+       "maxDay": 12,
+       "tradeLabel": "International",
+       "trackingMap": {
+        "freeShipping": "free_delivery"
+       },
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "166,830원",
+        "money": {
+         "amount": "166830",
+         "minUnitVal": 166830,
+         "currency": "KRW"
+        },
+        "amountText": "166,830",
+        "sign": "+",
+        "absText": "166,830"
+       },
+       "tradeLabelId": 2,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 06 – Dec 09$(freightInfo)해외 무료 배송"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "166,830원",
+      "money": {
+       "amount": "166830",
+       "minUnitVal": 166830,
+       "currency": "KRW"
+      },
+      "amountText": "166,830",
+      "sign": "+",
+      "absText": "166,830"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 601597138,
+     "bizTagList": [
+      {
+       "name": "Lowest in 15 days",
+       "type": 1,
+       "tracking": "{\"labelName\":\"最低价标签\",\"labelType\":\"1\",\"labelSubType\":\"a08\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 879447856,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212993484
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 285",
+     "skuSpeedInfo": [
+      {
+       "minDay": 1,
+       "speedInfoTip": "1-4 days",
+       "labelInfo": {
+        "name": "Local"
+       },
+       "saleInventoryNo": "KR1531837699078-33",
+       "maxDay": 4,
+       "tradeLabel": "Local",
+       "trackingMap": {},
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "116,600원",
+        "money": {
+         "amount": "116600",
+         "minUnitVal": 116600,
+         "currency": "KRW"
+        },
+        "amountText": "116,600",
+        "sign": "+",
+        "absText": "116,600"
+       },
+       "tradeLabelId": 1,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Nov 28 – Dec 01$(freightInfo)일반배송 2,500 원"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "116,600원",
+      "money": {
+       "amount": "116600",
+       "minUnitVal": 116600,
+       "currency": "KRW"
+      },
+      "amountText": "116,600",
+      "sign": "+",
+      "absText": "116,600"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 601597146,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 879447857,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212995057
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 280",
+     "skuSpeedInfo": [
+      {
+       "minDay": 6,
+       "speedInfoTip": "6-9 days",
+       "labelInfo": {
+        "name": "Local"
+       },
+       "saleInventoryNo": "KR1525245329088-144",
+       "maxDay": 9,
+       "tradeLabel": "Local",
+       "trackingMap": {},
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "129,800원",
+        "money": {
+         "amount": "129800",
+         "minUnitVal": 129800,
+         "currency": "KRW"
+        },
+        "amountText": "129,800",
+        "sign": "+",
+        "absText": "129,800"
+       },
+       "tradeLabelId": 1,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 03 – Dec 06$(freightInfo)일반배송 2,500 원"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "129,800원",
+      "money": {
+       "amount": "129800",
+       "minUnitVal": 129800,
+       "currency": "KRW"
+      },
+      "amountText": "129,800",
+      "sign": "+",
+      "absText": "129,800"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 601597145,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 879447858,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212994576
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 320",
+     "skuSpeedInfo": [
+      {
+       "minDay": 6,
+       "speedInfoTip": "6-9 days",
+       "labelInfo": {
+        "name": "Local"
+       },
+       "saleInventoryNo": "KR1533411627037-9",
+       "maxDay": 9,
+       "tradeLabel": "Local",
+       "trackingMap": {},
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "140,800원",
+        "money": {
+         "amount": "140800",
+         "minUnitVal": 140800,
+         "currency": "KRW"
+        },
+        "amountText": "140,800",
+        "sign": "+",
+        "absText": "140,800"
+       },
+       "tradeLabelId": 1,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 03 – Dec 06$(freightInfo)일반배송 2,500 원"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "140,800원",
+      "money": {
+       "amount": "140800",
+       "minUnitVal": 140800,
+       "currency": "KRW"
+      },
+      "amountText": "140,800",
+      "sign": "+",
+      "absText": "140,800"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 601597150,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 879447859,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212993630
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 295",
+     "skuSpeedInfo": [
+      {
+       "minDay": 6,
+       "speedInfoTip": "6-9 days",
+       "labelInfo": {
+        "name": "Local"
+       },
+       "saleInventoryNo": "KR1530282096915-63",
+       "maxDay": 9,
+       "tradeLabel": "Local",
+       "trackingMap": {},
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "135,300원",
+        "money": {
+         "amount": "135300",
+         "minUnitVal": 135300,
+         "currency": "KRW"
+        },
+        "amountText": "135,300",
+        "sign": "+",
+        "absText": "135,300"
+       },
+       "tradeLabelId": 1,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 03 – Dec 06$(freightInfo)일반배송 2,500 원"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "135,300원",
+      "money": {
+       "amount": "135300",
+       "minUnitVal": 135300,
+       "currency": "KRW"
+      },
+      "amountText": "135,300",
+      "sign": "+",
+      "absText": "135,300"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 602044078,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 879447860,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212994459
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 305",
+     "skuSpeedInfo": [
+      {
+       "minDay": 6,
+       "speedInfoTip": "6-9 days",
+       "labelInfo": {
+        "name": "Local"
+       },
+       "saleInventoryNo": "KR1533912518556-2",
+       "maxDay": 9,
+       "tradeLabel": "Local",
+       "trackingMap": {},
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "144,100원",
+        "money": {
+         "amount": "144100",
+         "minUnitVal": 144100,
+         "currency": "KRW"
+        },
+        "amountText": "144,100",
+        "sign": "+",
+        "absText": "144,100"
+       },
+       "tradeLabelId": 1,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 03 – Dec 06$(freightInfo)일반배송 2,500 원"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "144,100원",
+      "money": {
+       "amount": "144100",
+       "minUnitVal": 144100,
+       "currency": "KRW"
+      },
+      "amountText": "144,100",
+      "sign": "+",
+      "absText": "144,100"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 602865965,
+     "bizTagList": [
+      {
+       "name": "Lowest in 15 days",
+       "type": 1,
+       "tracking": "{\"labelName\":\"最低价标签\",\"labelType\":\"1\",\"labelSubType\":\"a08\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 879447861,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212993551
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 240 (US 5.5)",
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 603956416,
+     "subscribeFlag": false,
+     "skuId": 879447862,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212995450
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 235 (US 5)",
+     "skuSpeedInfo": [
+      {
+       "minDay": 8,
+       "speedInfoTip": "8-11 days",
+       "labelInfo": {
+        "name": "Local"
+       },
+       "saleInventoryNo": "KR1518137319872-239",
+       "maxDay": 11,
+       "tradeLabel": "Local",
+       "trackingMap": {},
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "443,300원",
+        "money": {
+         "amount": "443300",
+         "minUnitVal": 443300,
+         "currency": "KRW"
+        },
+        "amountText": "443,300",
+        "sign": "+",
+        "absText": "443,300"
+       },
+       "tradeLabelId": 1,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 05 – Dec 08$(freightInfo)일반배송 2,500 원"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "443,300원",
+      "money": {
+       "amount": "443300",
+       "minUnitVal": 443300,
+       "currency": "KRW"
+      },
+      "amountText": "443,300",
+      "sign": "+",
+      "absText": "443,300"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 603956415,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 879447863,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212994469
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 235 (US 4.5)",
+     "skuSpeedInfo": [
+      {
+       "minDay": 9,
+       "speedInfoTip": "9-12 days",
+       "labelInfo": {
+        "name": "International"
+       },
+       "saleInventoryNo": "KR1523894262014-158",
+       "maxDay": 12,
+       "tradeLabel": "International",
+       "trackingMap": {
+        "freeShipping": "free_delivery"
+       },
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "443,650원",
+        "money": {
+         "amount": "443650",
+         "minUnitVal": 443650,
+         "currency": "KRW"
+        },
+        "amountText": "443,650",
+        "sign": "+",
+        "absText": "443,650"
+       },
+       "tradeLabelId": 2,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 06 – Dec 09$(freightInfo)해외 무료 배송"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "443,650원",
+      "money": {
+       "amount": "443650",
+       "minUnitVal": 443650,
+       "currency": "KRW"
+      },
+      "amountText": "443,650",
+      "sign": "+",
+      "absText": "443,650"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 604857537,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 879447864,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212994793
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 230",
+     "skuSpeedInfo": [
+      {
+       "minDay": 6,
+       "speedInfoTip": "6-9 days",
+       "labelInfo": {
+        "name": "Local"
+       },
+       "saleInventoryNo": "KR1320117941025-286",
+       "maxDay": 9,
+       "tradeLabel": "Local",
+       "trackingMap": {},
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "292,600원",
+        "money": {
+         "amount": "292600",
+         "minUnitVal": 292600,
+         "currency": "KRW"
+        },
+        "amountText": "292,600",
+        "sign": "+",
+        "absText": "292,600"
+       },
+       "tradeLabelId": 1,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 03 – Dec 06$(freightInfo)일반배송 2,500 원"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "292,600원",
+      "money": {
+       "amount": "292600",
+       "minUnitVal": 292600,
+       "currency": "KRW"
+      },
+      "amountText": "292,600",
+      "sign": "+",
+      "absText": "292,600"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 604857536,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 879447865,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212995152
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 225",
+     "skuSpeedInfo": [
+      {
+       "minDay": 9,
+       "speedInfoTip": "9-12 days",
+       "labelInfo": {
+        "name": "International"
+       },
+       "saleInventoryNo": "KR1523885787466-93",
+       "maxDay": 12,
+       "tradeLabel": "International",
+       "trackingMap": {
+        "freeShipping": "free_delivery"
+       },
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "457,584원",
+        "money": {
+         "amount": "457584",
+         "minUnitVal": 457584,
+         "currency": "KRW"
+        },
+        "amountText": "457,584",
+        "sign": "+",
+        "absText": "457,584"
+       },
+       "tradeLabelId": 2,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 06 – Dec 09$(freightInfo)해외 무료 배송"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "457,584원",
+      "money": {
+       "amount": "457584",
+       "minUnitVal": 457584,
+       "currency": "KRW"
+      },
+      "amountText": "457,584",
+      "sign": "+",
+      "absText": "457,584"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 604857535,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 879447866,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212995342
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 330",
+     "skuSpeedInfo": [
+      {
+       "minDay": 9,
+       "speedInfoTip": "9-12 days",
+       "labelInfo": {
+        "name": "International"
+       },
+       "saleInventoryNo": "KR139084543703-853",
+       "maxDay": 12,
+       "tradeLabel": "International",
+       "trackingMap": {
+        "freeShipping": "free_delivery"
+       },
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "298,170원",
+        "money": {
+         "amount": "298170",
+         "minUnitVal": 298170,
+         "currency": "KRW"
+        },
+        "amountText": "298,170",
+        "sign": "+",
+        "absText": "298,170"
+       },
+       "tradeLabelId": 2,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 06 – Dec 09$(freightInfo)해외 무료 배송"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "298,170원",
+      "money": {
+       "amount": "298170",
+       "minUnitVal": 298170,
+       "currency": "KRW"
+      },
+      "amountText": "298,170",
+      "sign": "+",
+      "absText": "298,170"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 606660434,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 879447867,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212993222
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 340",
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 608047706,
+     "subscribeFlag": false,
+     "skuId": 879447868,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212994943
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 315",
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 611772483,
+     "subscribeFlag": false,
+     "skuId": 879447869,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212996434
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 350",
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 617813154,
+     "subscribeFlag": false,
+     "skuId": 903821924,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212994493
+      }
+     ],
+     "status": 1
+    }
+   ],
+   "estimateDefaultDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>---, --$(freightInfo)해외 무료 배송",
+   "saleProperties": [
+    {
+     "displayStyle": 4,
+     "level": 1,
+     "pvIdSourceOverseaMap": {
+      "2212992697": 606127077
+     },
+     "propertyList": [
+      {
+       "propertyKey": "DEFAULT",
+       "propertyItemModels": [
+        {
+         "level": 1,
+         "propertyValueId": 2212992697,
+         "name": "Color",
+         "spuId": 60672682,
+         "sort": 1,
+         "propertyId": 2212992697,
+         "value": "White",
+         "url": "https://cdn.poizon.com/pro-img/origin-img/20260703/dc5a5e9bac6c49afa2c6a34f25747312.jpg",
+         "selected": true,
+         "definitionId": 1
+        }
+       ]
+      }
+     ],
+     "name": "Color",
+     "defaultShow": "DEFAULT",
+     "governType": 1,
+     "giftProp": false,
+     "definitionId": 1
+    },
+    {
+     "displayStyle": 4,
+     "level": 2,
+     "propertyList": [
+      {
+       "propertyKey": "DEFAULT",
+       "propertyItemModels": [
+        {
+         "level": 2,
+         "propertyValueId": 8303031270572682,
+         "name": "Edition",
+         "spuId": 60672682,
+         "sort": 4,
+         "propertyId": 8303031270572682,
+         "value": "Original Shoe Box Included",
+         "selected": true,
+         "definitionId": 12
+        }
+       ]
+      }
+     ],
+     "name": "Edition",
+     "defaultShow": "DEFAULT",
+     "governType": 1,
+     "giftProp": false,
+     "definitionId": 12
+    },
+    {
+     "guideTip": "Size Guide",
+     "displayStyle": 4,
+     "showGuide": 1,
+     "deviationCodePrompt": "Runs big, consider 0.5 size down.",
+     "level": 3,
+     "propertyList": [
+      {
+       "propertyKey": "KR",
+       "propertyItemModels": [
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212995342,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 1,
+         "propertyId": 2212995342,
+         "value": "225",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212995152,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 2,
+         "propertyId": 2212995152,
+         "value": "230",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212994793,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 3,
+         "propertyId": 2212994793,
+         "value": "235 (US 4.5)",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212994469,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 4,
+         "propertyId": 2212994469,
+         "value": "235 (US 5)",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212995450,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 5,
+         "propertyId": 2212995450,
+         "value": "240 (US 5.5)",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212995134,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 6,
+         "propertyId": 2212995134,
+         "value": "240 (US 6)",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212993484,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 7,
+         "propertyId": 2212993484,
+         "value": "245",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212992809,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 8,
+         "propertyId": 2212992809,
+         "value": "250",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212992655,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 9,
+         "propertyId": 2212992655,
+         "value": "255",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212994185,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 10,
+         "propertyId": 2212994185,
+         "value": "260",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212995388,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 11,
+         "propertyId": 2212995388,
+         "value": "265",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212993245,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 12,
+         "propertyId": 2212993245,
+         "value": "270",
+         "selected": true,
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212992637,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 13,
+         "propertyId": 2212992637,
+         "value": "275",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212994576,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 14,
+         "propertyId": 2212994576,
+         "value": "280",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212995057,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 15,
+         "propertyId": 2212995057,
+         "value": "285",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212994879,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 16,
+         "propertyId": 2212994879,
+         "value": "290",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212994459,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 17,
+         "propertyId": 2212994459,
+         "value": "295",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212993597,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 18,
+         "propertyId": 2212993597,
+         "value": "300",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212993551,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 19,
+         "propertyId": 2212993551,
+         "value": "305",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212995628,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 20,
+         "propertyId": 2212995628,
+         "value": "310",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212996434,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 21,
+         "propertyId": 2212996434,
+         "value": "315",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212993630,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 22,
+         "propertyId": 2212993630,
+         "value": "320",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212993222,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 24,
+         "propertyId": 2212993222,
+         "value": "330",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212994943,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 26,
+         "propertyId": 2212994943,
+         "value": "340",
+         "definitionId": 6
+        },
+        {
+         "level": 3,
+         "prefix": "KR",
+         "propertyValueId": 2212994493,
+         "name": "Size",
+         "spuId": 60672682,
+         "sort": 27,
+         "propertyId": 2212994493,
+         "value": "350",
+         "definitionId": 6
+        }
+       ]
+      }
+     ],
+     "name": "Size: KR",
+     "defaultShow": "KR",
+     "governType": 1,
+     "giftProp": false,
+     "definitionId": 6
+    }
+   ],
+   "pdFrameLayoutAbValue": "2",
+   "levelOneMinPriceSkus": {
+    "2212992697": {
+     "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 270",
+     "skuSpeedInfo": [
+      {
+       "minDay": 6,
+       "speedInfoTip": "6-9 days",
+       "labelInfo": {
+        "name": "Local"
+       },
+       "saleInventoryNo": "KR1533826150793-3",
+       "maxDay": 9,
+       "tradeLabel": "Local",
+       "trackingMap": {},
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "108,900원",
+        "money": {
+         "amount": "108900",
+         "minUnitVal": 108900,
+         "currency": "KRW"
+        },
+        "amountText": "108,900",
+        "sign": "+",
+        "absText": "108,900"
+       },
+       "tradeLabelId": 1,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 03 – Dec 06$(freightInfo)일반배송 2,500 원"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "108,900원",
+      "money": {
+       "amount": "108900",
+       "minUnitVal": 108900,
+       "currency": "KRW"
+      },
+      "amountText": "108,900",
+      "sign": "+",
+      "absText": "108,900"
+     },
+     "spuId": 60672682,
+     "sourceSkuId": 601597143,
+     "subscribeFlag": false,
+     "skuId": 879447851,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 2212992697
+      },
+      {
+       "level": 2,
+       "propertyValueId": 8303031270572682
+      },
+      {
+       "level": 3,
+       "propertyValueId": 2212993245
+      }
+     ],
+     "status": 1
+    }
+   },
+   "imageModelList": [],
+   "spuPriorityLabel": {
+    "id": 78,
+    "labelName": "trends"
+   },
+   "defaultSelectSku": {
+    "defaultProperty": [
+     {
+      "propertyKey": "DEFAULT",
+      "level": 1,
+      "propertyValueId": 2212992697,
+      "definitionId": 1
+     },
+     {
+      "propertyKey": "DEFAULT",
+      "level": 2,
+      "propertyValueId": 8303031270572682,
+      "definitionId": 12
+     },
+     {
+      "propertyKey": "KR",
+      "level": 3,
+      "propertyValueId": 2212993245,
+      "definitionId": 6
+     }
+    ],
+    "spuId": 60672682,
+    "skuId": 879447851
+   },
+   "skuSpeedTitle": "DELIVERY OPTIONS",
+   "contentCategory": 38,
+   "sizeConversionAsianToUS": false,
+   "containGiftProp": false,
+   "noAvailableInvTitle": "Sold Out",
+   "giftPropAbValue": "1",
+   "floatingLayerTitle": "Selected: ",
+   "skuMinPriceInfoDTO": {
+    "skuTitle": "Nike Air Force 1 Low '07 'Triple White' White Original Shoe Box Included 270",
+    "skuSpeedInfo": [
+     {
+      "minDay": 6,
+      "speedInfoTip": "6-9 days",
+      "labelInfo": {
+       "name": "Local"
+      },
+      "saleInventoryNo": "KR1533826150793-3",
+      "maxDay": 9,
+      "tradeLabel": "Local",
+      "trackingMap": {},
+      "speedType": 11,
+      "speedPrice": {
+       "symbol": "KRW",
+       "localizedDisplayText": "108,900원",
+       "money": {
+        "amount": "108900",
+        "minUnitVal": 108900,
+        "currency": "KRW"
+       },
+       "amountText": "108,900",
+       "sign": "+",
+       "absText": "108,900"
+      },
+      "tradeLabelId": 1,
+      "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 03 – Dec 06$(freightInfo)일반배송 2,500 원"
+     }
+    ],
+    "couponInfo": {
+     "backgroundColorHex": "#0A00ACAD",
+     "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+    },
+    "minPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "108,900원",
+     "money": {
+      "amount": "108900",
+      "minUnitVal": 108900,
+      "currency": "KRW"
+     },
+     "amountText": "108,900",
+     "sign": "+",
+     "absText": "108,900"
+    },
+    "spuId": 60672682,
+    "sourceSkuId": 601597143,
+    "subscribeFlag": false,
+    "skuId": 879447851,
+    "authPrice": 0,
+    "properties": [
+     {
+      "level": 1,
+      "propertyValueId": 2212992697
+     },
+     {
+      "level": 2,
+      "propertyValueId": 8303031270572682
+     },
+     {
+      "level": 3,
+      "propertyValueId": 2212993245
+     }
+    ],
+    "status": 1
+   },
+   "detail": {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "ageRange": "adult",
+    "fitId": 2,
+    "chineseMade": false,
+    "gender": "unisex",
+    "language": "en",
+    "title": "Nike Air Force 1 Low '07 'Triple White'",
+    "frontCategoryId": 500000091,
+    "seriesIds": [
+     1000681
+    ],
+    "frontCategoryName": "Sneakers",
+    "sourceSpuId": 1237506,
+    "brandUrl": "/brand/nike",
+    "areaName": "KR",
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "sizeSystem": "KR",
+    "sellDateTimestamp": 1613318400000,
+    "bagWatchAccessory": false,
+    "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260703/dc5a5e9bac6c49afa2c6a34f25747312.jpg",
+    "contentCategory": 38,
+    "labelList": [
+     {
+      "id": 78,
+      "labelName": ""
+     },
+     {
+      "id": 98,
+      "labelName": ""
+     },
+     {
+      "id": 500001696,
+      "labelName": ""
+     },
+     {
+      "id": 500001697,
+      "labelName": ""
+     },
+     {
+      "id": 500001702,
+      "labelName": ""
+     },
+     {
+      "id": 500200003,
+      "labelName": ""
+     },
+     {
+      "id": 500212826,
+      "labelName": ""
+     },
+     {
+      "id": 500213009,
+      "labelName": ""
+     },
+     {
+      "id": 500213162,
+      "labelName": ""
+     },
+     {
+      "id": 500213163,
+      "labelName": ""
+     },
+     {
+      "id": 500213226,
+      "labelName": ""
+     },
+     {
+      "id": 500213956,
+      "labelName": ""
+     },
+     {
+      "id": 500213957,
+      "labelName": ""
+     },
+     {
+      "id": 500214076,
+      "labelName": ""
+     },
+     {
+      "id": 500214134,
+      "labelName": ""
+     },
+     {
+      "id": 500214143,
+      "labelName": ""
+     }
+    ],
+    "frontCategoryUrl": "/category/sneakers",
+    "createdBy": "DEWU",
+    "brandId": 144,
+    "buyStatus": 1,
+    "spuId": 60672682,
+    "level2CategoryId": 35,
+    "sellDate": "2021.02",
+    "sourceName": "default",
+    "globalSpuId": 10001237506,
+    "categoryId": 38,
+    "status": 1
+   },
+   "offSizeInfo": {
+    "deviationSizeTips": "Runs big, consider 0.5 size down.",
+    "shortDeviationSizeTips": "Runs big, consider 0.5 size down.",
+    "tipsPrefix": "Tips:"
+   },
+   "categoryUiOptimization": true,
+   "buttonShowSpeed": true
+  },
+  "authenticatedInfo": {
+   "rightIcon": {
+    "icon": "https://cdn.poizon.com/node-common/b709a9c5-aa90-bdb0-f026-eee8fbdc1fab-102-117.png",
+    "width": 0,
+    "height": 0
+   },
+   "leftIcon": {
+    "icon": "https://cdn.poizon.com/node-common/b37bd9d7-4434-cb76-376c-3e731a7341ff-93-54.png",
+    "width": 0,
+    "height": 0
+   },
+   "bgImgUrl": "https://cdn.poizon.com/node-common/7fe3ac39-755f-7117-4c32-4a441ababd7a-1125-96.png",
+   "stepNum": 5,
+   "title": "AUTHENTICATED BY EXPERTS & AI",
+   "content": "Shoes: 5-step authentication process"
+  },
+  "propertyModule": {
+   "propertyBlocks": [
+    {
+     "propertyList": [
+      {
+       "propertyDefinitionId": 169,
+       "name": "Functional Classification",
+       "value": "Cushioning, Breathable, Support"
+      },
+      {
+       "propertyDefinitionId": 436,
+       "name": "Sole Material",
+       "value": "Rubber"
+      },
+      {
+       "propertyDefinitionId": 439,
+       "name": "Upper Material",
+       "value": "Cow Leather"
+      },
+      {
+       "propertyDefinitionId": 435,
+       "name": "Upper Height",
+       "value": "Low-top"
+      },
+      {
+       "propertyDefinitionId": 437,
+       "name": "Heel Type",
+       "value": "Flat"
+      },
+      {
+       "propertyDefinitionId": 434,
+       "name": "Toe Style",
+       "value": "Round Tip"
+      }
+     ],
+     "isShowTitle": false,
+     "title": "Key Details",
+     "type": "main"
+    },
+    {
+     "propertyList": [
+      {
+       "propertyDefinitionId": 439,
+       "name": "Upper Material",
+       "value": "Cow Leather"
+      },
+      {
+       "propertyDefinitionId": 436,
+       "name": "Sole Material",
+       "value": "Rubber"
+      }
+     ],
+     "isShowTitle": true,
+     "title": "Materials",
+     "type": "group"
+    },
+    {
+     "propertyList": [
+      {
+       "propertyDefinitionId": 4228,
+       "name": "Sole Height",
+       "value": "Approx. 2cm"
+      },
+      {
+       "propertyDefinitionId": 427,
+       "name": "Closure Type",
+       "value": "Lace-Up"
+      },
+      {
+       "propertyDefinitionId": 1450,
+       "name": "Packing List",
+       "value": "Shoe Box, Insole, Shoelace"
+      },
+      {
+       "propertyDefinitionId": 1451,
+       "name": "Applicable Season",
+       "value": "Spring, Summer, Fall, Winter"
+      },
+      {
+       "propertyDefinitionId": 2643,
+       "name": "Main Color",
+       "value": "White"
+      },
+      {
+       "propertyDefinitionId": 1453,
+       "name": "Colorway",
+       "value": "White"
+      },
+      {
+       "name": "Style ID",
+       "value": "CW2288-111"
+      }
+     ],
+     "isShowTitle": true,
+     "title": "Additional Details",
+     "type": "minor"
+    }
+   ],
+   "iconUrl": "https://cdn.poizon.com/node-common/c51434c8-3b60-8252-2dd5-9f668a09e5d4-48-48.png"
+  },
+  "commodityArModel": {
+   "guideArText": "AR Try-On",
+   "existArInfo": true,
+   "modelArInfo": {
+    "urlBdAndroid": "https://3d-media.poizon.com/ar/20240517/ae6c02Q1cyMjg4LTExMV9BbmQ.zip",
+    "articleNum": "CW2288-111",
+    "modelId": "056c0ede-c5a7-4deb-902e-5e5a1646f188",
+    "utime": "",
+    "urlBd": "https://3d-media.poizon.com/ar/20240517/ae6c02Q1cyMjg4LTExMV9BbmQ.zip",
+    "ctime": ""
+   }
+  },
+  "price": {
+   "symbol": "KRW",
+   "localizedDisplayText": "108,900원",
+   "money": {
+    "amount": "108900",
+    "minUnitVal": 108900,
+    "currency": "KRW"
+   },
+   "amountText": "108,900",
+   "sign": "+",
+   "absText": "108,900"
+  },
+  "baseProperties": [
+   {
+    "customSortState": true,
+    "itemType": "BASE_PROPERTY",
+    "customSort": 1,
+    "sort": 12,
+    "value": "Cushioning, Breathable, Support",
+    "key": "Functional Classification",
+    "primaryKey": "BASE_PROPERTY_DEFAULT"
+   },
+   {
+    "customSortState": true,
+    "itemType": "BASE_PROPERTY",
+    "customSort": 2,
+    "sort": 8,
+    "value": "Rubber",
+    "key": "Sole Material",
+    "primaryKey": "BASE_PROPERTY_DEFAULT"
+   },
+   {
+    "customSortState": true,
+    "itemType": "BASE_PROPERTY",
+    "customSort": 3,
+    "sort": 6,
+    "value": "Cow Leather",
+    "key": "Upper Material",
+    "primaryKey": "BASE_PROPERTY_DEFAULT"
+   },
+   {
+    "customSortState": true,
+    "itemType": "BASE_PROPERTY",
+    "customSort": 4,
+    "sort": 9,
+    "value": "Low-top",
+    "key": "Upper Height",
+    "primaryKey": "BASE_PROPERTY_IMPORT"
+   },
+   {
+    "customSortState": true,
+    "itemType": "BASE_PROPERTY",
+    "customSort": 5,
+    "sort": 7,
+    "value": "Flat",
+    "key": "Heel Type",
+    "primaryKey": "BASE_PROPERTY_IMPORT"
+   },
+   {
+    "customSortState": true,
+    "itemType": "BASE_PROPERTY",
+    "customSort": 6,
+    "sort": 14,
+    "value": "Approx. 2cm",
+    "key": "Sole Height",
+    "primaryKey": "BASE_PROPERTY_DEFAULT"
+   },
+   {
+    "customSortState": true,
+    "itemType": "BASE_PROPERTY",
+    "customSort": 9,
+    "sort": 11,
+    "value": "Lace-Up",
+    "key": "Closure Type",
+    "primaryKey": "BASE_PROPERTY_IMPORT"
+   },
+   {
+    "customSortState": true,
+    "itemType": "BASE_PROPERTY",
+    "customSort": 10,
+    "sort": 5,
+    "value": "Shoe Box, Insole, Shoelace",
+    "key": "Packing List",
+    "primaryKey": "BASE_PROPERTY_DEFAULT"
+   },
+   {
+    "customSortState": true,
+    "itemType": "BASE_PROPERTY",
+    "customSort": 21,
+    "sort": 4,
+    "value": "Spring, Summer, Fall, Winter",
+    "key": "Applicable Season",
+    "primaryKey": "BASE_PROPERTY_IMPORT"
+   },
+   {
+    "customSortState": true,
+    "itemType": "BASE_PROPERTY",
+    "customSort": 29,
+    "sort": 10,
+    "value": "Round Tip",
+    "key": "Toe Style",
+    "primaryKey": "BASE_PROPERTY_DEFAULT"
+   },
+   {
+    "customSortState": true,
+    "itemType": "BASE_PROPERTY",
+    "customSort": 39,
+    "sort": 2,
+    "value": "White",
+    "key": "Main Color",
+    "primaryKey": "BASE_PROPERTY_IMPORT"
+   },
+   {
+    "customSortState": true,
+    "itemType": "BASE_PROPERTY",
+    "customSort": 40,
+    "sort": 3,
+    "value": "White",
+    "key": "Colorway",
+    "primaryKey": "BASE_PROPERTY_DEFAULT"
+   },
+   {
+    "customSortState": false,
+    "itemType": "ARTICLE_NUMBER",
+    "supportCopy": 1,
+    "name": "primary",
+    "defaultShow": 1,
+    "value": "CW2288-111",
+    "key": "Style ID",
+    "primaryKey": "BASE_PARAMETER"
+   }
+  ],
+  "paymentMethods": [
+   "visa",
+   "master",
+   "paypal",
+   "express"
+  ],
+  "commodityReviews": {
+   "spuAvgScoreNumber": "5.0",
+   "reviewsDescription": "5.0(22)",
+   "contentTagList": [
+    {
+     "tagId": 2194,
+     "count": 8,
+     "tagName": "스타일"
+    },
+    {
+     "tagId": 2024,
+     "count": 4,
+     "tagName": "디자인"
+    },
+    {
+     "tagId": 2036,
+     "count": 4,
+     "tagName": "착용감"
+    },
+    {
+     "tagId": 2117,
+     "count": 4,
+     "tagName": "코디 활용도"
+    },
+    {
+     "tagId": 2082,
+     "count": 3,
+     "tagName": "가성비"
+    }
+   ],
+   "spuAvgScore": "5.0",
+   "reviewsCount": "22",
+   "title": "REVIEWS",
+   "scoreDesc": "Customer reviews, complete with star ratings, offer a wealth of detailed insights into our items, helping customers determine if it meets their needs. \nTo ensure the validity and accuracy of reviews and ratings, we utilize sophisticated machine learning algorithms rather than basic averaging. These algorithms take into account multiple factors, such as the recency and relevance of the content, to provide a more nuanced evaluation of the feedback's authenticity and reliability. By employing multidimensional criteria, we are committed to delivering a more authentic shopping guide for our users, ensuring their experience is as informed and reliable as possible.",
+   "reviewsDetailList": [
+    {
+     "tagList": [
+      {
+       "tagId": 2194,
+       "tagName": "스타일"
+      },
+      {
+       "tagId": 2298,
+       "tagName": "사이즈"
+      },
+      {
+       "tagId": 2036,
+       "tagName": "착용감"
+      },
+      {
+       "tagId": 2082,
+       "tagName": "가성비"
+      },
+      {
+       "tagId": 2132,
+       "tagName": "제작 품질"
+      }
+     ],
+     "score": "5.0",
+     "reviewData": "편안함은 그저 그래요. 아무래도 가죽이라서 어느 정도 길들여야 할 것 같아요. 디자인은 정말 클래식하고 예뻐요!",
+     "originType": 3,
+     "publishDate": "Aug 12, 2025",
+     "hasImage": 2,
+     "userName": "X***e",
+     "userIcon": "https://cdn.poizon.com/node-common/8fc92cf7-2d17-0f2e-d4ae-1402b67811e6-160-160.png",
+     "userId": 348013010,
+     "firstLetter": "X",
+     "skuProperty": "사이즈: KR 270, 색상: 화이트",
+     "trackingId": "233755"
+    },
+    {
+     "publishDate": "Aug 12, 2025",
+     "hasImage": 1,
+     "userName": "B***r",
+     "userId": 348006671,
+     "skuProperty": "사이즈: KR 260, 색상: 화이트",
+     "tagList": [
+      {
+       "tagId": 2194,
+       "tagName": "스타일"
+      },
+      {
+       "tagId": 2298,
+       "tagName": "사이즈"
+      },
+      {
+       "tagId": 2036,
+       "tagName": "착용감"
+      },
+      {
+       "tagId": 2082,
+       "tagName": "가성비"
+      },
+      {
+       "tagId": 2132,
+       "tagName": "제작 품질"
+      }
+     ],
+     "score": "5.0",
+     "reviewData": "정품이고, 신발이 정말 잘 어울려요. 가격도 저렴하고, 강력 추천해요! 마감도 아주 정교해서 이 신발이 정말 마음에 들어요. 사이즈도 정확하고, 신었을 때 정말 잘 맞아요!",
+     "originType": 3,
+     "defaultIcon": "https://cdn.poizon.com/node-common/66515c7d-af48-3130-f558-cd98c46d9f7b-70-70.png",
+     "userIcon": "https://cdn.poizon.com/node-common/efb16cdc-d30b-0e59-7288-c47f10d684c4-160-160.png",
+     "firstLetter": "B",
+     "trackingId": "233756"
+    }
+   ],
+   "sizeFeelingModule": [],
+   "goodsContents": [
+    {
+     "images": [
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2024/community/64530978_byte474380byte_6762e8d89d632f531bb9ea98cfddf919_iOS_w1439h1920.jpg",
+       "width": 1439,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2024/community/64530978_byte488934byte_f171e23cb5009824169c8396cc18ced5_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2024/community/64530978_byte762126byte_3d86a6116f3a08656e73e629d3aa5402_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      }
+     ],
+     "contentData": [],
+     "contentId": "1559457870_1",
+     "publishDate": "Oct 10, 2024",
+     "likeCount": 0,
+     "userName": "L***e",
+     "userId": 1559457870,
+     "skuProperty": "",
+     "originType": 1,
+     "likeStatus": 3,
+     "userIcon": "https://cdn.poizon.com/node-common/bd9cbef1-3d03-b160-8ab7-9b2641460600-160-160.png",
+     "firstLetter": "L",
+     "trackingId": "233206868"
+    },
+    {
+     "images": [
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2024/community/48308449_byte701633byte_530ae974a96db5c38e9d120344d61857_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2024/community/48308449_byte770648byte_d24571c8c9798f22379d15bc65d919af_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2024/community/48308449_byte807528byte_03086ac99eb1a1a92b08883dca113ecc_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2024/community/48308449_byte853365byte_24e219d08a24b9e4ccda26909134e5c4_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      }
+     ],
+     "contentData": [],
+     "contentId": "1559454893_1",
+     "publishDate": "Aug 05, 2024",
+     "likeCount": 0,
+     "userName": "H***u",
+     "userId": 1559454893,
+     "skuProperty": "",
+     "originType": 1,
+     "likeStatus": 3,
+     "userIcon": "https://cdn.poizon.com/node-common/a6d1017c-4abd-dc26-e781-48c4832129c2-160-160.png",
+     "firstLetter": "H",
+     "trackingId": "208720767"
+    },
+    {
+     "images": [
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2023/community/9884606_byte1751472byte_d116ec08ae534baa319622137752f8be_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2023/community/9884606_byte1812917byte_da87c07f8331736a286105fda81d21cf_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2023/community/9884606_byte1744749byte_8f67266cf1e836802e8309c798d63a21_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      }
+     ],
+     "contentData": [],
+     "contentId": "1400789721_1",
+     "publishDate": "Dec 14, 2023",
+     "likeCount": 0,
+     "userName": "Z***e",
+     "userId": 1400789721,
+     "skuProperty": "",
+     "originType": 1,
+     "likeStatus": 3,
+     "userIcon": "https://cdn.poizon.com/node-common/6564fd1a-7fc8-29cc-16a9-3fa7fbc919fe-160-160.png",
+     "firstLetter": "Z",
+     "trackingId": "144947570"
+    },
+    {
+     "images": [
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2023/community/31405737_byte2093134byte_6c6942fc59140b09cbe1b5294590bca5_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2023/community/31405737_byte2141188byte_eb39aed5bde53ba51be968ff215420d4_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2023/community/31405737_byte802879byte_789e9171cef3003b59aacb623ce28eef_iOS_w1080h1440.jpg",
+       "width": 1080,
+       "height": 1440
+      }
+     ],
+     "contentData": [],
+     "contentId": "1559443933_1",
+     "publishDate": "Nov 18, 2023",
+     "likeCount": 0,
+     "userName": "P***n",
+     "userId": 1559443933,
+     "skuProperty": "",
+     "originType": 1,
+     "likeStatus": 3,
+     "userIcon": "https://cdn.poizon.com/node-common/a34a9a06-2ac1-9fd7-910e-f0e7a8d9e932-160-160.png",
+     "firstLetter": "P",
+     "trackingId": "139909840"
+    },
+    {
+     "images": [
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2023/community/1800378604_byte495018byte_7a74463fe8b55e4d2c0e3b73ec9f9b46_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2023/community/1800378604_byte555821byte_eb51d54abf089dcab353bd66cd2611b3_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2023/community/1800378604_byte589126byte_f415a1c74cc9274193ff0340a76585dd_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      }
+     ],
+     "contentData": [],
+     "contentId": "1545689310_1",
+     "publishDate": "Sep 21, 2023",
+     "likeCount": 0,
+     "userName": "X***i",
+     "userId": 1545689310,
+     "skuProperty": "",
+     "originType": 1,
+     "likeStatus": 3,
+     "userIcon": "https://cdn.poizon.com/node-common/bd9cbef1-3d03-b160-8ab7-9b2641460600-160-160.png",
+     "firstLetter": "X",
+     "trackingId": "128886762"
+    },
+    {
+     "images": [
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2023/community/1438498225_modelMGA-AL00model_byte165762byte_59966725aa09315d36de98d96efd6713_du_android_w720_h960.webp",
+       "width": 720,
+       "height": 960
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2023/community/1438498225_modelMGA-AL00model_byte173446byte_dd924009c79ea254e0ab0cef60223775_du_android_w720_h960.webp",
+       "width": 720,
+       "height": 960
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2023/community/1438498225_modelMGA-AL00model_byte219098byte_3dfcadad2d90356c23859697cdc71695_du_android_w720_h960.webp",
+       "width": 720,
+       "height": 960
+      }
+     ],
+     "contentData": [],
+     "contentId": "1545665527_1",
+     "publishDate": "Jul 03, 2023",
+     "likeCount": 0,
+     "userName": "Y***i",
+     "userId": 1545665527,
+     "skuProperty": "",
+     "originType": 1,
+     "likeStatus": 3,
+     "userIcon": "https://cdn.poizon.com/node-common/090ce24c-d823-39d5-a53f-e0200eb6c1bf-160-160.png",
+     "firstLetter": "Y",
+     "trackingId": "114846836"
+    }
+   ]
+  },
+  "detailTextModule": {
+   "detailTextList": [
+    {
+     "generalType": "VERSION_INTRO_INFO",
+     "subTitle": "Edition Notes",
+     "imgEvenTrace": "{\"position\":\"pure_text_floor\",\"typeKey\":\"VERSION_INTRO_INFO\"}",
+     "content": "본 신발의 표면은 미세한 접착제 자국, 접착제 벌어짐, 실밥 등 현상이 있을 수 있습니다. 이는 정상적인 현상이며, 품질 문제가 아닙니다. POIZON은 감별 서비스를 통해 정품을 보장하오니 안심하시고 구매해 주세요."
+    }
+   ],
+   "title": "Product Description"
+  },
+  "configInfo": {
+   "abTestResult": {
+    "597kr-detail-expression": "1"
+   },
+   "detailImageCountSufficient": false
+  },
+  "sizeImageList": [],
+  "favoriteResp": {},
+  "waistbandModule": {
+   "name": "KR－黑五",
+   "id": 10
+  },
+  "deliveryInfo": {
+   "icon": {
+    "icon": "https://cdn.poizon.com/node-common/4bdd1249-8c93-6364-0f24-468aa275fc24-48-48.png",
+    "width": 24,
+    "height": 24
+   },
+   "title": "DELIVERY",
+   "content": ""
+  },
+  "commodity3DModel": {
+   "exist3dInfo": true,
+   "guide3dText": "View in 3D",
+   "model3dInfo": {
+    "coverUrl": "https://3d-media.poizon.com/images/3d/20240724/0f13486a-3002-4dd5-8576-e7fff4909697.png",
+    "gifUrl": "https://3d-media.poizon.com/images/3d/20240724/0f13486a-3002-4dd5-8576-e7fff4909697.gif",
+    "articleNum": "CW2288-111",
+    "modelId": "0f13486a-3002-4dd5-8576-e7fff4909697",
+    "utime": "",
+    "ctime": "",
+    "aesKey": "040823d5ecb9",
+    "url": "https://3d-media.poizon.com/3d/20240724Me3Gq/f806ff25ef2677a05af30a3b4ed24fb7.zip"
+   }
+  },
+  "brandItemsModel": {
+   "isShowBrand": 1,
+   "brandName": "Nike",
+   "brandId": 144,
+   "linkUrl": "/brand/nike?title=Nike&brandId=144&recSpuIds=60672682&sourceName=1&pageType=brand",
+   "brandItems": "330K items",
+   "brandLogo": "https://cdn.poizon.com/pro-img/brand-logo/cut-img/20250221/ad39ee3e88e14ff39cd09c5093887d8c.jpg"
+  },
+  "productTextInfo": {
+   "extendClickArea": false,
+   "icon": "https://cdn.poizon.com/node-common/c61b9726-2d11-7ae2-8510-8f9b059e0b22-160-160.png",
+   "soldTextCanBeClick": true,
+   "maskUserName": "+***2",
+   "firstLetter": "+"
+  },
+  "styleMode": 2,
+  "imText": "Support",
+  "itemDetailsAbValue": true,
+  "returnAndBack": {
+   "title": "DELIVERY & RETURNS",
+   "content": "<p>9-13 days delivery via UPS.</p><p>Easy returns within 3 days of delivery.</p>"
+  },
+  "isAdd": false,
+  "easyReturnInfo": {
+   "contents": [
+    "POIZON Verified",
+    "Free Global Shipping",
+    "7-Day Returns"
+   ],
+   "trackingList": [
+    "seamless_return"
+   ],
+   "icon": {
+    "icon": "https://cdn-img.poizonapp.com/node-common/ade42ba7-7dd0-4fc1-3c16-9813a93a3eab-60-60.png",
+    "width": 24,
+    "height": 24
+   },
+   "title": "HASSLE FREE RETURN POLICY",
+   "content": "7-Day Returns",
+   "jumpUrl": "https://www.poizon.com/pages/685901c675f41c009e7dc64b?lang=ko"
+  },
+  "shipProtectionInfo": {
+   "iconList": [
+    {
+     "icon": "https://cdn.poizon.com/node-common/e9895a75-24c2-4202-abbe-27a22f9b1102-80-32.png",
+     "width": 33,
+     "height": 10
+    }
+   ],
+   "icon": {
+    "icon": "https://cdn.poizon.com/node-common/c0159574-153f-28bc-1b44-69c1c8a57267-44-44.png",
+    "width": 1,
+    "height": 1
+   },
+   "support": false,
+   "content": "Shipping protection available with {logo}"
+  },
+  "favoriteNum": "4.2M",
+  "imageModels": [
+   {
+    "modelWear": false,
+    "imageId": 1005016119507506,
+    "propertyValueId": 2212992697,
+    "channel": 1,
+    "sort": 1,
+    "label": 0,
+    "genericTypeSort": 1,
+    "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+    "url": "https://cdn.poizon.com/pro-img/origin-img/20260703/dc5a5e9bac6c49afa2c6a34f25747312.jpg",
+    "colorStyle": "FFFFFF",
+    "genericType": "PHOTO_white",
+    "imgType": 0,
+    "burialImgType": 0
+   },
+   {
+    "modelWear": false,
+    "imageId": 1005016119527506,
+    "propertyValueId": 2212992697,
+    "channel": 1,
+    "sort": 2,
+    "label": 0,
+    "genericTypeSort": 1,
+    "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+    "url": "https://cdn.poizon.com/pro-img/origin-img/20260703/93137bf1c1ec4c4f9598f26356e177c4.jpg",
+    "colorStyle": "FFFFFF",
+    "genericType": "PHOTO_white",
+    "imgType": 0,
+    "burialImgType": 0
+   },
+   {
+    "modelWear": false,
+    "imageId": 1005016119547506,
+    "propertyValueId": 2212992697,
+    "channel": 1,
+    "sort": 3,
+    "label": 0,
+    "genericTypeSort": 1,
+    "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+    "url": "https://cdn.poizon.com/pro-img/origin-img/20260703/825b87703e5d4a028e348c381c02731a.jpg",
+    "colorStyle": "FFFFFF",
+    "genericType": "PHOTO_white",
+    "imgType": 0,
+    "burialImgType": 0
+   },
+   {
+    "modelWear": false,
+    "imageId": 1005016217337506,
+    "propertyValueId": 2212992697,
+    "channel": 1,
+    "sort": 4,
+    "label": 0,
+    "genericTypeSort": 1,
+    "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+    "url": "https://cdn.poizon.com/pro-img/origin-img/20260703/902a9a68c5b0448d9e39d7fd116f3675.jpg",
+    "colorStyle": "FFFFFF",
+    "genericType": "PHOTO_white",
+    "imgType": 0,
+    "burialImgType": 0
+   },
+   {
+    "modelWear": false,
+    "imageId": 1005016119567506,
+    "propertyValueId": 2212992697,
+    "channel": 1,
+    "sort": 5,
+    "label": 0,
+    "genericTypeSort": 1,
+    "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+    "url": "https://cdn.poizon.com/pro-img/origin-img/20260703/c0dda72251544159bcb7816a09ad0657.jpg",
+    "colorStyle": "FFFFFF",
+    "genericType": "PHOTO_white",
+    "imgType": 0,
+    "burialImgType": 0
+   },
+   {
+    "modelWear": false,
+    "imageId": 1005016217367506,
+    "propertyValueId": 2212992697,
+    "channel": 1,
+    "sort": 6,
+    "label": 0,
+    "genericTypeSort": 1,
+    "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+    "url": "https://cdn.poizon.com/pro-img/origin-img/20260703/c06e56ba0097484cb3cb27e93377c2d1.jpg",
+    "colorStyle": "FFFFFF",
+    "genericType": "PHOTO_white",
+    "imgType": 0,
+    "burialImgType": 0
+   }
+  ],
+  "shoppingAtEase": {
+   "content": "Support 9am-12am"
+  }
+ },
+ "status": 200
+}

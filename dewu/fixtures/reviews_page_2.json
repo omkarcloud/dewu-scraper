@@ -1,0 +1,111 @@
+{
+ "msg": "Successful",
+ "serviceTimeStamp": 1795779450696,
+ "code": 200,
+ "data": {
+  "total": 22,
+  "pages": 2,
+  "contents": [
+   {
+    "images": [],
+    "fromOtherLang": "Translated from other languages",
+    "contentId": "233996_3",
+    "publishDate": "Aug 09, 2025",
+    "bodyParamList": [],
+    "likeCount": 0,
+    "userName": "C***i",
+    "userId": 346920278,
+    "tagList": [
+     {
+      "tagId": 2024,
+      "tagName": "디자인"
+     }
+    ],
+    "score": "5.0",
+    "originType": 3,
+    "reviewData": [
+     "동생에게 사줬는데, 정말 마음에 들어 해요. 클래식 디자인은 절대 유행을 타지 않아요. 모두에게 추천해요."
+    ],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 250",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/01c36785-7c30-01b7-8938-e19c2a70f8fb-160-160.png",
+    "firstLetter": "C",
+    "categoryId": 38,
+    "trackingId": "346920278"
+   },
+   {
+    "userTagList": [
+     {
+      "tagCode": "RECEIVE_TODAY",
+      "tagName": "Reviewed on delivery"
+     }
+    ],
+    "contentId": "1566627183_2",
+    "publishDate": "Nov 11, 2026",
+    "bodyParamList": [],
+    "likeCount": 0,
+    "userName": "B***m",
+    "userId": 1004101514399849,
+    "sizeFeelingText": "Fit:True to Size",
+    "score": "5.0",
+    "originType": 2,
+    "reviewData": [],
+    "productParamList": [
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "KR 250",
+      "frontLocalName": "사이즈"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "정품 신발 박스 포함",
+      "frontLocalName": "에디션"
+     },
+     {
+      "isJumpSpuFlag": false,
+      "frontLocalValue": "화이트",
+      "frontLocalName": "색상"
+     }
+    ],
+    "poizonReply": "",
+    "spuId": 60672682,
+    "likeStatus": 3,
+    "userIcon": "https://cdn.poizon.com/node-common/a34a9a06-2ac1-9fd7-910e-f0e7a8d9e932-160-160.png",
+    "firstLetter": "B",
+    "categoryId": 38,
+    "trackingId": "1566627183"
+   }
+  ],
+  "extra": {
+   "tagIds": [
+    2194,
+    2024,
+    2036,
+    2117,
+    2082,
+    2132,
+    2298,
+    2936,
+    2064,
+    2219,
+    2532,
+    2925
+   ]
+  },
+  "pageSize": 20,
+  "pageNum": 2
+ },
+ "status": 200
+}

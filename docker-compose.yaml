@@ -1,0 +1,12 @@
+services:
+  dewu-scraper:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      # Dewu Scraper needs a rotating datacenter proxy: Dewu gives one IP a captcha for 10 minutes
+      # after 70 to 119 searches or category lists in a row, so the scraper takes a fresh connection,
+      # and with it a fresh IP, every 50 of them. Uncomment and put yours here:
+      # - DEWU_PROXY=http://user:pass@host:port

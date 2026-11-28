@@ -1,0 +1,6075 @@
+{
+ "msg": "Successful",
+ "serviceTimeStamp": 1795779457969,
+ "code": 200,
+ "data": {
+  "categoryTitleFromUrl": "Sneakers for Women‘s & Men's | Buy New - POIZON",
+  "appBreadcrumbsResp": {
+   "frontLevel1CategoryInfo": {
+    "name": "Sneakers",
+    "id": 500000091,
+    "seoH1Title": "POIZON에서 맘에 쏙 드는 스니커즈를 만나보세요! 에어 조던, 아디다스, 나이키, 이지 등 핫한 브랜드부터 숨겨진 인기템까지, POIZON은 오직 정품만을 제공합니다. 최고의 가격에 넉넉한 재고로 지금바로 원하는 실발을 GET!",
+    "url": "/category/sneakers"
+   }
+  },
+  "globalFacets": [
+   {
+    "name": "Category",
+    "type": 2,
+    "items": [
+     {
+      "name": "Running",
+      "count": 628,
+      "value": "500000375"
+     },
+     {
+      "name": "Skateboarding",
+      "count": 1126,
+      "value": "500000371"
+     },
+     {
+      "name": "Basketball",
+      "count": 142,
+      "value": "500000369"
+     },
+     {
+      "name": "Lifestyle",
+      "count": 1300,
+      "value": "500000373"
+     },
+     {
+      "name": "Cleats",
+      "count": 56,
+      "value": "500000379"
+     },
+     {
+      "name": "Training",
+      "count": 111,
+      "value": "500000377"
+     },
+     {
+      "name": "Outdoors",
+      "count": 129,
+      "value": "500000381"
+     }
+    ],
+    "key": "frontCategoryIds",
+    "unfold": true
+   },
+   {
+    "name": "Brands",
+    "type": 2,
+    "items": [
+     {
+      "name": "Nike",
+      "count": 228,
+      "value": "144"
+     },
+     {
+      "name": "New Balance",
+      "count": 99,
+      "value": "4"
+     },
+     {
+      "name": "Li-Ning",
+      "count": 69,
+      "value": "33"
+     },
+     {
+      "name": "Adidas Originals",
+      "count": 72,
+      "value": "494"
+     },
+     {
+      "name": "ANTA",
+      "count": 59,
+      "value": "34"
+     },
+     {
+      "name": "Converse",
+      "count": 68,
+      "value": "176"
+     },
+     {
+      "name": "Jordan",
+      "count": 30,
+      "value": "13"
+     },
+     {
+      "name": "Adidas",
+      "count": 120,
+      "value": "3"
+     },
+     {
+      "name": "PUMA",
+      "count": 107,
+      "value": "2"
+     },
+     {
+      "name": "XTEP",
+      "count": 28,
+      "value": "10239"
+     },
+     {
+      "name": "PEAK",
+      "count": 7,
+      "value": "36"
+     },
+     {
+      "name": "Vans",
+      "count": 59,
+      "value": "9"
+     },
+     {
+      "name": "WARRIOR",
+      "count": 35,
+      "value": "1000460"
+     },
+     {
+      "name": "Adidas Neo",
+      "count": 5,
+      "value": "10139"
+     },
+     {
+      "name": "Erke",
+      "count": 27,
+      "value": "1002493"
+     },
+     {
+      "name": "Skechers",
+      "count": 107,
+      "value": "10336"
+     },
+     {
+      "name": "FILA",
+      "count": 34,
+      "value": "1318"
+     },
+     {
+      "name": "361°",
+      "count": 49,
+      "value": "10242"
+     },
+     {
+      "name": "QIAODAN",
+      "count": 22,
+      "value": "1011748"
+     },
+     {
+      "name": "ASICS",
+      "count": 73,
+      "value": "8"
+     },
+     {
+      "name": "Onitsuka Tiger",
+      "count": 17,
+      "value": "10098"
+     },
+     {
+      "name": "Kappa",
+      "count": 7,
+      "value": "10387"
+     },
+     {
+      "name": "SALOMON",
+      "count": 5,
+      "value": "1000079"
+     },
+     {
+      "name": "Mizuno",
+      "count": 36,
+      "value": "10329"
+     },
+     {
+      "name": "Under Armour",
+      "count": 24,
+      "value": "7"
+     },
+     {
+      "name": "HUANQIU",
+      "count": 17,
+      "value": "1011738"
+     },
+     {
+      "name": "Y-3",
+      "count": 5,
+      "value": "10002"
+     },
+     {
+      "name": "HOKA ONE ONE",
+      "count": 6,
+      "value": "10246"
+     },
+     {
+      "name": "Saucony",
+      "count": 27,
+      "value": "10480"
+     },
+     {
+      "name": "C°BANNER",
+      "count": 11,
+      "value": "1008431"
+     },
+     {
+      "name": "Ecco",
+      "count": 27,
+      "value": "1003866"
+     },
+     {
+      "name": "CAMEL",
+      "count": 10,
+      "value": "1009343"
+     },
+     {
+      "name": "Balenciaga",
+      "count": 12,
+      "value": "10012"
+     },
+     {
+      "name": "Palladium",
+      "count": 7,
+      "value": "1000637"
+     },
+     {
+      "name": "On",
+      "count": 5,
+      "value": "1000654"
+     },
+     {
+      "name": "Reebok",
+      "count": 52,
+      "value": "6"
+     },
+     {
+      "name": "PRADA",
+      "count": 7,
+      "value": "10010"
+     },
+     {
+      "name": "LOUIS VUITTON",
+      "count": 7,
+      "value": "10176"
+     },
+     {
+      "name": "HOGAN",
+      "count": 11,
+      "value": "1004217"
+     },
+     {
+      "name": "Golden Goose",
+      "count": 18,
+      "value": "10100"
+     },
+     {
+      "name": "OFF-WHITE",
+      "count": 7,
+      "value": "1245"
+     },
+     {
+      "name": "EMPORIO ARMANI",
+      "count": 6,
+      "value": "10116"
+     },
+     {
+      "name": "Timberland",
+      "count": 13,
+      "value": "10065"
+     },
+     {
+      "name": "MERRELL",
+      "count": 6,
+      "value": "1004788"
+     },
+     {
+      "name": "CKJ CALVIN KLEIN JEANS",
+      "count": 5,
+      "value": "1045173"
+     },
+     {
+      "name": "PREMIATA",
+      "count": 5,
+      "value": "1009104"
+     },
+     {
+      "name": "DAPHNE",
+      "count": 12,
+      "value": "1008772"
+     },
+     {
+      "name": "HUGO BOSS",
+      "count": 8,
+      "value": "10446"
+     },
+     {
+      "name": "AUTRY",
+      "count": 6,
+      "value": "1007818"
+     },
+     {
+      "name": "CAMPER",
+      "count": 5,
+      "value": "1005502"
+     },
+     {
+      "name": "Polo Ralph Lauren",
+      "count": 6,
+      "value": "1001716"
+     },
+     {
+      "name": "AOKANG",
+      "count": 5,
+      "value": "1012210"
+     },
+     {
+      "name": "SylphlikeLoli",
+      "count": 12,
+      "value": "1004473"
+     },
+     {
+      "name": "Semir",
+      "count": 6,
+      "value": "1022550"
+     },
+     {
+      "name": "GEOX",
+      "count": 5,
+      "value": "1006447"
+     },
+     {
+      "name": "Hotwind",
+      "count": 5,
+      "value": "1011227"
+     },
+     {
+      "name": "Gabor",
+      "count": 5,
+      "value": "1017831"
+     }
+    ],
+    "key": "brandIds",
+    "unfold": true
+   },
+   {
+    "name": "Gender",
+    "type": 2,
+    "items": [
+     {
+      "name": "Unisex",
+      "count": 1610,
+      "value": "1"
+     },
+     {
+      "name": "Men",
+      "count": 3048,
+      "value": "2"
+     },
+     {
+      "name": "Women",
+      "count": 2342,
+      "value": "3"
+     }
+    ],
+    "key": "fitIds",
+    "unfold": true
+   },
+   {
+    "name": "Shoes",
+    "type": 2,
+    "items": [
+     {
+      "name": "215",
+      "count": 42,
+      "value": "215"
+     },
+     {
+      "name": "220",
+      "count": 236,
+      "value": "220"
+     },
+     {
+      "name": "225",
+      "count": 282,
+      "value": "225"
+     },
+     {
+      "name": "227.5",
+      "count": 10,
+      "value": "227.5"
+     },
+     {
+      "name": "230",
+      "count": 330,
+      "value": "230"
+     },
+     {
+      "name": "233",
+      "count": 6,
+      "value": "233"
+     },
+     {
+      "name": "235",
+      "count": 266,
+      "value": "235"
+     },
+     {
+      "name": "236",
+      "count": 6,
+      "value": "236"
+     },
+     {
+      "name": "240",
+      "count": 292,
+      "value": "240"
+     },
+     {
+      "name": "245",
+      "count": 348,
+      "value": "245"
+     },
+     {
+      "name": "250",
+      "count": 408,
+      "value": "250"
+     },
+     {
+      "name": "252.5",
+      "count": 22,
+      "value": "252.5"
+     },
+     {
+      "name": "255",
+      "count": 408,
+      "value": "255"
+     },
+     {
+      "name": "260",
+      "count": 406,
+      "value": "260"
+     },
+     {
+      "name": "265",
+      "count": 440,
+      "value": "265"
+     },
+     {
+      "name": "270",
+      "count": 424,
+      "value": "270"
+     },
+     {
+      "name": "275",
+      "count": 350,
+      "value": "275"
+     },
+     {
+      "name": "280",
+      "count": 354,
+      "value": "280"
+     },
+     {
+      "name": "282.5",
+      "count": 16,
+      "value": "282.5"
+     },
+     {
+      "name": "285",
+      "count": 290,
+      "value": "285"
+     },
+     {
+      "name": "290",
+      "count": 246,
+      "value": "290"
+     },
+     {
+      "name": "295",
+      "count": 130,
+      "value": "295"
+     },
+     {
+      "name": "300",
+      "count": 116,
+      "value": "300"
+     },
+     {
+      "name": "305",
+      "count": 34,
+      "value": "305"
+     },
+     {
+      "name": "310",
+      "count": 60,
+      "value": "310"
+     },
+     {
+      "name": "320",
+      "count": 12,
+      "value": "320"
+     }
+    ],
+    "key": "shoesSizes",
+    "unfold": true
+   },
+   {
+    "name": "Price",
+    "type": 1,
+    "items": [
+     {
+      "name": "0원",
+      "count": 0,
+      "value": "0"
+     },
+     {
+      "name": "11,074,196원",
+      "count": 0,
+      "value": "11074196"
+     }
+    ],
+    "key": "priceRange",
+    "unfold": true
+   }
+  ],
+  "searchFromV1Resp": {
+   "noResultsTitle": "No results for \"null\"",
+   "refreshUrl": "",
+   "noResultsTips": "Please check the spelling or use more general keywords.",
+   "acmResp": {
+    "requestId": "7f918855d4b6bce3"
+   },
+   "searchTracer": {
+    "trackingInfo": "{\"request\":{\"scene\":1,\"brandIds\":[],\"categoryIds\":[],\"frontLevel1CategoryIds\":[500000091],\"frontLevel2CategoryIds\":[],\"frontLevel3CategoryIds\":[],\"mixedFrontCategoryIds\":[],\"seriesIds\":[],\"fitIds\":[],\"sortType\":0,\"sortMode\":1}}",
+    "requestId": "7f918855d4b6bce3"
+   },
+   "aggTotal": 1500,
+   "sortTabInfo": {
+    "tabSortMappings": [
+     {
+      "sortType": 0,
+      "tabText": "Recommended",
+      "sortModes": [
+       {
+        "sortMode": 1
+       }
+      ]
+     },
+     {
+      "sortType": 1,
+      "tabText": "Best Selling",
+      "sortModes": [
+       {
+        "sortMode": 1
+       }
+      ]
+     },
+     {
+      "sortType": 4,
+      "tabText": "Price",
+      "sortModes": [
+       {
+        "tabText": "low to high",
+        "sortMode": 0
+       },
+       {
+        "tabText": "high to low",
+        "sortMode": 1
+       }
+      ]
+     },
+     {
+      "sortType": 3,
+      "tabText": "New In",
+      "sortModes": [
+       {
+        "sortMode": 1
+       }
+      ]
+     }
+    ],
+    "sortTitle": "Sort By"
+   },
+   "facetList": [
+    {
+     "module": "filter_have_price",
+     "name": "In-stock only",
+     "defaultShow": true,
+     "type": 5,
+     "items": [
+      {
+       "name": "In-stock only",
+       "count": 0,
+       "btnType": 1,
+       "value": "0"
+      }
+     ],
+     "nested": false,
+     "key": "filterHavePrice",
+     "unfold": true
+    },
+    {
+     "module": "size",
+     "name": "Size",
+     "defaultShow": true,
+     "items": [],
+     "nested": true,
+     "nestedFacets": [
+      {
+       "module": "shoes_size",
+       "name": "Shoes",
+       "defaultShow": true,
+       "items": [],
+       "nested": true,
+       "nestedFacets": [
+        {
+         "module": "core_size",
+         "name": "Common",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "230",
+           "count": 1206,
+           "btnType": 1,
+           "value": "230"
+          },
+          {
+           "name": "235",
+           "count": 1020,
+           "btnType": 1,
+           "value": "235"
+          },
+          {
+           "name": "240",
+           "count": 1252,
+           "btnType": 1,
+           "value": "240"
+          },
+          {
+           "name": "245",
+           "count": 1654,
+           "btnType": 1,
+           "value": "245"
+          },
+          {
+           "name": "265",
+           "count": 1792,
+           "btnType": 1,
+           "value": "265"
+          },
+          {
+           "name": "270",
+           "count": 1740,
+           "btnType": 1,
+           "value": "270"
+          },
+          {
+           "name": "275",
+           "count": 1614,
+           "btnType": 1,
+           "value": "275"
+          },
+          {
+           "name": "280",
+           "count": 1672,
+           "btnType": 1,
+           "value": "280"
+          }
+         ],
+         "nested": false,
+         "key": "shoesSizes",
+         "unfold": true
+        },
+        {
+         "module": "all_size",
+         "name": "All",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "210",
+           "count": 114,
+           "btnType": 1,
+           "value": "210"
+          },
+          {
+           "name": "215",
+           "count": 232,
+           "btnType": 1,
+           "value": "215"
+          },
+          {
+           "name": "220",
+           "count": 772,
+           "btnType": 1,
+           "value": "220"
+          },
+          {
+           "name": "225",
+           "count": 1038,
+           "btnType": 1,
+           "value": "225"
+          },
+          {
+           "name": "227.5",
+           "count": 12,
+           "btnType": 1,
+           "value": "227.5"
+          },
+          {
+           "name": "233",
+           "count": 34,
+           "btnType": 1,
+           "value": "233"
+          },
+          {
+           "name": "236",
+           "count": 32,
+           "btnType": 1,
+           "value": "236"
+          },
+          {
+           "name": "250",
+           "count": 1828,
+           "btnType": 1,
+           "value": "250"
+          },
+          {
+           "name": "252.5",
+           "count": 80,
+           "btnType": 1,
+           "value": "252.5"
+          },
+          {
+           "name": "255",
+           "count": 1864,
+           "btnType": 1,
+           "value": "255"
+          },
+          {
+           "name": "257",
+           "count": 12,
+           "btnType": 1,
+           "value": "257"
+          },
+          {
+           "name": "257.5",
+           "count": 28,
+           "btnType": 1,
+           "value": "257.5"
+          },
+          {
+           "name": "260",
+           "count": 1786,
+           "btnType": 1,
+           "value": "260"
+          },
+          {
+           "name": "267",
+           "count": 16,
+           "btnType": 1,
+           "value": "267"
+          },
+          {
+           "name": "282.5",
+           "count": 74,
+           "btnType": 1,
+           "value": "282.5"
+          },
+          {
+           "name": "285",
+           "count": 1480,
+           "btnType": 1,
+           "value": "285"
+          },
+          {
+           "name": "290",
+           "count": 1456,
+           "btnType": 1,
+           "value": "290"
+          },
+          {
+           "name": "295",
+           "count": 1140,
+           "btnType": 1,
+           "value": "295"
+          },
+          {
+           "name": "300",
+           "count": 1160,
+           "btnType": 1,
+           "value": "300"
+          },
+          {
+           "name": "305",
+           "count": 742,
+           "btnType": 1,
+           "value": "305"
+          },
+          {
+           "name": "310",
+           "count": 862,
+           "btnType": 1,
+           "value": "310"
+          },
+          {
+           "name": "315",
+           "count": 430,
+           "btnType": 1,
+           "value": "315"
+          },
+          {
+           "name": "320",
+           "count": 532,
+           "btnType": 1,
+           "value": "320"
+          },
+          {
+           "name": "325",
+           "count": 132,
+           "btnType": 1,
+           "value": "325"
+          },
+          {
+           "name": "330",
+           "count": 298,
+           "btnType": 1,
+           "value": "330"
+          },
+          {
+           "name": "335",
+           "count": 104,
+           "btnType": 1,
+           "value": "335"
+          },
+          {
+           "name": "340",
+           "count": 130,
+           "btnType": 1,
+           "value": "340"
+          },
+          {
+           "name": "345",
+           "count": 62,
+           "btnType": 1,
+           "value": "345"
+          },
+          {
+           "name": "350",
+           "count": 84,
+           "btnType": 1,
+           "value": "350"
+          },
+          {
+           "name": "360",
+           "count": 28,
+           "btnType": 1,
+           "value": "360"
+          }
+         ],
+         "nested": false,
+         "key": "shoesSizes",
+         "unfold": true
+        }
+       ],
+       "key": "shoesSizes",
+       "unfold": true
+      }
+     ],
+     "key": "sizeProperties",
+     "unfold": true
+    },
+    {
+     "module": "fit_type",
+     "name": "Gender",
+     "defaultShow": true,
+     "type": 2,
+     "items": [
+      {
+       "name": "Unisex",
+       "count": 1592,
+       "btnType": 1,
+       "value": "1"
+      },
+      {
+       "name": "Men's",
+       "count": 3036,
+       "btnType": 1,
+       "value": "2"
+      },
+      {
+       "name": "Women's",
+       "count": 2372,
+       "btnType": 1,
+       "value": "3"
+      }
+     ],
+     "nested": false,
+     "key": "fitIds",
+     "unfold": true
+    },
+    {
+     "module": "category",
+     "name": "Category",
+     "defaultShow": true,
+     "items": [],
+     "nested": true,
+     "nestedFacets": [
+      {
+       "module": "l3_category_group_by_l1_500000091",
+       "name": "Sneakers",
+       "defaultShow": true,
+       "type": 2,
+       "items": [
+        {
+         "name": "All",
+         "count": 0,
+         "btnType": 2,
+         "value": "500000091"
+        },
+        {
+         "name": "Running",
+         "count": 632,
+         "btnType": 1,
+         "value": "500000375"
+        },
+        {
+         "name": "Skateboarding",
+         "count": 1107,
+         "btnType": 1,
+         "value": "500000371"
+        },
+        {
+         "name": "Basketball",
+         "count": 148,
+         "btnType": 1,
+         "value": "500000369"
+        },
+        {
+         "name": "Lifestyle",
+         "count": 1306,
+         "btnType": 1,
+         "value": "500000373"
+        },
+        {
+         "name": "Training",
+         "count": 112,
+         "btnType": 1,
+         "value": "500000377"
+        },
+        {
+         "name": "Cleats",
+         "count": 60,
+         "btnType": 1,
+         "value": "500000379"
+        },
+        {
+         "name": "Outdoors",
+         "count": 127,
+         "btnType": 1,
+         "value": "500000381"
+        }
+       ],
+       "nested": false,
+       "value": "500000091",
+       "key": "frontCategoryIds",
+       "unfold": true
+      }
+     ],
+     "key": "frontCategoryIds",
+     "unfold": true
+    },
+    {
+     "module": "brand",
+     "name": "Brands",
+     "defaultShow": true,
+     "items": [],
+     "nested": true,
+     "nestedFacets": [
+      {
+       "module": "featured_brands",
+       "name": "Featured",
+       "defaultShow": true,
+       "type": 2,
+       "items": [
+        {
+         "name": "Nike",
+         "count": 231,
+         "btnType": 1,
+         "value": "144"
+        },
+        {
+         "name": "New Balance",
+         "count": 90,
+         "btnType": 1,
+         "value": "4"
+        },
+        {
+         "name": "Li-Ning",
+         "count": 68,
+         "btnType": 1,
+         "value": "33"
+        },
+        {
+         "name": "Adidas Originals",
+         "count": 69,
+         "btnType": 1,
+         "value": "494"
+        },
+        {
+         "name": "ANTA",
+         "count": 56,
+         "btnType": 1,
+         "value": "34"
+        },
+        {
+         "name": "Converse",
+         "count": 66,
+         "btnType": 1,
+         "value": "176"
+        },
+        {
+         "name": "Jordan",
+         "count": 33,
+         "btnType": 1,
+         "value": "13"
+        },
+        {
+         "name": "Adidas",
+         "count": 121,
+         "btnType": 1,
+         "value": "3"
+        },
+        {
+         "name": "Adidas Neo",
+         "count": 8,
+         "btnType": 1,
+         "value": "10139"
+        },
+        {
+         "name": "PUMA",
+         "count": 109,
+         "btnType": 1,
+         "value": "2"
+        },
+        {
+         "name": "XTEP",
+         "count": 31,
+         "btnType": 1,
+         "value": "10239"
+        },
+        {
+         "name": "Vans",
+         "count": 51,
+         "btnType": 1,
+         "value": "9"
+        },
+        {
+         "name": "WARRIOR",
+         "count": 36,
+         "btnType": 1,
+         "value": "1000460"
+        },
+        {
+         "name": "Skechers",
+         "count": 108,
+         "btnType": 1,
+         "value": "10336"
+        },
+        {
+         "name": "QIAODAN",
+         "count": 24,
+         "btnType": 1,
+         "value": "1011748"
+        }
+       ],
+       "nested": false,
+       "key": "brandIds",
+       "unfold": true
+      },
+      {
+       "module": "all_brands",
+       "name": "All",
+       "defaultShow": true,
+       "type": 2,
+       "items": [],
+       "nested": true,
+       "nestedFacets": [
+        {
+         "module": "brand_group_first_letter_A",
+         "name": "A",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Adidas Originals",
+           "count": 69,
+           "btnType": 1,
+           "value": "494"
+          },
+          {
+           "name": "ANTA",
+           "count": 56,
+           "btnType": 1,
+           "value": "34"
+          },
+          {
+           "name": "Adidas",
+           "count": 121,
+           "btnType": 1,
+           "value": "3"
+          },
+          {
+           "name": "Adidas Neo",
+           "count": 8,
+           "btnType": 1,
+           "value": "10139"
+          },
+          {
+           "name": "ASICS",
+           "count": 73,
+           "btnType": 1,
+           "value": "8"
+          },
+          {
+           "name": "AUTRY",
+           "count": 6,
+           "btnType": 1,
+           "value": "1007818"
+          },
+          {
+           "name": "AOKANG",
+           "count": 5,
+           "btnType": 1,
+           "value": "1012210"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_B",
+         "name": "B",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Balenciaga",
+           "count": 11,
+           "btnType": 1,
+           "value": "10012"
+          },
+          {
+           "name": "Brooks",
+           "count": 5,
+           "btnType": 1,
+           "value": "1012532"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_C",
+         "name": "C",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Converse",
+           "count": 66,
+           "btnType": 1,
+           "value": "176"
+          },
+          {
+           "name": "C°BANNER",
+           "count": 12,
+           "btnType": 1,
+           "value": "1008431"
+          },
+          {
+           "name": "Champion",
+           "count": 5,
+           "btnType": 1,
+           "value": "1310"
+          },
+          {
+           "name": "CAMEL",
+           "count": 8,
+           "btnType": 1,
+           "value": "1009343"
+          },
+          {
+           "name": "CKJ CALVIN KLEIN JEANS",
+           "count": 5,
+           "btnType": 1,
+           "value": "1045173"
+          },
+          {
+           "name": "CAMPER",
+           "count": 6,
+           "btnType": 1,
+           "value": "1005502"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_D",
+         "name": "D",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "DAPHNE",
+           "count": 11,
+           "btnType": 1,
+           "value": "1008772"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_E",
+         "name": "E",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Erke",
+           "count": 28,
+           "btnType": 1,
+           "value": "1002493"
+          },
+          {
+           "name": "Ecco",
+           "count": 26,
+           "btnType": 1,
+           "value": "1003866"
+          },
+          {
+           "name": "EMPORIO ARMANI",
+           "count": 5,
+           "btnType": 1,
+           "value": "10116"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_F",
+         "name": "F",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "FILA",
+           "count": 34,
+           "btnType": 1,
+           "value": "1318"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_G",
+         "name": "G",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Golden Goose",
+           "count": 18,
+           "btnType": 1,
+           "value": "10100"
+          },
+          {
+           "name": "Gabor",
+           "count": 5,
+           "btnType": 1,
+           "value": "1017831"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_H",
+         "name": "H",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "HUANQIU",
+           "count": 17,
+           "btnType": 1,
+           "value": "1011738"
+          },
+          {
+           "name": "HOGAN",
+           "count": 8,
+           "btnType": 1,
+           "value": "1004217"
+          },
+          {
+           "name": "HUGO BOSS",
+           "count": 5,
+           "btnType": 1,
+           "value": "10446"
+          },
+          {
+           "name": "Hotwind",
+           "count": 6,
+           "btnType": 1,
+           "value": "1011227"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_J",
+         "name": "J",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Jordan",
+           "count": 33,
+           "btnType": 1,
+           "value": "13"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_K",
+         "name": "K",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Kappa",
+           "count": 7,
+           "btnType": 1,
+           "value": "10387"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_L",
+         "name": "L",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Li-Ning",
+           "count": 68,
+           "btnType": 1,
+           "value": "33"
+          },
+          {
+           "name": "LOUIS VUITTON",
+           "count": 8,
+           "btnType": 1,
+           "value": "10176"
+          },
+          {
+           "name": "LOEWE",
+           "count": 5,
+           "btnType": 1,
+           "value": "10320"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_M",
+         "name": "M",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Mizuno",
+           "count": 36,
+           "btnType": 1,
+           "value": "10329"
+          },
+          {
+           "name": "MERRELL",
+           "count": 9,
+           "btnType": 1,
+           "value": "1004788"
+          },
+          {
+           "name": "MICHAEL KORS",
+           "count": 5,
+           "btnType": 1,
+           "value": "10230"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_N",
+         "name": "N",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Nike",
+           "count": 231,
+           "btnType": 1,
+           "value": "144"
+          },
+          {
+           "name": "New Balance",
+           "count": 90,
+           "btnType": 1,
+           "value": "4"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_O",
+         "name": "O",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Onitsuka Tiger",
+           "count": 16,
+           "btnType": 1,
+           "value": "10098"
+          },
+          {
+           "name": "On",
+           "count": 10,
+           "btnType": 1,
+           "value": "1000654"
+          },
+          {
+           "name": "OFF-WHITE",
+           "count": 7,
+           "btnType": 1,
+           "value": "1245"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_P",
+         "name": "P",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "PUMA",
+           "count": 109,
+           "btnType": 1,
+           "value": "2"
+          },
+          {
+           "name": "PEAK",
+           "count": 13,
+           "btnType": 1,
+           "value": "36"
+          },
+          {
+           "name": "Palladium",
+           "count": 6,
+           "btnType": 1,
+           "value": "1000637"
+          },
+          {
+           "name": "PRADA",
+           "count": 7,
+           "btnType": 1,
+           "value": "10010"
+          },
+          {
+           "name": "PREMIATA",
+           "count": 5,
+           "btnType": 1,
+           "value": "1009104"
+          },
+          {
+           "name": "Polo Ralph Lauren",
+           "count": 5,
+           "btnType": 1,
+           "value": "1001716"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_Q",
+         "name": "Q",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "QIAODAN",
+           "count": 24,
+           "btnType": 1,
+           "value": "1011748"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_R",
+         "name": "R",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Reebok",
+           "count": 50,
+           "btnType": 1,
+           "value": "6"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_S",
+         "name": "S",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Skechers",
+           "count": 108,
+           "btnType": 1,
+           "value": "10336"
+          },
+          {
+           "name": "SALOMON",
+           "count": 11,
+           "btnType": 1,
+           "value": "1000079"
+          },
+          {
+           "name": "Saucony",
+           "count": 29,
+           "btnType": 1,
+           "value": "10480"
+          },
+          {
+           "name": "SylphlikeLoli",
+           "count": 11,
+           "btnType": 1,
+           "value": "1004473"
+          },
+          {
+           "name": "Semir",
+           "count": 6,
+           "btnType": 1,
+           "value": "1022550"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_T",
+         "name": "T",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Timberland",
+           "count": 13,
+           "btnType": 1,
+           "value": "10065"
+          },
+          {
+           "name": "THE NORTH FACE",
+           "count": 5,
+           "btnType": 1,
+           "value": "45"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_U",
+         "name": "U",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Under Armour",
+           "count": 26,
+           "btnType": 1,
+           "value": "7"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_V",
+         "name": "V",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Vans",
+           "count": 51,
+           "btnType": 1,
+           "value": "9"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_W",
+         "name": "W",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "WARRIOR",
+           "count": 36,
+           "btnType": 1,
+           "value": "1000460"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_X",
+         "name": "X",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "XTEP",
+           "count": 31,
+           "btnType": 1,
+           "value": "10239"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_Y",
+         "name": "Y",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Y-3",
+           "count": 5,
+           "btnType": 1,
+           "value": "10002"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_#",
+         "name": "#",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "361°",
+           "count": 50,
+           "btnType": 1,
+           "value": "10242"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        }
+       ],
+       "key": "brandIds",
+       "unfold": true
+      }
+     ],
+     "key": "brandIds",
+     "unfold": true
+    },
+    {
+     "module": "main_color",
+     "name": "Color",
+     "defaultShow": true,
+     "type": 2,
+     "items": [
+      {
+       "name": "Beige",
+       "count": 778,
+       "label": "#FBF2D3",
+       "btnType": 1,
+       "value": "Beige"
+      },
+      {
+       "name": "Black",
+       "count": 2240,
+       "label": "#14151A",
+       "btnType": 1,
+       "value": "Black"
+      },
+      {
+       "name": "Blue",
+       "count": 734,
+       "label": "#3D86E7",
+       "btnType": 1,
+       "value": "Blue"
+      },
+      {
+       "name": "Brown",
+       "count": 532,
+       "label": "#845F57",
+       "btnType": 1,
+       "value": "Brown"
+      },
+      {
+       "name": "Cyan",
+       "count": 18,
+       "label": "#8EF1F1",
+       "btnType": 1,
+       "value": "Cyan"
+      },
+      {
+       "name": "Gold",
+       "count": 42,
+       "labelUrl": "https://cdn.poizon.com/node-common/51e4e13d-b754-3d20-0cce-21566625d831-36-36.jpeg",
+       "btnType": 1,
+       "value": "Gold"
+      },
+      {
+       "name": "Gray",
+       "count": 702,
+       "label": "#D7D5CA",
+       "btnType": 1,
+       "value": "Gray"
+      },
+      {
+       "name": "Green",
+       "count": 310,
+       "label": "#78BB53",
+       "btnType": 1,
+       "value": "Green"
+      },
+      {
+       "name": "Orange",
+       "count": 74,
+       "label": "#FF9500",
+       "btnType": 1,
+       "value": "Orange"
+      },
+      {
+       "name": "Pink",
+       "count": 300,
+       "label": "#F6AFCC",
+       "btnType": 1,
+       "value": "Pink"
+      },
+      {
+       "name": "Purple",
+       "count": 170,
+       "label": "#C361C3",
+       "btnType": 1,
+       "value": "Purple"
+      },
+      {
+       "name": "Red",
+       "count": 344,
+       "label": "#E73A4B",
+       "btnType": 1,
+       "value": "Red"
+      },
+      {
+       "name": "Silver",
+       "count": 122,
+       "labelUrl": "https://cdn.poizon.com/node-common/b8c56b22-fa7a-5b26-f0bb-b7438ba0ef59-36-36.jpeg",
+       "btnType": 1,
+       "value": "Silver"
+      },
+      {
+       "name": "White",
+       "count": 2092,
+       "label": "#FFFFFF",
+       "btnType": 1,
+       "value": "White"
+      },
+      {
+       "name": "Yellow",
+       "count": 210,
+       "label": "#FFEC5B",
+       "btnType": 1,
+       "value": "Yellow"
+      }
+     ],
+     "nested": false,
+     "key": "mainColor",
+     "unfold": true
+    },
+    {
+     "module": "price_range",
+     "name": "Price",
+     "defaultShow": true,
+     "type": 1,
+     "items": [
+      {
+       "name": "$ Low",
+       "count": 0,
+       "btnType": 1,
+       "value": ""
+      },
+      {
+       "name": "$ High",
+       "count": 0,
+       "btnType": 1,
+       "value": ""
+      }
+     ],
+     "nested": false,
+     "key": "priceRange",
+     "unfold": true
+    }
+   ],
+   "pageNum": 2,
+   "facets": [],
+   "facetPanel": [
+    {
+     "module": "filter_have_price",
+     "name": "In-stock only",
+     "defaultShow": true,
+     "type": 5,
+     "items": [
+      {
+       "name": "In-stock only",
+       "count": 0,
+       "btnType": 1,
+       "value": "0"
+      }
+     ],
+     "nested": false,
+     "key": "filterHavePrice",
+     "unfold": true
+    },
+    {
+     "module": "size",
+     "name": "Size",
+     "defaultShow": true,
+     "items": [],
+     "nested": true,
+     "nestedFacets": [
+      {
+       "module": "core_size",
+       "name": "Shoes - Common",
+       "defaultShow": true,
+       "type": 2,
+       "items": [
+        {
+         "name": "230",
+         "count": 1206,
+         "btnType": 1,
+         "value": "230"
+        },
+        {
+         "name": "235",
+         "count": 1020,
+         "btnType": 1,
+         "value": "235"
+        },
+        {
+         "name": "240",
+         "count": 1252,
+         "btnType": 1,
+         "value": "240"
+        },
+        {
+         "name": "245",
+         "count": 1654,
+         "btnType": 1,
+         "value": "245"
+        },
+        {
+         "name": "265",
+         "count": 1792,
+         "btnType": 1,
+         "value": "265"
+        },
+        {
+         "name": "270",
+         "count": 1740,
+         "btnType": 1,
+         "value": "270"
+        },
+        {
+         "name": "275",
+         "count": 1614,
+         "btnType": 1,
+         "value": "275"
+        },
+        {
+         "name": "280",
+         "count": 1672,
+         "btnType": 1,
+         "value": "280"
+        }
+       ],
+       "nested": false,
+       "key": "shoesSizes",
+       "unfold": true
+      },
+      {
+       "module": "all_size",
+       "name": "Shoes - All",
+       "defaultShow": true,
+       "type": 2,
+       "items": [
+        {
+         "name": "210",
+         "count": 114,
+         "btnType": 1,
+         "value": "210"
+        },
+        {
+         "name": "215",
+         "count": 232,
+         "btnType": 1,
+         "value": "215"
+        },
+        {
+         "name": "220",
+         "count": 772,
+         "btnType": 1,
+         "value": "220"
+        },
+        {
+         "name": "225",
+         "count": 1038,
+         "btnType": 1,
+         "value": "225"
+        },
+        {
+         "name": "227.5",
+         "count": 12,
+         "btnType": 1,
+         "value": "227.5"
+        },
+        {
+         "name": "233",
+         "count": 34,
+         "btnType": 1,
+         "value": "233"
+        },
+        {
+         "name": "236",
+         "count": 32,
+         "btnType": 1,
+         "value": "236"
+        },
+        {
+         "name": "250",
+         "count": 1828,
+         "btnType": 1,
+         "value": "250"
+        },
+        {
+         "name": "252.5",
+         "count": 80,
+         "btnType": 1,
+         "value": "252.5"
+        },
+        {
+         "name": "255",
+         "count": 1864,
+         "btnType": 1,
+         "value": "255"
+        },
+        {
+         "name": "257",
+         "count": 12,
+         "btnType": 1,
+         "value": "257"
+        },
+        {
+         "name": "257.5",
+         "count": 28,
+         "btnType": 1,
+         "value": "257.5"
+        },
+        {
+         "name": "260",
+         "count": 1786,
+         "btnType": 1,
+         "value": "260"
+        },
+        {
+         "name": "267",
+         "count": 16,
+         "btnType": 1,
+         "value": "267"
+        },
+        {
+         "name": "282.5",
+         "count": 74,
+         "btnType": 1,
+         "value": "282.5"
+        },
+        {
+         "name": "285",
+         "count": 1480,
+         "btnType": 1,
+         "value": "285"
+        },
+        {
+         "name": "290",
+         "count": 1456,
+         "btnType": 1,
+         "value": "290"
+        },
+        {
+         "name": "295",
+         "count": 1140,
+         "btnType": 1,
+         "value": "295"
+        },
+        {
+         "name": "300",
+         "count": 1160,
+         "btnType": 1,
+         "value": "300"
+        },
+        {
+         "name": "305",
+         "count": 742,
+         "btnType": 1,
+         "value": "305"
+        },
+        {
+         "name": "310",
+         "count": 862,
+         "btnType": 1,
+         "value": "310"
+        },
+        {
+         "name": "315",
+         "count": 430,
+         "btnType": 1,
+         "value": "315"
+        },
+        {
+         "name": "320",
+         "count": 532,
+         "btnType": 1,
+         "value": "320"
+        },
+        {
+         "name": "325",
+         "count": 132,
+         "btnType": 1,
+         "value": "325"
+        },
+        {
+         "name": "330",
+         "count": 298,
+         "btnType": 1,
+         "value": "330"
+        },
+        {
+         "name": "335",
+         "count": 104,
+         "btnType": 1,
+         "value": "335"
+        },
+        {
+         "name": "340",
+         "count": 130,
+         "btnType": 1,
+         "value": "340"
+        },
+        {
+         "name": "345",
+         "count": 62,
+         "btnType": 1,
+         "value": "345"
+        },
+        {
+         "name": "350",
+         "count": 84,
+         "btnType": 1,
+         "value": "350"
+        },
+        {
+         "name": "360",
+         "count": 28,
+         "btnType": 1,
+         "value": "360"
+        }
+       ],
+       "nested": false,
+       "key": "shoesSizes",
+       "unfold": true
+      }
+     ],
+     "key": "sizeProperties",
+     "unfold": true
+    },
+    {
+     "module": "fit_type",
+     "name": "Gender",
+     "defaultShow": true,
+     "type": 2,
+     "items": [
+      {
+       "name": "Unisex",
+       "count": 1592,
+       "btnType": 1,
+       "value": "1"
+      },
+      {
+       "name": "Men's",
+       "count": 3036,
+       "btnType": 1,
+       "value": "2"
+      },
+      {
+       "name": "Women's",
+       "count": 2372,
+       "btnType": 1,
+       "value": "3"
+      }
+     ],
+     "nested": false,
+     "key": "fitIds",
+     "unfold": true
+    },
+    {
+     "module": "category",
+     "name": "Category",
+     "defaultShow": true,
+     "items": [],
+     "nested": true,
+     "nestedFacets": [
+      {
+       "module": "l3_category_group_by_l1_500000091",
+       "name": "Sneakers",
+       "defaultShow": true,
+       "type": 2,
+       "items": [
+        {
+         "name": "All",
+         "count": 0,
+         "btnType": 2,
+         "value": "500000091"
+        },
+        {
+         "name": "Running",
+         "count": 632,
+         "btnType": 1,
+         "value": "500000375"
+        },
+        {
+         "name": "Skateboarding",
+         "count": 1107,
+         "btnType": 1,
+         "value": "500000371"
+        },
+        {
+         "name": "Basketball",
+         "count": 148,
+         "btnType": 1,
+         "value": "500000369"
+        },
+        {
+         "name": "Lifestyle",
+         "count": 1306,
+         "btnType": 1,
+         "value": "500000373"
+        },
+        {
+         "name": "Training",
+         "count": 112,
+         "btnType": 1,
+         "value": "500000377"
+        },
+        {
+         "name": "Cleats",
+         "count": 60,
+         "btnType": 1,
+         "value": "500000379"
+        },
+        {
+         "name": "Outdoors",
+         "count": 127,
+         "btnType": 1,
+         "value": "500000381"
+        }
+       ],
+       "nested": false,
+       "value": "500000091",
+       "key": "frontCategoryIds",
+       "unfold": true
+      }
+     ],
+     "key": "frontCategoryIds",
+     "unfold": true
+    },
+    {
+     "module": "brand",
+     "name": "Brands",
+     "defaultShow": true,
+     "items": [],
+     "nested": true,
+     "nestedFacets": [
+      {
+       "module": "featured_brands",
+       "name": "Featured",
+       "defaultShow": true,
+       "type": 2,
+       "items": [
+        {
+         "name": "Nike",
+         "count": 231,
+         "btnType": 1,
+         "value": "144"
+        },
+        {
+         "name": "New Balance",
+         "count": 90,
+         "btnType": 1,
+         "value": "4"
+        },
+        {
+         "name": "Li-Ning",
+         "count": 68,
+         "btnType": 1,
+         "value": "33"
+        },
+        {
+         "name": "Adidas Originals",
+         "count": 69,
+         "btnType": 1,
+         "value": "494"
+        },
+        {
+         "name": "ANTA",
+         "count": 56,
+         "btnType": 1,
+         "value": "34"
+        },
+        {
+         "name": "Converse",
+         "count": 66,
+         "btnType": 1,
+         "value": "176"
+        },
+        {
+         "name": "Jordan",
+         "count": 33,
+         "btnType": 1,
+         "value": "13"
+        },
+        {
+         "name": "Adidas",
+         "count": 121,
+         "btnType": 1,
+         "value": "3"
+        },
+        {
+         "name": "Adidas Neo",
+         "count": 8,
+         "btnType": 1,
+         "value": "10139"
+        },
+        {
+         "name": "PUMA",
+         "count": 109,
+         "btnType": 1,
+         "value": "2"
+        },
+        {
+         "name": "XTEP",
+         "count": 31,
+         "btnType": 1,
+         "value": "10239"
+        },
+        {
+         "name": "Vans",
+         "count": 51,
+         "btnType": 1,
+         "value": "9"
+        },
+        {
+         "name": "WARRIOR",
+         "count": 36,
+         "btnType": 1,
+         "value": "1000460"
+        },
+        {
+         "name": "Skechers",
+         "count": 108,
+         "btnType": 1,
+         "value": "10336"
+        },
+        {
+         "name": "QIAODAN",
+         "count": 24,
+         "btnType": 1,
+         "value": "1011748"
+        }
+       ],
+       "nested": false,
+       "key": "brandIds",
+       "unfold": true
+      },
+      {
+       "module": "all_brands",
+       "name": "All",
+       "defaultShow": true,
+       "items": [],
+       "nested": true,
+       "nestedFacets": [
+        {
+         "module": "brand_group_first_letter_A",
+         "name": "A",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Adidas Originals",
+           "count": 69,
+           "btnType": 1,
+           "value": "494"
+          },
+          {
+           "name": "ANTA",
+           "count": 56,
+           "btnType": 1,
+           "value": "34"
+          },
+          {
+           "name": "Adidas",
+           "count": 121,
+           "btnType": 1,
+           "value": "3"
+          },
+          {
+           "name": "Adidas Neo",
+           "count": 8,
+           "btnType": 1,
+           "value": "10139"
+          },
+          {
+           "name": "ASICS",
+           "count": 73,
+           "btnType": 1,
+           "value": "8"
+          },
+          {
+           "name": "AUTRY",
+           "count": 6,
+           "btnType": 1,
+           "value": "1007818"
+          },
+          {
+           "name": "AOKANG",
+           "count": 5,
+           "btnType": 1,
+           "value": "1012210"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_B",
+         "name": "B",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Balenciaga",
+           "count": 11,
+           "btnType": 1,
+           "value": "10012"
+          },
+          {
+           "name": "Brooks",
+           "count": 5,
+           "btnType": 1,
+           "value": "1012532"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_C",
+         "name": "C",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Converse",
+           "count": 66,
+           "btnType": 1,
+           "value": "176"
+          },
+          {
+           "name": "C°BANNER",
+           "count": 12,
+           "btnType": 1,
+           "value": "1008431"
+          },
+          {
+           "name": "Champion",
+           "count": 5,
+           "btnType": 1,
+           "value": "1310"
+          },
+          {
+           "name": "CAMEL",
+           "count": 8,
+           "btnType": 1,
+           "value": "1009343"
+          },
+          {
+           "name": "CKJ CALVIN KLEIN JEANS",
+           "count": 5,
+           "btnType": 1,
+           "value": "1045173"
+          },
+          {
+           "name": "CAMPER",
+           "count": 6,
+           "btnType": 1,
+           "value": "1005502"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_D",
+         "name": "D",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "DAPHNE",
+           "count": 11,
+           "btnType": 1,
+           "value": "1008772"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_E",
+         "name": "E",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Erke",
+           "count": 28,
+           "btnType": 1,
+           "value": "1002493"
+          },
+          {
+           "name": "Ecco",
+           "count": 26,
+           "btnType": 1,
+           "value": "1003866"
+          },
+          {
+           "name": "EMPORIO ARMANI",
+           "count": 5,
+           "btnType": 1,
+           "value": "10116"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_F",
+         "name": "F",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "FILA",
+           "count": 34,
+           "btnType": 1,
+           "value": "1318"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_G",
+         "name": "G",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Golden Goose",
+           "count": 18,
+           "btnType": 1,
+           "value": "10100"
+          },
+          {
+           "name": "Gabor",
+           "count": 5,
+           "btnType": 1,
+           "value": "1017831"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_H",
+         "name": "H",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "HUANQIU",
+           "count": 17,
+           "btnType": 1,
+           "value": "1011738"
+          },
+          {
+           "name": "HOGAN",
+           "count": 8,
+           "btnType": 1,
+           "value": "1004217"
+          },
+          {
+           "name": "HUGO BOSS",
+           "count": 5,
+           "btnType": 1,
+           "value": "10446"
+          },
+          {
+           "name": "Hotwind",
+           "count": 6,
+           "btnType": 1,
+           "value": "1011227"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_J",
+         "name": "J",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Jordan",
+           "count": 33,
+           "btnType": 1,
+           "value": "13"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_K",
+         "name": "K",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Kappa",
+           "count": 7,
+           "btnType": 1,
+           "value": "10387"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_L",
+         "name": "L",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Li-Ning",
+           "count": 68,
+           "btnType": 1,
+           "value": "33"
+          },
+          {
+           "name": "LOUIS VUITTON",
+           "count": 8,
+           "btnType": 1,
+           "value": "10176"
+          },
+          {
+           "name": "LOEWE",
+           "count": 5,
+           "btnType": 1,
+           "value": "10320"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_M",
+         "name": "M",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Mizuno",
+           "count": 36,
+           "btnType": 1,
+           "value": "10329"
+          },
+          {
+           "name": "MERRELL",
+           "count": 9,
+           "btnType": 1,
+           "value": "1004788"
+          },
+          {
+           "name": "MICHAEL KORS",
+           "count": 5,
+           "btnType": 1,
+           "value": "10230"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_N",
+         "name": "N",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Nike",
+           "count": 231,
+           "btnType": 1,
+           "value": "144"
+          },
+          {
+           "name": "New Balance",
+           "count": 90,
+           "btnType": 1,
+           "value": "4"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_O",
+         "name": "O",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Onitsuka Tiger",
+           "count": 16,
+           "btnType": 1,
+           "value": "10098"
+          },
+          {
+           "name": "On",
+           "count": 10,
+           "btnType": 1,
+           "value": "1000654"
+          },
+          {
+           "name": "OFF-WHITE",
+           "count": 7,
+           "btnType": 1,
+           "value": "1245"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_P",
+         "name": "P",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "PUMA",
+           "count": 109,
+           "btnType": 1,
+           "value": "2"
+          },
+          {
+           "name": "PEAK",
+           "count": 13,
+           "btnType": 1,
+           "value": "36"
+          },
+          {
+           "name": "Palladium",
+           "count": 6,
+           "btnType": 1,
+           "value": "1000637"
+          },
+          {
+           "name": "PRADA",
+           "count": 7,
+           "btnType": 1,
+           "value": "10010"
+          },
+          {
+           "name": "PREMIATA",
+           "count": 5,
+           "btnType": 1,
+           "value": "1009104"
+          },
+          {
+           "name": "Polo Ralph Lauren",
+           "count": 5,
+           "btnType": 1,
+           "value": "1001716"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_Q",
+         "name": "Q",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "QIAODAN",
+           "count": 24,
+           "btnType": 1,
+           "value": "1011748"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_R",
+         "name": "R",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Reebok",
+           "count": 50,
+           "btnType": 1,
+           "value": "6"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_S",
+         "name": "S",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Skechers",
+           "count": 108,
+           "btnType": 1,
+           "value": "10336"
+          },
+          {
+           "name": "SALOMON",
+           "count": 11,
+           "btnType": 1,
+           "value": "1000079"
+          },
+          {
+           "name": "Saucony",
+           "count": 29,
+           "btnType": 1,
+           "value": "10480"
+          },
+          {
+           "name": "SylphlikeLoli",
+           "count": 11,
+           "btnType": 1,
+           "value": "1004473"
+          },
+          {
+           "name": "Semir",
+           "count": 6,
+           "btnType": 1,
+           "value": "1022550"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_T",
+         "name": "T",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Timberland",
+           "count": 13,
+           "btnType": 1,
+           "value": "10065"
+          },
+          {
+           "name": "THE NORTH FACE",
+           "count": 5,
+           "btnType": 1,
+           "value": "45"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_U",
+         "name": "U",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Under Armour",
+           "count": 26,
+           "btnType": 1,
+           "value": "7"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_V",
+         "name": "V",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Vans",
+           "count": 51,
+           "btnType": 1,
+           "value": "9"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_W",
+         "name": "W",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "WARRIOR",
+           "count": 36,
+           "btnType": 1,
+           "value": "1000460"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_X",
+         "name": "X",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "XTEP",
+           "count": 31,
+           "btnType": 1,
+           "value": "10239"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_Y",
+         "name": "Y",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Y-3",
+           "count": 5,
+           "btnType": 1,
+           "value": "10002"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_#",
+         "name": "#",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "361°",
+           "count": 50,
+           "btnType": 1,
+           "value": "10242"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        }
+       ],
+       "key": "brandIds",
+       "unfold": true
+      }
+     ],
+     "key": "brandIds",
+     "unfold": true
+    },
+    {
+     "module": "series",
+     "name": "Collection",
+     "defaultShow": true,
+     "type": 2,
+     "items": [
+      {
+       "name": "Dunk",
+       "count": 7,
+       "btnType": 1,
+       "value": "1000827"
+      },
+      {
+       "name": "Air Force 1",
+       "count": 19,
+       "btnType": 1,
+       "value": "1000681"
+      },
+      {
+       "name": "Air Jordan 1",
+       "count": 10,
+       "btnType": 1,
+       "value": "1"
+      },
+      {
+       "name": "Chuck Taylor All Star",
+       "count": 16,
+       "btnType": 1,
+       "value": "1013752"
+      },
+      {
+       "name": "Suede",
+       "count": 7,
+       "btnType": 1,
+       "value": "234"
+      },
+      {
+       "name": "Superstar",
+       "count": 5,
+       "btnType": 1,
+       "value": "1032016"
+      },
+      {
+       "name": "All Star",
+       "count": 5,
+       "btnType": 1,
+       "value": "1020291"
+      },
+      {
+       "name": "Super-Star",
+       "count": 9,
+       "btnType": 1,
+       "value": "1001805"
+      },
+      {
+       "name": "Club C",
+       "count": 5,
+       "btnType": 1,
+       "value": "886"
+      },
+      {
+       "name": "CLASSIC SLIP-on",
+       "count": 6,
+       "btnType": 1,
+       "value": "1069792"
+      },
+      {
+       "name": "Medalist",
+       "count": 5,
+       "btnType": 1,
+       "value": "1021025"
+      }
+     ],
+     "nested": false,
+     "key": "frontSeries",
+     "unfold": true
+    },
+    {
+     "module": "main_color",
+     "name": "Color",
+     "defaultShow": true,
+     "type": 2,
+     "items": [
+      {
+       "name": "Beige",
+       "count": 778,
+       "label": "#FBF2D3",
+       "btnType": 1,
+       "value": "Beige"
+      },
+      {
+       "name": "Black",
+       "count": 2240,
+       "label": "#14151A",
+       "btnType": 1,
+       "value": "Black"
+      },
+      {
+       "name": "Blue",
+       "count": 734,
+       "label": "#3D86E7",
+       "btnType": 1,
+       "value": "Blue"
+      },
+      {
+       "name": "Brown",
+       "count": 532,
+       "label": "#845F57",
+       "btnType": 1,
+       "value": "Brown"
+      },
+      {
+       "name": "Cyan",
+       "count": 18,
+       "label": "#8EF1F1",
+       "btnType": 1,
+       "value": "Cyan"
+      },
+      {
+       "name": "Gold",
+       "count": 42,
+       "labelUrl": "https://cdn.poizon.com/node-common/51e4e13d-b754-3d20-0cce-21566625d831-36-36.jpeg",
+       "btnType": 1,
+       "value": "Gold"
+      },
+      {
+       "name": "Gray",
+       "count": 702,
+       "label": "#D7D5CA",
+       "btnType": 1,
+       "value": "Gray"
+      },
+      {
+       "name": "Green",
+       "count": 310,
+       "label": "#78BB53",
+       "btnType": 1,
+       "value": "Green"
+      },
+      {
+       "name": "Orange",
+       "count": 74,
+       "label": "#FF9500",
+       "btnType": 1,
+       "value": "Orange"
+      },
+      {
+       "name": "Pink",
+       "count": 300,
+       "label": "#F6AFCC",
+       "btnType": 1,
+       "value": "Pink"
+      },
+      {
+       "name": "Purple",
+       "count": 170,
+       "label": "#C361C3",
+       "btnType": 1,
+       "value": "Purple"
+      },
+      {
+       "name": "Red",
+       "count": 344,
+       "label": "#E73A4B",
+       "btnType": 1,
+       "value": "Red"
+      },
+      {
+       "name": "Silver",
+       "count": 122,
+       "labelUrl": "https://cdn.poizon.com/node-common/b8c56b22-fa7a-5b26-f0bb-b7438ba0ef59-36-36.jpeg",
+       "btnType": 1,
+       "value": "Silver"
+      },
+      {
+       "name": "White",
+       "count": 2092,
+       "label": "#FFFFFF",
+       "btnType": 1,
+       "value": "White"
+      },
+      {
+       "name": "Yellow",
+       "count": 210,
+       "label": "#FFEC5B",
+       "btnType": 1,
+       "value": "Yellow"
+      }
+     ],
+     "nested": false,
+     "key": "mainColor",
+     "unfold": true
+    },
+    {
+     "module": "price_range",
+     "name": "Price",
+     "defaultShow": true,
+     "type": 1,
+     "items": [
+      {
+       "name": "$ Low",
+       "count": 0,
+       "btnType": 1,
+       "value": ""
+      },
+      {
+       "name": "$ High",
+       "count": 0,
+       "btnType": 1,
+       "value": ""
+      }
+     ],
+     "nested": false,
+     "key": "priceRange",
+     "unfold": true
+    }
+   ],
+   "facetCountInfo": {
+    "hitsCount": 1200,
+    "hitsCountText": "60K",
+    "hitsMax": true,
+    "hitsCountDisplayText": "View 60K items"
+   },
+   "total": 1200,
+   "requestId": "7f918855d4b6bce3",
+   "spuList": [
+    {
+     "saleTag": "3.5K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "96,340원",
+      "money": {
+       "amount": "96340",
+       "minUnitVal": 96340,
+       "currency": "KRW"
+      },
+      "amountText": "96,340",
+      "sign": "+",
+      "absText": "96,340"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300198679907057.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "361° Mega 3Pro Cushioning Slip-Resistant Abrasion-Resistant Breathable Low-top Running Shoes Unisex Obsidian Black",
+     "categoryName": "Running Shoes",
+     "articleNumber": "672632225F-18曜石黑/金属灰",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "361°",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260803/171dc1e989e147f99ee858aa358be37f.jpg",
+     "url": "/product/361-running-shoes-flat-lace-up-low-top-8300198679907057",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 10242,
+     "spuId": 8300198679907057,
+     "level2CategoryId": 30,
+     "sellDate": 1786723200000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "11K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "97,350원",
+      "money": {
+       "amount": "97350",
+       "minUnitVal": 97350,
+       "currency": "KRW"
+      },
+      "amountText": "97,350",
+      "sign": "+",
+      "absText": "97,350"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300153039896735.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Li Ning Red Hare 9 ULTRA Abrasion Resistant Breathable Rebound Low top",
+     "categoryName": "Running Shoes",
+     "articleNumber": "ARPW007-8",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Li-Ning",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260331/8466b69c08fd45539afc22a49d5af3c8.jpg",
+     "url": "/product/li-ning-red-hare-9-ultra-abrasion-resistant-breathable-rebound-low-top-8300153039896735",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 33,
+     "spuId": 8300153039896735,
+     "level2CategoryId": 30,
+     "sellDate": 1774972800000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "23K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "97,410원",
+      "money": {
+       "amount": "97410",
+       "minUnitVal": 97410,
+       "currency": "KRW"
+      },
+      "amountText": "97,410",
+      "sign": "+",
+      "absText": "97,410"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300148114025952.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Li Ning Red Hare 9 ULTRA Cushioning Slip Resistant Breathable Lightweight Rebound Low top Running Shoes Men's",
+     "categoryName": "Running Shoes",
+     "articleNumber": "ARPW007-16",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Li-Ning",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260413/182c59d874794e5e837698a696e5832b.jpg",
+     "url": "/product/li-ning-red-hare-9-ultra-cushioning-slip-resistant-breathable-lightweight-rebound-low-top-running-shoes-men-s-8300148114025952",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 33,
+     "spuId": 8300148114025952,
+     "level2CategoryId": 30,
+     "sellDate": 1774713600000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "46K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "101,210원",
+      "money": {
+       "amount": "101210",
+       "minUnitVal": 101210,
+       "currency": "KRW"
+      },
+      "amountText": "101,210",
+      "sign": "+",
+      "absText": "101,210"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300079863135797.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Li Ning Red Hare 9 ULTRA Cushioning Slip Resistant Abrasion Resistant Breathable Lightweight Rebound Low top",
+     "categoryName": "Running Shoes",
+     "articleNumber": "ARPW007-2",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Li-Ning",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20251128/8c32c487d81d400f802f2f25dd07d2cd.jpg",
+     "url": "/product/lining-red-hare-9-ultra-cushioning-slip-resistant-abrasion-resistant-breathable-lightweight-rebound-low-top-8300079863135797",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 33,
+     "spuId": 8300079863135797,
+     "level2CategoryId": 30,
+     "sellDate": 1769875200000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "203 sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "121,430원",
+      "money": {
+       "amount": "121430",
+       "minUnitVal": 121430,
+       "currency": "KRW"
+      },
+      "amountText": "121,430",
+      "sign": "+",
+      "absText": "121,430"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300210787660288.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "361° Mega 3Pro Abrasion-Resistant Breathable Rebound Low-top Running Shoes Unisex Neon Solar Yellow",
+     "categoryName": "Running Shoes",
+     "articleNumber": "672632225F-16",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "361°",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260908/f5955cab89114b53aed086f2555f5123.jpg",
+     "url": "/product/361-running-shoes-lace-up-low-top-672632225f-16-8300210787660288",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 10242,
+     "spuId": 8300210787660288,
+     "level2CategoryId": 30,
+     "sellDate": 1789401600000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "343 sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "156,520원",
+      "money": {
+       "amount": "156520",
+       "minUnitVal": 156520,
+       "currency": "KRW"
+      },
+      "amountText": "156,520",
+      "sign": "+",
+      "absText": "156,520"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300226145904375.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "PUMA Bella V2 Low-top Casual Shoes Unisex Brown",
+     "categoryName": "Casual Shoes",
+     "articleNumber": "409578-02",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "PUMA",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20261015/870dd6b4435e43e187a76b22bf60da03.jpg",
+     "url": "/product/puma-bella-v2-low-top-casual-shoes-unisex-brown-8300226145904375",
+     "displayRecommendLabels": [],
+     "contentCategory": 1001189,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 2,
+     "spuId": 8300226145904375,
+     "level2CategoryId": 35,
+     "sellDate": 1791993600000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 1001189,
+     "status": 1
+    },
+    {
+     "saleTag": "39K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "182,370원",
+      "money": {
+       "amount": "182370",
+       "minUnitVal": 182370,
+       "currency": "KRW"
+      },
+      "amountText": "182,370",
+      "sign": "+",
+      "absText": "182,370"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300057419770078.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Li Ning Feidian 6 ELITE Cushioning Slip Resistant Abrasion Resistant Breathable Lightweight Height Increasing Low top",
+     "categoryName": "Running Shoes",
+     "articleNumber": "ARMW001-5",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Li-Ning",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20251209/c8c99800a8934b85837822bcf0340b34.jpg",
+     "url": "/product/lining-feidian-6-elite-cushioning-slip-resistant-abrasion-resistant-rebound-low-top-carbon-plate-running-shoes-unisex-8300057419770078",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 33,
+     "spuId": 8300057419770078,
+     "level2CategoryId": 30,
+     "sellDate": 1764259200000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "10K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "90,320원",
+      "money": {
+       "amount": "90320",
+       "minUnitVal": 90320,
+       "currency": "KRW"
+      },
+      "amountText": "90,320",
+      "sign": "+",
+      "absText": "90,320"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300057420928934.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Li-Ning Red Hare 9 ULTRA Breathable Low-top Running Shoes Women's Champagne White",
+     "categoryName": "Running Shoes",
+     "articleNumber": "ARPW008-2",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Li-Ning",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20251209/d0921071fe7844d5950ee6976cecc31b.jpg",
+     "url": "/product/lining-red-hare-9-ultra-cushioning-slip-resistant-abrasion-resistant-breathable-lightweight-rebound-low-top-8300057420928934",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 33,
+     "spuId": 8300057420928934,
+     "level2CategoryId": 30,
+     "sellDate": 1764172800000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "3.4K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "155,200원",
+      "money": {
+       "amount": "155200",
+       "minUnitVal": 155200,
+       "currency": "KRW"
+      },
+      "amountText": "155,200",
+      "sign": "+",
+      "absText": "155,200"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300182678975389.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Li-Ning Feidian 6 ELITE Running Shoes Unisex Low-top Aqua Blue",
+     "categoryName": "Running Shoes",
+     "articleNumber": "ARMW001-13",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Li-Ning",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260616/e969ddb2f1f947049a3252d306c48042.jpg",
+     "url": "/product/li-ning-feidian-6-elite-running-shoes-unisex-low-top-8300182678975389",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 33,
+     "spuId": 8300182678975389,
+     "level2CategoryId": 30,
+     "sellDate": 0,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "7K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "95,510원",
+      "money": {
+       "amount": "95510",
+       "minUnitVal": 95510,
+       "currency": "KRW"
+      },
+      "amountText": "95,510",
+      "sign": "+",
+      "absText": "95,510"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300100052993465.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Li Ning Red Hare 9 ULTRA Cushioning Slip Resistant Abrasion Resistant Breathable Lightweight Rebound Low top Casual",
+     "categoryName": "Running Shoes",
+     "articleNumber": "ARPW007-14",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Li-Ning",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260225/1b2f35b62bb34d7ab8de8283bd7c09c6.jpg",
+     "url": "/product/li-ning-red-hare-9-ultra-cushioning-abrasion-resistant-slip-resistant-breathable-lightweight-rebound-low-top-casual-8300100052993465",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 33,
+     "spuId": 8300100052993465,
+     "level2CategoryId": 30,
+     "sellDate": 0,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "2.2K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "139,090원",
+      "money": {
+       "amount": "139090",
+       "minUnitVal": 139090,
+       "currency": "KRW"
+      },
+      "amountText": "139,090",
+      "sign": "+",
+      "absText": "139,090"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300179681636031.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "ASICS NOVABLAST 6 Running Shoes Men's Low-top Black White",
+     "categoryName": "Running Shoes",
+     "articleNumber": "1011C243-002",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "ASICS",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260702/41c27854db1249de9c5a8817c3c206fb.jpg",
+     "url": "/product/asics-running-shoes-black-lace-up-round-tip-rubber-white-1011c243-002-8300179681636031",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 8,
+     "spuId": 8300179681636031,
+     "level2CategoryId": 30,
+     "sellDate": 1780848000000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "168 sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "126,420원",
+      "money": {
+       "amount": "126420",
+       "minUnitVal": 126420,
+       "currency": "KRW"
+      },
+      "amountText": "126,420",
+      "sign": "+",
+      "absText": "126,420"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300218570213466.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Li-Ning Air Strike 13 Low-top Basketball Shoes Men's Black",
+     "categoryName": "Basketball Shoes",
+     "articleNumber": "ABAW051-3",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Li-Ning",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260929/205b63bcd5ec4a13851147ebf44b4922.jpg",
+     "url": "/product/li-ning-basketball-shoes-black-lace-up-low-top-abaw051-3-8300218570213466",
+     "displayRecommendLabels": [],
+     "contentCategory": 31,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 33,
+     "spuId": 8300218570213466,
+     "level2CategoryId": 30,
+     "sellDate": 1791561600000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 31,
+     "status": 1
+    },
+    {
+     "saleTag": "26K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "77,190원",
+      "money": {
+       "amount": "77190",
+       "minUnitVal": 77190,
+       "currency": "KRW"
+      },
+      "amountText": "77,190",
+      "sign": "+",
+      "absText": "77,190"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300089251580014.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "XTEP 2000KM 5.0 Pro Jacquard Breathable Lightweight Low top Training Physical Fitness Test & Exam Running Shoes Men's",
+     "categoryName": "Running Shoes",
+     "articleNumber": "874219110026帆白/黑 新版",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "XTEP",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20251231/f6c5bdb1518c4544ae0472df5fef11c9.jpg",
+     "url": "/product/xtep-2000km-5pro-fabric-abrasion-resistant-slip-resistant-low-top-cpu-outsole-8300089251580014",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 10239,
+     "spuId": 8300089251580014,
+     "level2CategoryId": 30,
+     "sellDate": 1768752000000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "3.6K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "135,870원",
+      "money": {
+       "amount": "135870",
+       "minUnitVal": 135870,
+       "currency": "KRW"
+      },
+      "amountText": "135,870",
+      "sign": "+",
+      "absText": "135,870"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300183579401433.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Nike S.T. Charge Low-top Basketball Shoes Men's Black Red",
+     "categoryName": "Basketball Shoes",
+     "articleNumber": "IO8062-003",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Nike",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260618/58c60e40265b429ea3e957a791cbbf8a.jpg",
+     "url": "/product/nike-s-t-charge-basketball-shoes-unisex-black-red-8300183579401433",
+     "displayRecommendLabels": [],
+     "contentCategory": 31,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 144,
+     "spuId": 8300183579401433,
+     "level2CategoryId": 30,
+     "sellDate": 1784044800000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 31,
+     "status": 1
+    },
+    {
+     "saleTag": "3.5K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "118,730원",
+      "money": {
+       "amount": "118730",
+       "minUnitVal": 118730,
+       "currency": "KRW"
+      },
+      "amountText": "118,730",
+      "sign": "+",
+      "absText": "118,730"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300183224394249.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Mizuno FIYI TL Low-top Running Shoes Unisex Black",
+     "categoryName": "Running Shoes",
+     "articleNumber": "D1GH263701",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Mizuno",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260617/9b3d2cf8e9ec4ed3ad8a1802b6bff5a1.jpg",
+     "url": "/product/mizuno-running-shoes-black-lace-up-low-top-round-tip-d1gh263701-8300183224394249",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 10329,
+     "spuId": 8300183224394249,
+     "level2CategoryId": 30,
+     "sellDate": 0,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "2.9K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "78,420원",
+      "money": {
+       "amount": "78420",
+       "minUnitVal": 78420,
+       "currency": "KRW"
+      },
+      "amountText": "78,420",
+      "sign": "+",
+      "absText": "78,420"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300208336651694.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "XTEP 2000KM 5.0 Pro Abrasion-Resistant Waterproof Balance Rebound Low-top Training Physical Fitness Test & Exam",
+     "categoryName": "Running Shoes",
+     "articleNumber": "874419110017丹宁蓝/苍青蓝/流金新版",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "XTEP",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260831/d80bd7a1d8e9460e87a9d67e4447431e.jpg",
+     "url": "/product/xtep-2000km-5-0-pro-running-shoes-blue-composite-sole-fabric-intermediate-running-shoes-lace-up-low-top-round-tip-standard-fit-8300208336651694",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 10239,
+     "spuId": 8300208336651694,
+     "level2CategoryId": 30,
+     "sellDate": 1788710400000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "6.9K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "64,610원",
+      "money": {
+       "amount": "64610",
+       "minUnitVal": 64610,
+       "currency": "KRW"
+      },
+      "amountText": "64,610",
+      "sign": "+",
+      "absText": "64,610"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300192490488663.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Li-Ning Yurany 2 Protective Edition Low-top Running Shoes Men's Inkstone Lime Ebony Black",
+     "categoryName": "Running Shoes",
+     "articleNumber": "ARSW177-4",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Li-Ning",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260814/e597e57fc3ab40579f273a6bd4140a4c.jpg",
+     "url": "/product/li-ning-yurany-2-protective-edition-running-shoes-black-lace-up-low-top-round-tip-arsw177-4-8300192490488663",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 33,
+     "spuId": 8300192490488663,
+     "level2CategoryId": 30,
+     "sellDate": 1784995200000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "363 sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "184,150원",
+      "money": {
+       "amount": "184150",
+       "minUnitVal": 184150,
+       "currency": "KRW"
+      },
+      "amountText": "184,150",
+      "sign": "+",
+      "absText": "184,150"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300178310563603.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Saucony ENDORPHIN AZURA+ Running Shoes Unisex Low-top White Black",
+     "categoryName": "Running Shoes",
+     "articleNumber": "S28310-1",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Saucony",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260604/7af9e9f8df3049aeb81ea4233b2ff56a.jpg",
+     "url": "/product/saucony-running-shoes-lace-up-mesh-round-tip-s28310-1-8300178310563603",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 10480,
+     "spuId": 8300178310563603,
+     "level2CategoryId": 30,
+     "sellDate": 1782576000000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "1.3K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "170,500원",
+      "money": {
+       "amount": "170500",
+       "minUnitVal": 170500,
+       "currency": "KRW"
+      },
+      "amountText": "170,500",
+      "sign": "+",
+      "absText": "170,500"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300081408641557.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Nike Air Zoom Gaia Dome Support Cushioning High top Outdoor Shoes Men's Gray",
+     "categoryName": "Outdoor Shoes",
+     "articleNumber": "DD2858-002",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Nike",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20251203/50706a454f7346dfb41273a284a4d45f.jpg",
+     "url": "/product/nike-air-zoom-gaia-dome-slip-resistant-abrasion-resistant-support-rebound-high-top-outdoor-shoes-unisex-gray-8300081408641557",
+     "displayRecommendLabels": [],
+     "contentCategory": 1000276,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 144,
+     "spuId": 8300081408641557,
+     "level2CategoryId": 30,
+     "sellDate": 1760457600000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 1000276,
+     "status": 1
+    },
+    {
+     "saleTag": "2K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "80,750원",
+      "money": {
+       "amount": "80750",
+       "minUnitVal": 80750,
+       "currency": "KRW"
+      },
+      "amountText": "80,750",
+      "sign": "+",
+      "absText": "80,750"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300041396145877.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "361° Menace 2 Pro MIRO Low top Basketball Shoes Men's Silver White",
+     "categoryName": "Basketball Shoes",
+     "articleNumber": "672541110-3",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "361°",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20251208/ceec268e91614b058a005917c0898d8f.jpg",
+     "url": "/product/361-blitz-2-pro-miro-cushioning-wear-resistant-low-top-basketball-shoes-men-s-silver-white-8300041396145877",
+     "displayRecommendLabels": [],
+     "contentCategory": 31,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 10242,
+     "spuId": 8300041396145877,
+     "level2CategoryId": 30,
+     "sellDate": 1755187200000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 31,
+     "status": 1
+    },
+    {
+     "saleTag": "7.4K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "400,281원",
+      "money": {
+       "amount": "400281",
+       "minUnitVal": 400281,
+       "currency": "KRW"
+      },
+      "amountText": "400,281",
+      "sign": "+",
+      "absText": "400,281"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300205765445624.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Li-Ning WOW12 Basketball Shoes Men's Low-top Island Blue",
+     "categoryName": "Basketball Shoes",
+     "articleNumber": "ABAV085-J28",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Li-Ning",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260824/1662060c78834a5fa23041603b6c0c35.jpg",
+     "url": "/product/li-ning-wow12-basketball-shoes-men-s-low-top-8300205765445624",
+     "displayRecommendLabels": [],
+     "contentCategory": 31,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 33,
+     "spuId": 8300205765445624,
+     "level2CategoryId": 30,
+     "sellDate": 1789142400000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 31,
+     "status": 1
+    },
+    {
+     "saleTag": "1.2K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "88,390원",
+      "money": {
+       "amount": "88390",
+       "minUnitVal": 88390,
+       "currency": "KRW"
+      },
+      "amountText": "88,390",
+      "sign": "+",
+      "absText": "88,390"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300199260794190.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "XTEP 2000km 5.5PRO Running Shoes Men's Low-top Classic White/Fluorescent Bright Yellow",
+     "categoryName": "Running Shoes",
+     "articleNumber": "874419110062经典白/荧光正黄-新版",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "XTEP",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260803/fc2cd129287d494a830ab4e31e5beaac.jpg",
+     "url": "/product/2000km-5-5pro-8300199260794190",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 10239,
+     "spuId": 8300199260794190,
+     "level2CategoryId": 30,
+     "sellDate": 1787241600000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "3.2K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "148,330원",
+      "money": {
+       "amount": "148330",
+       "minUnitVal": 148330,
+       "currency": "KRW"
+      },
+      "amountText": "148,330",
+      "sign": "+",
+      "absText": "148,330"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300190208436693.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Nike 24.7 Low-top Casual Shoes Unisex Black",
+     "categoryName": "Casual Shoes",
+     "articleNumber": "IR0447-001",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Nike",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260707/18b29efb98064ea89ee05acaa3b85c07.jpg",
+     "url": "/product/nike-24-7-casual-shoes-black-lace-up-platform-round-tip-ir0447-001-8300190208436693",
+     "displayRecommendLabels": [],
+     "contentCategory": 1001189,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 144,
+     "spuId": 8300190208436693,
+     "level2CategoryId": 35,
+     "sellDate": 1783526400000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 1001189,
+     "status": 1
+    },
+    {
+     "saleTag": "3.9K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "103,730원",
+      "money": {
+       "amount": "103730",
+       "minUnitVal": 103730,
+       "currency": "KRW"
+      },
+      "amountText": "103,730",
+      "sign": "+",
+      "absText": "103,730"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300081408831582.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Nike ACG Izy Casual Shoes Men's Brown",
+     "categoryName": "Casual Shoes",
+     "articleNumber": "IH3750-200",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Nike",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20251203/f29ccbb1240044818d410d4e516ef80e.jpg",
+     "url": "/product/nike-acg-izy-casual-shoes-unisex-brown-8300081408831582",
+     "displayRecommendLabels": [],
+     "contentCategory": 1001189,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 144,
+     "spuId": 8300081408831582,
+     "level2CategoryId": 35,
+     "sellDate": 1760457600000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 1001189,
+     "status": 1
+    },
+    {
+     "saleTag": "84K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "121,620원",
+      "money": {
+       "amount": "121620",
+       "minUnitVal": 121620,
+       "currency": "KRW"
+      },
+      "amountText": "121,620",
+      "sign": "+",
+      "absText": "121,620"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_628334041.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Adidas Adizero Evo SL Mesh, Textile, Synthetic Leather Slip Resistant Abrasion Resistant Height Increasing Rebound",
+     "categoryName": "Running Shoes",
+     "articleNumber": "JP7149",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Adidas",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20251209/48c0b6f5d848426b9c7ed1c86a949b01.jpg",
+     "url": "/product/adidas-adizero-evo-sl-black-white-628334041",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 3,
+     "spuId": 628334041,
+     "level2CategoryId": 30,
+     "sellDate": 1738339200000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "2.5K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "173,110원",
+      "money": {
+       "amount": "173110",
+       "minUnitVal": 173110,
+       "currency": "KRW"
+      },
+      "amountText": "173,110",
+      "sign": "+",
+      "absText": "173,110"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_636401107.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "HOKA ONE ONE Low top Long Distance Running Shoes Women's Black Wide Fit",
+     "categoryName": "Running Shoes",
+     "articleNumber": "1162014-BBLC",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "HOKA ONE ONE",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20251209/bc0e48d7611144e4bc2e56efbcc00072.jpg",
+     "url": "/product/hoka-one-one-abrasion-resistant-breathable-low-top-long-distance-running-shoes-women-s-black-loose-fit-636401107",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 10246,
+     "spuId": 636401107,
+     "level2CategoryId": 30,
+     "sellDate": 1736870400000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "84 sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "70,600원",
+      "money": {
+       "amount": "70600",
+       "minUnitVal": 70600,
+       "currency": "KRW"
+      },
+      "amountText": "70,600",
+      "sign": "+",
+      "absText": "70,600"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300199406038730.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "361° Mega 3 Running Shoes Unisex Low-top Feather White/Passionate Red",
+     "categoryName": "Running Shoes",
+     "articleNumber": "672632226F-11羽毛白/热情红",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "361°",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260803/587172f9c7c54d46853714bcee824056.jpg",
+     "url": "/product/361-running-shoes-flat-lace-up-low-top-8300199406038730",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 10242,
+     "spuId": 8300199406038730,
+     "level2CategoryId": 30,
+     "sellDate": 1786723200000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "338 sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "158,400원",
+      "money": {
+       "amount": "158400",
+       "minUnitVal": 158400,
+       "currency": "KRW"
+      },
+      "amountText": "158,400",
+      "sign": "+",
+      "absText": "158,400"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_642783204.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Vans x Satoshi Nakamoto Premium Old Skool 36 Low-top Skateboard Shoes Unisex Black",
+     "categoryName": "Skate Shoes",
+     "articleNumber": "VN000ZB8BPR",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Vans",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260908/7006504c843e4d648f30d022f0e6f9ee.jpg",
+     "url": "/product/satoshi-nakamoto-x-vans-otw-low-top-skateboard-shoes-unisex-black-642783204",
+     "displayRecommendLabels": [],
+     "contentCategory": 38,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 9,
+     "spuId": 642783204,
+     "level2CategoryId": 35,
+     "sellDate": 1795708800000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 38,
+     "status": 1
+    },
+    {
+     "saleTag": "16K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "156,200원",
+      "money": {
+       "amount": "156200",
+       "minUnitVal": 156200,
+       "currency": "KRW"
+      },
+      "amountText": "156,200",
+      "sign": "+",
+      "absText": "156,200"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300018455842783.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Nike Vomero Plus Cushioning Slip-Resistant Breathable Low-top ZoomX Midsole Casual Long Distance Running Sprint",
+     "categoryName": "Running Shoes",
+     "articleNumber": "HV8150-003",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Nike",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260327/dc3ee1478136440a8d5ba7cf06f51545.jpg",
+     "url": "/product/nike-vomero-plus-slip-resistant-abrasion-resistant-low-top-running-shoes-unisex-black-8300018455842783",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 144,
+     "spuId": 8300018455842783,
+     "level2CategoryId": 30,
+     "sellDate": 1754236800000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "2K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "93,390원",
+      "money": {
+       "amount": "93390",
+       "minUnitVal": 93390,
+       "currency": "KRW"
+      },
+      "amountText": "93,390",
+      "sign": "+",
+      "absText": "93,390"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300100045894347.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Li Ning Red Hare 9 ULTRA Cushioning Slip Resistant Abrasion Resistant Breathable Lightweight Rebound Low top Casual",
+     "categoryName": "Running Shoes",
+     "articleNumber": "ARPW008-15",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Li-Ning",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260225/3f4966c1ac81471e8606fc92a0877a1d.jpg",
+     "url": "/product/li-ning-red-hare-9-ultra-cushioning-abrasion-resistant-slip-resistant-breathable-lightweight-rebound-low-top-casual-8300100045894347",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 33,
+     "spuId": 8300100045894347,
+     "level2CategoryId": 30,
+     "sellDate": 0,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "2.7K sold",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "87,450원",
+      "money": {
+       "amount": "87450",
+       "minUnitVal": 87450,
+       "currency": "KRW"
+      },
+      "amountText": "87,450",
+      "sign": "+",
+      "absText": "87,450"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300082388349461.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Adidas FREE HIKER Slip Resistant Rebound Low top Hiking Shoes Unisex Black",
+     "categoryName": "Mountaineering & Hiking Shoes",
+     "articleNumber": "KK1881鞋",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Adidas",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20251207/963749117f4e4d3f98a0012eaa1458fd.png",
+     "url": "/product/adidas-free-hiker-fabric-slip-resistant-rebound-mountaineering-hiking-shoes-unisex-black-8300082388349461",
+     "displayRecommendLabels": [],
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 3,
+     "spuId": 8300082388349461,
+     "level2CategoryId": 30,
+     "sellDate": 1760457600000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 1003478,
+     "status": 1
+    },
+    {
+     "saleTag": "375 sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "75,240원",
+      "money": {
+       "amount": "75240",
+       "minUnitVal": 75240,
+       "currency": "KRW"
+      },
+      "amountText": "75,240",
+      "sign": "+",
+      "absText": "75,240"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_616378665.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "FuelCell SuperComp Trainer v3 Wmns New Balance 'Cyber Jade' Women's",
+     "categoryName": "Training Shoes",
+     "articleNumber": "WRCXLW4",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "New Balance",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20251208/3e700637c86b4be8b6e4429d1aaa9023.jpeg",
+     "url": "/product/new-balance-women-s-fuelcell-supercomp-trainer-v3-cyber-jade-women-s-616378665",
+     "displayRecommendLabels": [],
+     "contentCategory": 34,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 4,
+     "spuId": 616378665,
+     "level2CategoryId": 30,
+     "sellDate": 0,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 34,
+     "status": 1
+    },
+    {
+     "saleTag": "158 sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "131,800원",
+      "money": {
+       "amount": "131800",
+       "minUnitVal": 131800,
+       "currency": "KRW"
+      },
+      "amountText": "131,800",
+      "sign": "+",
+      "absText": "131,800"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300218012289579.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Li-Ning Wade 808 6 ULTRA Low-top Basketball Shoes Men's Standard White",
+     "categoryName": "Basketball Shoes",
+     "articleNumber": "ABAW009-27",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Li-Ning",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260928/0b65589e062f4cee8870836fa084f891.jpg",
+     "url": "/product/li-ning-wade-808-6-ultra-basketball-shoes-lace-up-low-top-white-abaw009-27-8300218012289579",
+     "displayRecommendLabels": [],
+     "contentCategory": 31,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 33,
+     "spuId": 8300218012289579,
+     "level2CategoryId": 30,
+     "sellDate": 1792512000000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 31,
+     "status": 1
+    },
+    {
+     "saleTag": "2.7K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "63,800원",
+      "money": {
+       "amount": "63800",
+       "minUnitVal": 63800,
+       "currency": "KRW"
+      },
+      "amountText": "63,800",
+      "sign": "+",
+      "absText": "63,800"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_627123971.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "PUMA Thermal Mid top Casual Shoes Unisex Black",
+     "categoryName": "Casual Shoes",
+     "articleNumber": "402376-01",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "PUMA",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20251210/07756fc283ed4129b58d4ee251d6638b.jpg",
+     "url": "/product/puma-mid-top-casual-shoes-unisex-black-627123971",
+     "displayRecommendLabels": [],
+     "contentCategory": 1001189,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 2,
+     "spuId": 627123971,
+     "level2CategoryId": 35,
+     "sellDate": 1763136000000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 1001189,
+     "status": 1
+    },
+    {
+     "saleTag": "3.8K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "148,940원",
+      "money": {
+       "amount": "148940",
+       "minUnitVal": 148940,
+       "currency": "KRW"
+      },
+      "amountText": "148,940",
+      "sign": "+",
+      "absText": "148,940"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300198649610531.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "ASICS GEL-AMMG Running Shoes Unisex Low-top Ecru",
+     "categoryName": "Running Shoes",
+     "articleNumber": "1203B274-300",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "ASICS",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260731/98c2f8f34dd544fd9bb8cbe64095e587.jpg",
+     "url": "/product/asics-running-shoes-black-drawstring-low-top-platform-1203b274-300-8300198649610531",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 8,
+     "spuId": 8300198649610531,
+     "level2CategoryId": 30,
+     "sellDate": 1786723200000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "1K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "156,590원",
+      "money": {
+       "amount": "156590",
+       "minUnitVal": 156590,
+       "currency": "KRW"
+      },
+      "amountText": "156,590",
+      "sign": "+",
+      "absText": "156,590"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300192503235218.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Li-Ning Wade 808 6 ULTRA Basketball Shoes Men's Low-top Wealth Red",
+     "categoryName": "Basketball Shoes",
+     "articleNumber": "ABAW009-12",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Li-Ning",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260714/f17caa9800fd47079caeb40003b8357b.jpg",
+     "url": "/product/li-ning-wade-808-6-ultra-basketball-shoes-men-s-low-top-8300192503235218",
+     "displayRecommendLabels": [],
+     "contentCategory": 31,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 33,
+     "spuId": 8300192503235218,
+     "level2CategoryId": 30,
+     "sellDate": 1784044800000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 31,
+     "status": 1
+    },
+    {
+     "saleTag": "1.9K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "97,030원",
+      "money": {
+       "amount": "97030",
+       "minUnitVal": 97030,
+       "currency": "KRW"
+      },
+      "amountText": "97,030",
+      "sign": "+",
+      "absText": "97,030"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300013791682637.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Nike ACG Air Phassad Breathable Low top Outdoor Shoes Men's Black",
+     "categoryName": "Outdoor Shoes",
+     "articleNumber": "HM7133-002",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Nike",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20251209/91f0eb269692458386206c6e1e25ba07.jpg",
+     "url": "/product/nike-acg-air-phassad-slip-resistant-and-breathable-low-top-outdoor-shoes-unisex-black-8300013791682637",
+     "displayRecommendLabels": [],
+     "contentCategory": 1000276,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 144,
+     "spuId": 8300013791682637,
+     "level2CategoryId": 30,
+     "sellDate": 1756656000000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 1000276,
+     "status": 1
+    },
+    {
+     "saleTag": "211 sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "79,030원",
+      "money": {
+       "amount": "79030",
+       "minUnitVal": 79030,
+       "currency": "KRW"
+      },
+      "amountText": "79,030",
+      "sign": "+",
+      "absText": "79,030"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300148889240776.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "XTEP Light Boat Ultra Comfortable Fabric Cushioning Breathable Support Low-top Training Running Shoes Men's",
+     "categoryName": "Running Shoes",
+     "articleNumber": "874219110095黑/太空银新版",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "XTEP",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260320/c4fe47b989824bcc8443f3ae20015a28.jpg",
+     "url": "/product/xtep-running-shoes-advanced-running-shoes-black-fabric-lace-up-low-top-platform-round-tip-standard-fit-standard-fit-training-8300148889240776",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 10239,
+     "spuId": 8300148889240776,
+     "level2CategoryId": 30,
+     "sellDate": 0,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "5.4K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "71,020원",
+      "money": {
+       "amount": "71020",
+       "minUnitVal": 71020,
+       "currency": "KRW"
+      },
+      "amountText": "71,020",
+      "sign": "+",
+      "absText": "71,020"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300069590388354.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Anta KT11 Scavenger As In The Beginning Low top Nitrogen 80 Technology Basketball Shoes Men's",
+     "categoryName": "Basketball Shoes",
+     "articleNumber": "112611101-7",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "ANTA",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260312/bbf4c39de50940e88d9eff447a9d9b2d.jpg",
+     "url": "/product/anta-kt11-scavenger-as-in-the-beginning-abrasion-resistant-cushioning-low-top-nitrogen-80-technology-basketball-shoes-8300069590388354",
+     "displayRecommendLabels": [],
+     "contentCategory": 31,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 34,
+     "spuId": 8300069590388354,
+     "level2CategoryId": 30,
+     "sellDate": 1769875200000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 31,
+     "status": 1
+    },
+    {
+     "saleTag": "3.1K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "66,000원",
+      "money": {
+       "amount": "66000",
+       "minUnitVal": 66000,
+       "currency": "KRW"
+      },
+      "amountText": "66,000",
+      "sign": "+",
+      "absText": "66,000"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_622306326.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Adidas Terrex Winter Low-top Casual Shoes Unisex Black",
+     "categoryName": "Casual Shoes",
+     "articleNumber": "ID2890",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Adidas",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20251211/dcfa98f28fd246e697eaf800ec64ee00.jpg",
+     "url": "/product/adidas-terrex-winter-slip-on-cold-rdy-black-grey-622306326",
+     "displayRecommendLabels": [],
+     "contentCategory": 1001189,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 3,
+     "spuId": 622306326,
+     "level2CategoryId": 35,
+     "sellDate": 1723651200000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 1001189,
+     "status": 1
+    },
+    {
+     "saleTag": "329 sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "130,240원",
+      "money": {
+       "amount": "130240",
+       "minUnitVal": 130240,
+       "currency": "KRW"
+      },
+      "amountText": "130,240",
+      "sign": "+",
+      "absText": "130,240"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300198203903665.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Li-Ning Wade 808 6 ULTRA Cushioning Abrasion-Resistant Coverage Support Rebound Low-top Basketball Shoes Men's Ecru",
+     "categoryName": "Basketball Shoes",
+     "articleNumber": "ABAW009-1",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Li-Ning",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260730/0e09992019354d0c9f209ff688b54f46.jpg",
+     "url": "/product/li-ning-wade-808-6-ultra-basketball-shoes-men-s-low-top-8300198203903665",
+     "displayRecommendLabels": [],
+     "contentCategory": 31,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 33,
+     "spuId": 8300198203903665,
+     "level2CategoryId": 30,
+     "sellDate": 1786550400000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 31,
+     "status": 1
+    },
+    {
+     "saleTag": "1.9K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "92,400원",
+      "money": {
+       "amount": "92400",
+       "minUnitVal": 92400,
+       "currency": "KRW"
+      },
+      "amountText": "92,400",
+      "sign": "+",
+      "absText": "92,400"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_628366067.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Crocs Overpuff Shorty Black",
+     "categoryName": "Casual Shoes",
+     "articleNumber": "210668-060",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Crocs",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20251213/775dc5b93bc645ab96fbd3c18fc8aef8.jpeg",
+     "url": "/product/crocs-overpuff-shorty-black-628366067",
+     "displayRecommendLabels": [],
+     "contentCategory": 1001189,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 1000363,
+     "spuId": 628366067,
+     "level2CategoryId": 35,
+     "sellDate": 0,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 1001189,
+     "status": 1
+    },
+    {
+     "saleTag": "226 sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "174,980원",
+      "money": {
+       "amount": "174980",
+       "minUnitVal": 174980,
+       "currency": "KRW"
+      },
+      "amountText": "174,980",
+      "sign": "+",
+      "absText": "174,980"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300196293405602.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Adidas GROUNDFLOW Casual Shoes Unisex Low-top Black/Metallic Silver/Preppy Gold",
+     "categoryName": "Casual Shoes",
+     "articleNumber": "LA4477",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Adidas",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260724/3601b18eb6d345f1b2e7bef38e7536d8.png",
+     "url": "/product/adidas-fos-casual-shoes-black-fall-flat-lace-up-leather-round-tip-rubber-la4477-8300196293405602",
+     "displayRecommendLabels": [],
+     "contentCategory": 1001189,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 3,
+     "spuId": 8300196293405602,
+     "level2CategoryId": 35,
+     "sellDate": 1785340800000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 1001189,
+     "status": 1
+    },
+    {
+     "saleTag": "145K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "130,900원",
+      "money": {
+       "amount": "130900",
+       "minUnitVal": 130900,
+       "currency": "KRW"
+      },
+      "amountText": "130,900",
+      "sign": "+",
+      "absText": "130,900"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_626194457.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Adidas Adizero Evo SL Cushioning Slip Resistant Abrasion Resistant Rebound Low top Full Length LIGHTSTRIKE PRO Foam",
+     "categoryName": "Running Shoes",
+     "articleNumber": "JH6206",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Adidas",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20251210/4fc3c2ea48614b4f9ac55b137b263c1e.jpg",
+     "url": "/product/adidas-adizero-evo-sl-white-black-626194457",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 3,
+     "spuId": 626194457,
+     "level2CategoryId": 30,
+     "sellDate": 1755187200000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "211 sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "127,150원",
+      "money": {
+       "amount": "127150",
+       "minUnitVal": 127150,
+       "currency": "KRW"
+      },
+      "amountText": "127,150",
+      "sign": "+",
+      "absText": "127,150"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300208519205327.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "ASICS Gel-Sonoma Casual Shoes Unisex High-top Black",
+     "categoryName": "Casual Shoes",
+     "articleNumber": "1203B272-001",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "ASICS",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260831/9b2966977255469cb2945e7c4f8a1232.jpg",
+     "url": "/product/asics-gel-sonoma-casual-shoes-black-drawstring-high-top-platform-round-tip-1203b272-001-8300208519205327",
+     "displayRecommendLabels": [],
+     "contentCategory": 1001189,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 8,
+     "spuId": 8300208519205327,
+     "level2CategoryId": 35,
+     "sellDate": 1786723200000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 1001189,
+     "status": 1
+    },
+    {
+     "saleTag": "314 sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "88,460원",
+      "money": {
+       "amount": "88460",
+       "minUnitVal": 88460,
+       "currency": "KRW"
+      },
+      "amountText": "88,460",
+      "sign": "+",
+      "absText": "88,460"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300098016461744.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "ASICS GEL SONOMA 8 Low top Running Shoes Men's",
+     "categoryName": "Running Shoes",
+     "articleNumber": "1011C261-100",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "ASICS",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260204/2b4b174910454bf1baff9dd4ba1415e2.jpg",
+     "url": "/product/asics-gel-sonoma-8-running-shoes-lace-up-low-top-platform-white-1011c261-100-8300098016461744",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 8,
+     "spuId": 8300098016461744,
+     "level2CategoryId": 30,
+     "sellDate": 1769875200000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "6K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "121,530원",
+      "money": {
+       "amount": "121530",
+       "minUnitVal": 121530,
+       "currency": "KRW"
+      },
+      "amountText": "121,530",
+      "sign": "+",
+      "absText": "121,530"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300176025988515.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "ANTA KAI 3 Basketball Shoes Men's Low-top Pink",
+     "categoryName": "Basketball Shoes",
+     "articleNumber": "112631110-7",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "ANTA",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260529/72c569e2580e4e00924973e999906568.jpg",
+     "url": "/product/anta-basketball-shoes-lace-up-low-top-pink-112631110-7-8300176025988515",
+     "displayRecommendLabels": [],
+     "contentCategory": 31,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 34,
+     "spuId": 8300176025988515,
+     "level2CategoryId": 30,
+     "sellDate": 0,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 31,
+     "status": 1
+    },
+    {
+     "saleTag": "5.5K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "135,880원",
+      "money": {
+       "amount": "135880",
+       "minUnitVal": 135880,
+       "currency": "KRW"
+      },
+      "amountText": "135,880",
+      "sign": "+",
+      "absText": "135,880"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300091475524686.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Converse SHAI 001 Comfortable Basketball Shoes Men's Iron Gray",
+     "categoryName": "Basketball Shoes",
+     "articleNumber": "A19837C",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Converse",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260109/f3ceb5b894f447dfbf549050ceb1f374.jpg",
+     "url": "/product/converse-shai-001-comfortable-basketball-shoes-men-s-iron-gray-8300091475524686",
+     "displayRecommendLabels": [],
+     "contentCategory": 31,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 176,
+     "spuId": 8300091475524686,
+     "level2CategoryId": 30,
+     "sellDate": 1769011200000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 31,
+     "status": 1
+    },
+    {
+     "saleTag": "15K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "71,180원",
+      "money": {
+       "amount": "71180",
+       "minUnitVal": 71180,
+       "currency": "KRW"
+      },
+      "amountText": "71,180",
+      "sign": "+",
+      "absText": "71,180"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300172420376834.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Anta Zone 2 Heart Rate SE Cushioning Breathable Low-top At-FIBER Upper, Nitrogen 80 Midsole, AWR Outsole",
+     "categoryName": "Running Shoes",
+     "articleNumber": "912645529-2",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "ANTA",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260521/9f9f6c9e36f4471eae509125b3b5bc87.jpg",
+     "url": "/product/anta-zone-2-heart-rate-se-running-shoes-men-s-low-top-papyrus-white-basic-black-8300172420376834",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 34,
+     "spuId": 8300172420376834,
+     "level2CategoryId": 30,
+     "sellDate": 0,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "1.3K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "91,000원",
+      "money": {
+       "amount": "91000",
+       "minUnitVal": 91000,
+       "currency": "KRW"
+      },
+      "amountText": "91,000",
+      "sign": "+",
+      "absText": "91,000"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300033619674450.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Li Ning Sand Dune Low top Casual Shoes Men's Gray Black",
+     "categoryName": "Casual Shoes",
+     "articleNumber": "AGCV363-2",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Li-Ning",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20251211/cabe5a2e57ed46069dabc54fdc6e1013.jpg",
+     "url": "/product/lining-dunes-cushioning-slip-resistant-abrasion-resistant-support-low-top-casual-shoes-men-s-gray-black-8300033619674450",
+     "displayRecommendLabels": [],
+     "contentCategory": 1001189,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 33,
+     "spuId": 8300033619674450,
+     "level2CategoryId": 35,
+     "sellDate": 1751904000000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 1001189,
+     "status": 1
+    },
+    {
+     "saleTag": "250 sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "127,080원",
+      "money": {
+       "amount": "127080",
+       "minUnitVal": 127080,
+       "currency": "KRW"
+      },
+      "amountText": "127,080",
+      "sign": "+",
+      "absText": "127,080"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300208887858361.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Li-Ning Air Strike 13 Basketball Shoes Men's Low-top",
+     "categoryName": "Basketball Shoes",
+     "articleNumber": "ABAW051-4",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Li-Ning",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260902/f9e4a89a1f9345048241b217a10e3933.jpg",
+     "url": "/product/li-ning-basketball-shoes-lace-up-low-top-white-abaw051-4-8300208887858361",
+     "displayRecommendLabels": [],
+     "contentCategory": 31,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 33,
+     "spuId": 8300208887858361,
+     "level2CategoryId": 30,
+     "sellDate": 1789142400000,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 31,
+     "status": 1
+    },
+    {
+     "saleTag": "3.8K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "87,370원",
+      "money": {
+       "amount": "87370",
+       "minUnitVal": 87370,
+       "currency": "KRW"
+      },
+      "amountText": "87,370",
+      "sign": "+",
+      "absText": "87,370"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300086745491698.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Anta KT11 Fabric Low top Basketball Shoes Men's Frost Blue/Sky Blue Stone Blue",
+     "categoryName": "Basketball Shoes",
+     "articleNumber": "112611101-4",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "ANTA",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260304/0cbc4792bd344f3e93c5fdfd0afeea89.jpg",
+     "url": "/product/anta-basketball-shoes-fabric-flat-lace-up-low-top-white-112611101-4-8300086745491698",
+     "displayRecommendLabels": [],
+     "contentCategory": 31,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 34,
+     "spuId": 8300086745491698,
+     "level2CategoryId": 30,
+     "sellDate": 0,
+     "labelModel": {
+      "id": 90,
+      "labelName": "MADE IN CHINA"
+     },
+     "region": "KR",
+     "categoryId": 31,
+     "status": 1
+    },
+    {
+     "saleTag": "866 sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "131,200원",
+      "money": {
+       "amount": "131200",
+       "minUnitVal": 131200,
+       "currency": "KRW"
+      },
+      "amountText": "131,200",
+      "sign": "+",
+      "absText": "131,200"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300206421518499.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "ASICS GEL-AMMG Abrasion-Resistant Low-top Running Shoes Unisex Black",
+     "categoryName": "Running Shoes",
+     "articleNumber": "1203B289-001",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "ASICS",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20261012/ecfb718993c148798801017ca353fb3d.png",
+     "url": "/product/asics-gel-ammg-casual-shoes-unisex-low-top-black-8300206421518499",
+     "displayRecommendLabels": [],
+     "contentCategory": 33,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 8,
+     "spuId": 8300206421518499,
+     "level2CategoryId": 30,
+     "sellDate": 0,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 33,
+     "status": 1
+    },
+    {
+     "saleTag": "5.9K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "131,770원",
+      "money": {
+       "amount": "131770",
+       "minUnitVal": 131770,
+       "currency": "KRW"
+      },
+      "amountText": "131,770",
+      "sign": "+",
+      "absText": "131,770"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300078633470570.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Nike PG 1 Basketball Shoes Men's White",
+     "categoryName": "Basketball Shoes",
+     "articleNumber": "IV2869-100",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Nike",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20251208/e3b1731926a3499387fe0451b876e6ba.jpg",
+     "url": "/product/nike-pg-1-basketball-shoes-unisex-white-8300078633470570",
+     "displayRecommendLabels": [],
+     "contentCategory": 31,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 144,
+     "spuId": 8300078633470570,
+     "level2CategoryId": 30,
+     "sellDate": 1769875200000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 31,
+     "status": 1
+    },
+    {
+     "saleTag": "1K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "121,150원",
+      "money": {
+       "amount": "121150",
+       "minUnitVal": 121150,
+       "currency": "KRW"
+      },
+      "amountText": "121,150",
+      "sign": "+",
+      "absText": "121,150"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300175962366862.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Nike Mind 002 Training Shoes Men's Low-top Phantom Gray",
+     "categoryName": "Training Shoes",
+     "articleNumber": "HQ4308-004",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Nike",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260529/3e6b5999b1414c4e8bda05d3a9adf7e4.jpg",
+     "url": "/product/nike-mind-002-training-shoes-unisex-phantom-gray-8300175962366862",
+     "displayRecommendLabels": [],
+     "contentCategory": 34,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 144,
+     "spuId": 8300175962366862,
+     "level2CategoryId": 30,
+     "sellDate": 1788883200000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 34,
+     "status": 1
+    },
+    {
+     "saleTag": "636 sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "125,550원",
+      "money": {
+       "amount": "125550",
+       "minUnitVal": 125550,
+       "currency": "KRW"
+      },
+      "amountText": "125,550",
+      "sign": "+",
+      "absText": "125,550"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300161098394255.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Nike A'Two Breathable Support Rebound Grip Basketball Shoes Women's Pink Black",
+     "categoryName": "Basketball Shoes",
+     "articleNumber": "IH1136-600",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Nike",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260420/6338a868ed3a4e3082479c272de03e2b.jpg",
+     "url": "/product/nike-a-two-support-rebound-basketball-shoes-women-s-pink-black-8300161098394255",
+     "displayRecommendLabels": [],
+     "contentCategory": 31,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 144,
+     "spuId": 8300161098394255,
+     "level2CategoryId": 30,
+     "sellDate": 1777651200000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 31,
+     "status": 1
+    },
+    {
+     "saleTag": "1.8K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "174,900원",
+      "money": {
+       "amount": "174900",
+       "minUnitVal": 174900,
+       "currency": "KRW"
+      },
+      "amountText": "174,900",
+      "sign": "+",
+      "absText": "174,900"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300213013458472.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Nike Caitlin 1 Abrasion-Resistant Support Low-top Basketball Shoes Unisex Blue",
+     "categoryName": "Basketball Shoes",
+     "articleNumber": "IH7421-400",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Nike",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260914/dbe8adeeb47544dfb174dd43116ad594.jpg",
+     "url": "/product/nike-basketball-shoes-black-blue-lace-up-low-top-rubber-ih7421-400-8300213013458472",
+     "displayRecommendLabels": [],
+     "contentCategory": 31,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 144,
+     "spuId": 8300213013458472,
+     "level2CategoryId": 30,
+     "sellDate": 1791993600000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 31,
+     "status": 1
+    },
+    {
+     "saleTag": "1.2K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "88,000원",
+      "money": {
+       "amount": "88000",
+       "minUnitVal": 88000,
+       "currency": "KRW"
+      },
+      "amountText": "88,000",
+      "sign": "+",
+      "absText": "88,000"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300091366875177.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Adidas DROPSET 4 Training Shoes Men's Black Orange",
+     "categoryName": "Training Shoes",
+     "articleNumber": "JR4677",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Adidas",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260108/f5c66c05b4e145a391c4052bc33356fc.jpg",
+     "url": "/product/adidas-dropset-4-support-training-shoes-men-s-black-orange-8300091366875177",
+     "displayRecommendLabels": [],
+     "contentCategory": 34,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 3,
+     "spuId": 8300091366875177,
+     "level2CategoryId": 30,
+     "sellDate": 1770480000000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 34,
+     "status": 1
+    },
+    {
+     "saleTag": "3.5K sold",
+     "googleProductCategory": "Apparel & Accessories > Shoes",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "126,250원",
+      "money": {
+       "amount": "126250",
+       "minUnitVal": 126250,
+       "currency": "KRW"
+      },
+      "amountText": "126,250",
+      "sign": "+",
+      "absText": "126,250"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300183484508191.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Nike S.T. Charge Basketball Shoes Men's Low-top White Blue Green",
+     "categoryName": "Basketball Shoes",
+     "articleNumber": "IW1897-101",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Nike",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260914/9be1582143ae41da93687bc6a3570783.jpg",
+     "url": "/product/nike-s-t-charge-basketball-shoes-unisex-white-blue-green-8300183484508191",
+     "displayRecommendLabels": [],
+     "contentCategory": 31,
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 144,
+     "spuId": 8300183484508191,
+     "level2CategoryId": 30,
+     "sellDate": 1782835200000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 31,
+     "status": 1
+    },
+    {
+     "saleTag": "97 sold",
+     "level2CategoryName": "Athletic Shoes",
+     "salesTags": [],
+     "level1CategoryName": "Shoes",
+     "minSpuPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "180,200원",
+      "money": {
+       "amount": "180200",
+       "minUnitVal": 180200,
+       "currency": "KRW"
+      },
+      "amountText": "180,200",
+      "sign": "+",
+      "absText": "180,200"
+     },
+     "language": "en",
+     "acm": "1.srh.spuid_8300208491900489.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_7f918855d4b6bce3-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779456963",
+     "favoriteStatus": 0,
+     "title": "Adidas Originals Samba Climbing Rock Climbing Shoes Unisex Low-top Black/White/Neon Red",
+     "categoryName": "Rock Climbing Shoes",
+     "articleNumber": "KJ7911",
+     "currency": "KRW",
+     "level1CategoryId": 29,
+     "brandName": "Adidas Originals",
+     "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260831/64d340256b114c12881f076ed5348377.png",
+     "url": "/product/adidas-originals-rock-climbing-shoes-flat-lace-up-low-top-round-tip-white-kj7911-8300208491900489",
+     "displayRecommendLabels": [],
+     "tradingRoles": [
+      0,
+      1
+     ],
+     "brandId": 494,
+     "spuId": 8300208491900489,
+     "level2CategoryId": 30,
+     "sellDate": 1788019200000,
+     "labelModel": {
+      "id": 78,
+      "labelName": "trends"
+     },
+     "region": "KR",
+     "categoryId": 1003476,
+     "status": 1
+    }
+   ],
+   "aggTotalText": "1.5K",
+   "notFirstSearchNoResult": "No results found. Check out other options!",
+   "fallBackSpuListTitle": "RECOMMENDED"
+  },
+  "linkUrlInfo": {
+   "canonicalUrl": "/category/sneakers",
+   "tdk": "{\"keywords\":\"판매, 구매, POIZON\",\"title\":\"감별 후 발송 | 정품 판매 - POIZON\",\"desc\":\"감별 후 발송 절차, 걱정없는 반품, 24/7 지원을 즐기세요. POIZON에서 등 다양한 상품을 쇼핑하세요. 400개 이상의 글로벌 브랜드, 150만 개 이상의 제품을 즐기세요.\"}",
+   "redirectCode": 200,
+   "url": "/category/sneakers"
+  },
+  "categoryId": 500000091,
+  "showFavoriteSwitch": true
+ },
+ "status": 200
+}

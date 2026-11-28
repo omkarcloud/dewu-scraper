@@ -1,0 +1,3242 @@
+{
+ "msg": "성공",
+ "serviceTimeStamp": 1795779896758,
+ "code": 200,
+ "data": {
+  "categoryTitleFromUrl": "for Women‘s & Men's | Buy New - POIZON",
+  "appBreadcrumbsResp": {
+   "frontLevel1CategoryInfo": {
+    "name": "",
+    "id": 500000091,
+    "seoH1Title": "POIZON에서 맘에 쏙 드는 스니커즈를 만나보세요! 에어 조던, 아디다스, 나이키, 이지 등 핫한 브랜드부터 숨겨진 인기템까지, POIZON은 오직 정품만을 제공합니다. 최고의 가격에 넉넉한 재고로 지금바로 원하는 실발을 GET!",
+    "url": "/category/sneakers"
+   }
+  },
+  "globalFacets": [
+   {
+    "name": "카테고리",
+    "type": 2,
+    "items": [
+     {
+      "name": "러닝화",
+      "count": 629,
+      "value": "500000375"
+     },
+     {
+      "name": "스케이트보드",
+      "count": 1126,
+      "value": "500000371"
+     },
+     {
+      "name": "농구",
+      "count": 140,
+      "value": "500000369"
+     },
+     {
+      "name": "라이프스타일",
+      "count": 1295,
+      "value": "500000373"
+     },
+     {
+      "name": "트레이닝화",
+      "count": 113,
+      "value": "500000377"
+     },
+     {
+      "name": "축구화",
+      "count": 61,
+      "value": "500000379"
+     },
+     {
+      "name": "아웃도어",
+      "count": 127,
+      "value": "500000381"
+     },
+     {
+      "name": "배구화",
+      "count": 5,
+      "value": "500000608"
+     }
+    ],
+    "key": "frontCategoryIds",
+    "unfold": true
+   },
+   {
+    "name": "브랜드",
+    "type": 2,
+    "items": [
+     {
+      "name": "나이키",
+      "count": 222,
+      "value": "144"
+     },
+     {
+      "name": "뉴발란스",
+      "count": 88,
+      "value": "4"
+     },
+     {
+      "name": "리닝",
+      "count": 69,
+      "value": "33"
+     },
+     {
+      "name": "아디다스 오리지널스",
+      "count": 73,
+      "value": "494"
+     },
+     {
+      "name": "안타",
+      "count": 63,
+      "value": "34"
+     },
+     {
+      "name": "컨버스",
+      "count": 65,
+      "value": "176"
+     },
+     {
+      "name": "조던",
+      "count": 30,
+      "value": "13"
+     },
+     {
+      "name": "아디다스",
+      "count": 125,
+      "value": "3"
+     },
+     {
+      "name": "아디다스 네오",
+      "count": 6,
+      "value": "10139"
+     },
+     {
+      "name": "푸마",
+      "count": 102,
+      "value": "2"
+     },
+     {
+      "name": "엑스탭",
+      "count": 31,
+      "value": "10239"
+     },
+     {
+      "name": "반스",
+      "count": 55,
+      "value": "9"
+     },
+     {
+      "name": "WARRIOR",
+      "count": 34,
+      "value": "1000460"
+     },
+     {
+      "name": "스케쳐스",
+      "count": 103,
+      "value": "10336"
+     },
+     {
+      "name": "PEAK",
+      "count": 14,
+      "value": "36"
+     },
+     {
+      "name": "361도",
+      "count": 50,
+      "value": "10242"
+     },
+     {
+      "name": "휠라",
+      "count": 35,
+      "value": "1318"
+     },
+     {
+      "name": "Erke",
+      "count": 28,
+      "value": "1002493"
+     },
+     {
+      "name": "QIAODAN",
+      "count": 22,
+      "value": "1011748"
+     },
+     {
+      "name": "카파",
+      "count": 11,
+      "value": "10387"
+     },
+     {
+      "name": "아식스",
+      "count": 72,
+      "value": "8"
+     },
+     {
+      "name": "살로몬",
+      "count": 5,
+      "value": "1000079"
+     },
+     {
+      "name": "오니츠카 타이거",
+      "count": 17,
+      "value": "10098"
+     },
+     {
+      "name": "미즈노",
+      "count": 39,
+      "value": "10329"
+     },
+     {
+      "name": "언더아머",
+      "count": 23,
+      "value": "7"
+     },
+     {
+      "name": "HUANQIU",
+      "count": 18,
+      "value": "1011738"
+     },
+     {
+      "name": "Y-3",
+      "count": 5,
+      "value": "10002"
+     },
+     {
+      "name": "호카",
+      "count": 8,
+      "value": "10246"
+     },
+     {
+      "name": "써코니",
+      "count": 26,
+      "value": "10480"
+     },
+     {
+      "name": "C°BANNER",
+      "count": 6,
+      "value": "1008431"
+     },
+     {
+      "name": "에코",
+      "count": 26,
+      "value": "1003866"
+     },
+     {
+      "name": "발렌시아가",
+      "count": 12,
+      "value": "10012"
+     },
+     {
+      "name": "On",
+      "count": 11,
+      "value": "1000654"
+     },
+     {
+      "name": "팔라디움",
+      "count": 6,
+      "value": "1000637"
+     },
+     {
+      "name": "챔피온",
+      "count": 5,
+      "value": "1310"
+     },
+     {
+      "name": "리복",
+      "count": 47,
+      "value": "6"
+     },
+     {
+      "name": "데상트",
+      "count": 5,
+      "value": "1000755"
+     },
+     {
+      "name": "프라다",
+      "count": 8,
+      "value": "10010"
+     },
+     {
+      "name": "루이 비통",
+      "count": 7,
+      "value": "10176"
+     },
+     {
+      "name": "호간",
+      "count": 13,
+      "value": "1004217"
+     },
+     {
+      "name": "카멜",
+      "count": 9,
+      "value": "1009343"
+     },
+     {
+      "name": "골든구스",
+      "count": 20,
+      "value": "10100"
+     },
+     {
+      "name": "엠포리오 아르마니",
+      "count": 5,
+      "value": "10116"
+     },
+     {
+      "name": "팀버랜드",
+      "count": 12,
+      "value": "10065"
+     },
+     {
+      "name": "머렐",
+      "count": 11,
+      "value": "1004788"
+     },
+     {
+      "name": "오프화이트",
+      "count": 7,
+      "value": "1245"
+     },
+     {
+      "name": "프리미아타",
+      "count": 5,
+      "value": "1009104"
+     },
+     {
+      "name": "DAPHNE",
+      "count": 12,
+      "value": "1008772"
+     },
+     {
+      "name": "브룩스",
+      "count": 10,
+      "value": "1012532"
+     },
+     {
+      "name": "캠퍼",
+      "count": 9,
+      "value": "1005502"
+     },
+     {
+      "name": "오트리",
+      "count": 6,
+      "value": "1007818"
+     },
+     {
+      "name": "마이클 코어스",
+      "count": 6,
+      "value": "10230"
+     },
+     {
+      "name": "아오캉",
+      "count": 5,
+      "value": "1012210"
+     },
+     {
+      "name": "세미르",
+      "count": 11,
+      "value": "1022550"
+     },
+     {
+      "name": "SylphlikeLoli",
+      "count": 7,
+      "value": "1004473"
+     },
+     {
+      "name": "핫윈드",
+      "count": 5,
+      "value": "1011227"
+     }
+    ],
+    "key": "brandIds",
+    "unfold": true
+   },
+   {
+    "name": "성별/연령",
+    "type": 2,
+    "items": [
+     {
+      "name": "남녀공용",
+      "count": 1604,
+      "value": "1"
+     },
+     {
+      "name": "남성",
+      "count": 3022,
+      "value": "2"
+     },
+     {
+      "name": "여성",
+      "count": 2374,
+      "value": "3"
+     }
+    ],
+    "key": "fitIds",
+    "unfold": true
+   },
+   {
+    "name": "신발",
+    "type": 2,
+    "items": [
+     {
+      "name": "215",
+      "count": 42,
+      "value": "215"
+     },
+     {
+      "name": "220",
+      "count": 246,
+      "value": "220"
+     },
+     {
+      "name": "225",
+      "count": 300,
+      "value": "225"
+     },
+     {
+      "name": "227.5",
+      "count": 10,
+      "value": "227.5"
+     },
+     {
+      "name": "230",
+      "count": 346,
+      "value": "230"
+     },
+     {
+      "name": "235",
+      "count": 276,
+      "value": "235"
+     },
+     {
+      "name": "236",
+      "count": 6,
+      "value": "236"
+     },
+     {
+      "name": "240",
+      "count": 302,
+      "value": "240"
+     },
+     {
+      "name": "245",
+      "count": 374,
+      "value": "245"
+     },
+     {
+      "name": "250",
+      "count": 400,
+      "value": "250"
+     },
+     {
+      "name": "252.5",
+      "count": 24,
+      "value": "252.5"
+     },
+     {
+      "name": "255",
+      "count": 410,
+      "value": "255"
+     },
+     {
+      "name": "260",
+      "count": 414,
+      "value": "260"
+     },
+     {
+      "name": "265",
+      "count": 444,
+      "value": "265"
+     },
+     {
+      "name": "270",
+      "count": 406,
+      "value": "270"
+     },
+     {
+      "name": "275",
+      "count": 344,
+      "value": "275"
+     },
+     {
+      "name": "280",
+      "count": 348,
+      "value": "280"
+     },
+     {
+      "name": "282.5",
+      "count": 18,
+      "value": "282.5"
+     },
+     {
+      "name": "285",
+      "count": 272,
+      "value": "285"
+     },
+     {
+      "name": "290",
+      "count": 230,
+      "value": "290"
+     },
+     {
+      "name": "295",
+      "count": 132,
+      "value": "295"
+     },
+     {
+      "name": "300",
+      "count": 108,
+      "value": "300"
+     },
+     {
+      "name": "305",
+      "count": 32,
+      "value": "305"
+     },
+     {
+      "name": "310",
+      "count": 54,
+      "value": "310"
+     },
+     {
+      "name": "320",
+      "count": 14,
+      "value": "320"
+     }
+    ],
+    "key": "shoesSizes",
+    "unfold": true
+   },
+   {
+    "name": "가격",
+    "type": 1,
+    "items": [
+     {
+      "name": "0원",
+      "count": 0,
+      "value": "0"
+     },
+     {
+      "name": "11,074,196원",
+      "count": 0,
+      "value": "11074196"
+     }
+    ],
+    "key": "priceRange",
+    "unfold": true
+   }
+  ],
+  "searchFromV1Resp": {
+   "noResultsTitle": "null 관련 내용을 찾을 수 없습니다.",
+   "refreshUrl": "",
+   "fallbackSpuList": [],
+   "noResultsTips": "맞춤법을 확인하거나 다른 검색어로 검색해 보세요.",
+   "sortTabInfo": {
+    "tabSortMappings": [
+     {
+      "sortType": 0,
+      "tabText": "추천",
+      "sortModes": [
+       {
+        "sortMode": 1
+       }
+      ]
+     },
+     {
+      "sortType": 1,
+      "tabText": "인기 상품순",
+      "sortModes": [
+       {
+        "sortMode": 1
+       }
+      ]
+     },
+     {
+      "sortType": 4,
+      "tabText": "가격",
+      "sortModes": [
+       {
+        "tabText": "올림차순",
+        "sortMode": 0
+       },
+       {
+        "tabText": "내림차순",
+        "sortMode": 1
+       }
+      ]
+     },
+     {
+      "sortType": 3,
+      "tabText": "신상품순",
+      "sortModes": [
+       {
+        "sortMode": 1
+       }
+      ]
+     }
+    ],
+    "sortTitle": "필터"
+   },
+   "facetList": [
+    {
+     "module": "filter_have_price",
+     "name": "품절 상품 제외",
+     "defaultShow": true,
+     "type": 5,
+     "items": [
+      {
+       "name": "품절 상품 제외",
+       "count": 0,
+       "btnType": 1,
+       "value": "0"
+      }
+     ],
+     "nested": false,
+     "key": "filterHavePrice",
+     "unfold": true
+    },
+    {
+     "module": "size",
+     "name": "사이즈",
+     "defaultShow": true,
+     "items": [],
+     "nested": true,
+     "nestedFacets": [
+      {
+       "module": "shoes_size",
+       "name": "신발",
+       "defaultShow": true,
+       "items": [],
+       "nested": true,
+       "nestedFacets": [
+        {
+         "module": "core_size",
+         "name": "일반",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "230",
+           "count": 1216,
+           "btnType": 1,
+           "value": "230"
+          },
+          {
+           "name": "235",
+           "count": 1030,
+           "btnType": 1,
+           "value": "235"
+          },
+          {
+           "name": "240",
+           "count": 1252,
+           "btnType": 1,
+           "value": "240"
+          },
+          {
+           "name": "245",
+           "count": 1652,
+           "btnType": 1,
+           "value": "245"
+          },
+          {
+           "name": "265",
+           "count": 1808,
+           "btnType": 1,
+           "value": "265"
+          },
+          {
+           "name": "270",
+           "count": 1750,
+           "btnType": 1,
+           "value": "270"
+          },
+          {
+           "name": "275",
+           "count": 1622,
+           "btnType": 1,
+           "value": "275"
+          },
+          {
+           "name": "280",
+           "count": 1678,
+           "btnType": 1,
+           "value": "280"
+          }
+         ],
+         "nested": false,
+         "key": "shoesSizes",
+         "unfold": true
+        },
+        {
+         "module": "all_size",
+         "name": "전체",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "210",
+           "count": 102,
+           "btnType": 1,
+           "value": "210"
+          },
+          {
+           "name": "215",
+           "count": 236,
+           "btnType": 1,
+           "value": "215"
+          },
+          {
+           "name": "220",
+           "count": 784,
+           "btnType": 1,
+           "value": "220"
+          },
+          {
+           "name": "225",
+           "count": 1064,
+           "btnType": 1,
+           "value": "225"
+          },
+          {
+           "name": "227.5",
+           "count": 12,
+           "btnType": 1,
+           "value": "227.5"
+          },
+          {
+           "name": "233",
+           "count": 38,
+           "btnType": 1,
+           "value": "233"
+          },
+          {
+           "name": "236",
+           "count": 36,
+           "btnType": 1,
+           "value": "236"
+          },
+          {
+           "name": "250",
+           "count": 1824,
+           "btnType": 1,
+           "value": "250"
+          },
+          {
+           "name": "252.5",
+           "count": 90,
+           "btnType": 1,
+           "value": "252.5"
+          },
+          {
+           "name": "255",
+           "count": 1858,
+           "btnType": 1,
+           "value": "255"
+          },
+          {
+           "name": "257.5",
+           "count": 26,
+           "btnType": 1,
+           "value": "257.5"
+          },
+          {
+           "name": "260",
+           "count": 1788,
+           "btnType": 1,
+           "value": "260"
+          },
+          {
+           "name": "267",
+           "count": 16,
+           "btnType": 1,
+           "value": "267"
+          },
+          {
+           "name": "282.5",
+           "count": 82,
+           "btnType": 1,
+           "value": "282.5"
+          },
+          {
+           "name": "285",
+           "count": 1486,
+           "btnType": 1,
+           "value": "285"
+          },
+          {
+           "name": "290",
+           "count": 1468,
+           "btnType": 1,
+           "value": "290"
+          },
+          {
+           "name": "295",
+           "count": 1166,
+           "btnType": 1,
+           "value": "295"
+          },
+          {
+           "name": "300",
+           "count": 1174,
+           "btnType": 1,
+           "value": "300"
+          },
+          {
+           "name": "305",
+           "count": 762,
+           "btnType": 1,
+           "value": "305"
+          },
+          {
+           "name": "310",
+           "count": 868,
+           "btnType": 1,
+           "value": "310"
+          },
+          {
+           "name": "315",
+           "count": 430,
+           "btnType": 1,
+           "value": "315"
+          },
+          {
+           "name": "320",
+           "count": 536,
+           "btnType": 1,
+           "value": "320"
+          },
+          {
+           "name": "325",
+           "count": 134,
+           "btnType": 1,
+           "value": "325"
+          },
+          {
+           "name": "330",
+           "count": 292,
+           "btnType": 1,
+           "value": "330"
+          },
+          {
+           "name": "335",
+           "count": 100,
+           "btnType": 1,
+           "value": "335"
+          },
+          {
+           "name": "340",
+           "count": 122,
+           "btnType": 1,
+           "value": "340"
+          },
+          {
+           "name": "345",
+           "count": 58,
+           "btnType": 1,
+           "value": "345"
+          },
+          {
+           "name": "350",
+           "count": 80,
+           "btnType": 1,
+           "value": "350"
+          },
+          {
+           "name": "360",
+           "count": 24,
+           "btnType": 1,
+           "value": "360"
+          }
+         ],
+         "nested": false,
+         "key": "shoesSizes",
+         "unfold": true
+        }
+       ],
+       "key": "shoesSizes",
+       "unfold": true
+      }
+     ],
+     "key": "sizeProperties",
+     "unfold": true
+    },
+    {
+     "module": "fit_type",
+     "name": "성별",
+     "defaultShow": true,
+     "type": 2,
+     "items": [
+      {
+       "name": "남녀공용",
+       "count": 1620,
+       "btnType": 1,
+       "value": "1"
+      },
+      {
+       "name": "남성",
+       "count": 3024,
+       "btnType": 1,
+       "value": "2"
+      },
+      {
+       "name": "여성",
+       "count": 2356,
+       "btnType": 1,
+       "value": "3"
+      }
+     ],
+     "nested": false,
+     "key": "fitIds",
+     "unfold": true
+    },
+    {
+     "module": "category",
+     "name": "카테고리",
+     "defaultShow": true,
+     "items": [],
+     "nested": true,
+     "nestedFacets": [
+      {
+       "module": "l3_category_group_by_l1_500000091",
+       "name": "스니커즈",
+       "defaultShow": true,
+       "type": 2,
+       "items": [
+        {
+         "name": "전체",
+         "count": 0,
+         "btnType": 2,
+         "value": "500000091"
+        },
+        {
+         "name": "러닝화",
+         "count": 637,
+         "btnType": 1,
+         "value": "500000375"
+        },
+        {
+         "name": "스케이트보드",
+         "count": 1118,
+         "btnType": 1,
+         "value": "500000371"
+        },
+        {
+         "name": "농구",
+         "count": 149,
+         "btnType": 1,
+         "value": "500000369"
+        },
+        {
+         "name": "라이프스타일",
+         "count": 1289,
+         "btnType": 1,
+         "value": "500000373"
+        },
+        {
+         "name": "축구화",
+         "count": 57,
+         "btnType": 1,
+         "value": "500000379"
+        },
+        {
+         "name": "아웃도어",
+         "count": 131,
+         "btnType": 1,
+         "value": "500000381"
+        },
+        {
+         "name": "트레이닝화",
+         "count": 112,
+         "btnType": 1,
+         "value": "500000377"
+        }
+       ],
+       "nested": false,
+       "value": "500000091",
+       "key": "frontCategoryIds",
+       "unfold": true
+      }
+     ],
+     "key": "frontCategoryIds",
+     "unfold": true
+    },
+    {
+     "module": "brand",
+     "name": "브랜드",
+     "defaultShow": true,
+     "items": [],
+     "nested": true,
+     "nestedFacets": [
+      {
+       "module": "featured_brands",
+       "name": "추천",
+       "defaultShow": true,
+       "type": 2,
+       "items": [
+        {
+         "name": "나이키",
+         "count": 223,
+         "btnType": 1,
+         "value": "144"
+        },
+        {
+         "name": "리닝",
+         "count": 69,
+         "btnType": 1,
+         "value": "33"
+        },
+        {
+         "name": "뉴발란스",
+         "count": 90,
+         "btnType": 1,
+         "value": "4"
+        },
+        {
+         "name": "아디다스 오리지널스",
+         "count": 71,
+         "btnType": 1,
+         "value": "494"
+        },
+        {
+         "name": "안타",
+         "count": 56,
+         "btnType": 1,
+         "value": "34"
+        },
+        {
+         "name": "컨버스",
+         "count": 64,
+         "btnType": 1,
+         "value": "176"
+        },
+        {
+         "name": "조던",
+         "count": 34,
+         "btnType": 1,
+         "value": "13"
+        },
+        {
+         "name": "아디다스",
+         "count": 119,
+         "btnType": 1,
+         "value": "3"
+        },
+        {
+         "name": "아디다스 네오",
+         "count": 7,
+         "btnType": 1,
+         "value": "10139"
+        },
+        {
+         "name": "푸마",
+         "count": 108,
+         "btnType": 1,
+         "value": "2"
+        },
+        {
+         "name": "엑스탭",
+         "count": 33,
+         "btnType": 1,
+         "value": "10239"
+        },
+        {
+         "name": "반스",
+         "count": 56,
+         "btnType": 1,
+         "value": "9"
+        },
+        {
+         "name": "WARRIOR",
+         "count": 34,
+         "btnType": 1,
+         "value": "1000460"
+        },
+        {
+         "name": "Erke",
+         "count": 28,
+         "btnType": 1,
+         "value": "1002493"
+        },
+        {
+         "name": "스케쳐스",
+         "count": 109,
+         "btnType": 1,
+         "value": "10336"
+        }
+       ],
+       "nested": false,
+       "key": "brandIds",
+       "unfold": true
+      },
+      {
+       "module": "all_brands",
+       "name": "전체",
+       "defaultShow": true,
+       "type": 2,
+       "items": [],
+       "nested": true,
+       "nestedFacets": [
+        {
+         "module": "brand_group_first_letter_ᄀ",
+         "name": "ᄀ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "가버",
+           "count": 5,
+           "btnType": 1,
+           "value": "1017831"
+          },
+          {
+           "name": "골든구스",
+           "count": 20,
+           "btnType": 1,
+           "value": "10100"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄂ",
+         "name": "ᄂ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "나이키",
+           "count": 223,
+           "btnType": 1,
+           "value": "144"
+          },
+          {
+           "name": "노스페이스",
+           "count": 10,
+           "btnType": 1,
+           "value": "45"
+          },
+          {
+           "name": "뉴발란스",
+           "count": 90,
+           "btnType": 1,
+           "value": "4"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄃ",
+         "name": "ᄃ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "데상트",
+           "count": 5,
+           "btnType": 1,
+           "value": "1000755"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄅ",
+         "name": "ᄅ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "루이 비통",
+           "count": 8,
+           "btnType": 1,
+           "value": "10176"
+          },
+          {
+           "name": "리닝",
+           "count": 69,
+           "btnType": 1,
+           "value": "33"
+          },
+          {
+           "name": "리복",
+           "count": 49,
+           "btnType": 1,
+           "value": "6"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄆ",
+         "name": "ᄆ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "마이클 코어스",
+           "count": 5,
+           "btnType": 1,
+           "value": "10230"
+          },
+          {
+           "name": "머렐",
+           "count": 5,
+           "btnType": 1,
+           "value": "1004788"
+          },
+          {
+           "name": "미즈노",
+           "count": 36,
+           "btnType": 1,
+           "value": "10329"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄇ",
+         "name": "ᄇ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "반스",
+           "count": 56,
+           "btnType": 1,
+           "value": "9"
+          },
+          {
+           "name": "발렌시아가",
+           "count": 11,
+           "btnType": 1,
+           "value": "10012"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄉ",
+         "name": "ᄉ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "살로몬",
+           "count": 5,
+           "btnType": 1,
+           "value": "1000079"
+          },
+          {
+           "name": "세미르",
+           "count": 10,
+           "btnType": 1,
+           "value": "1022550"
+          },
+          {
+           "name": "스케쳐스",
+           "count": 109,
+           "btnType": 1,
+           "value": "10336"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄊ",
+         "name": "ᄊ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "써코니",
+           "count": 30,
+           "btnType": 1,
+           "value": "10480"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄋ",
+         "name": "ᄋ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "아디다스",
+           "count": 119,
+           "btnType": 1,
+           "value": "3"
+          },
+          {
+           "name": "아디다스 네오",
+           "count": 7,
+           "btnType": 1,
+           "value": "10139"
+          },
+          {
+           "name": "아디다스 오리지널스",
+           "count": 71,
+           "btnType": 1,
+           "value": "494"
+          },
+          {
+           "name": "아식스",
+           "count": 73,
+           "btnType": 1,
+           "value": "8"
+          },
+          {
+           "name": "아오캉",
+           "count": 6,
+           "btnType": 1,
+           "value": "1012210"
+          },
+          {
+           "name": "안타",
+           "count": 56,
+           "btnType": 1,
+           "value": "34"
+          },
+          {
+           "name": "언더아머",
+           "count": 23,
+           "btnType": 1,
+           "value": "7"
+          },
+          {
+           "name": "에코",
+           "count": 26,
+           "btnType": 1,
+           "value": "1003866"
+          },
+          {
+           "name": "엑스탭",
+           "count": 33,
+           "btnType": 1,
+           "value": "10239"
+          },
+          {
+           "name": "엠포리오 아르마니",
+           "count": 5,
+           "btnType": 1,
+           "value": "10116"
+          },
+          {
+           "name": "오니츠카 타이거",
+           "count": 18,
+           "btnType": 1,
+           "value": "10098"
+          },
+          {
+           "name": "오트리",
+           "count": 6,
+           "btnType": 1,
+           "value": "1007818"
+          },
+          {
+           "name": "오프화이트",
+           "count": 7,
+           "btnType": 1,
+           "value": "1245"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄌ",
+         "name": "ᄌ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "조던",
+           "count": 34,
+           "btnType": 1,
+           "value": "13"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄏ",
+         "name": "ᄏ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "카멜",
+           "count": 8,
+           "btnType": 1,
+           "value": "1009343"
+          },
+          {
+           "name": "카파",
+           "count": 7,
+           "btnType": 1,
+           "value": "10387"
+          },
+          {
+           "name": "캠퍼",
+           "count": 5,
+           "btnType": 1,
+           "value": "1005502"
+          },
+          {
+           "name": "컨버스",
+           "count": 64,
+           "btnType": 1,
+           "value": "176"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄐ",
+         "name": "ᄐ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "팀버랜드",
+           "count": 11,
+           "btnType": 1,
+           "value": "10065"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄑ",
+         "name": "ᄑ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "팔라디움",
+           "count": 7,
+           "btnType": 1,
+           "value": "1000637"
+          },
+          {
+           "name": "폴로 랄프 로렌",
+           "count": 5,
+           "btnType": 1,
+           "value": "1001716"
+          },
+          {
+           "name": "푸마",
+           "count": 108,
+           "btnType": 1,
+           "value": "2"
+          },
+          {
+           "name": "프라다",
+           "count": 7,
+           "btnType": 1,
+           "value": "10010"
+          },
+          {
+           "name": "프리미아타",
+           "count": 5,
+           "btnType": 1,
+           "value": "1009104"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄒ",
+         "name": "ᄒ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "핫윈드",
+           "count": 5,
+           "btnType": 1,
+           "value": "1011227"
+          },
+          {
+           "name": "험토",
+           "count": 5,
+           "btnType": 1,
+           "value": "1010926"
+          },
+          {
+           "name": "호간",
+           "count": 7,
+           "btnType": 1,
+           "value": "1004217"
+          },
+          {
+           "name": "호카",
+           "count": 5,
+           "btnType": 1,
+           "value": "10246"
+          },
+          {
+           "name": "휠라",
+           "count": 35,
+           "btnType": 1,
+           "value": "1318"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_B",
+         "name": "B",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "BELLE",
+           "count": 9,
+           "btnType": 1,
+           "value": "1011859"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_C",
+         "name": "C",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "C°BANNER",
+           "count": 10,
+           "btnType": 1,
+           "value": "1008431"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_D",
+         "name": "D",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "DAPHNE",
+           "count": 12,
+           "btnType": 1,
+           "value": "1008772"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_E",
+         "name": "E",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Erke",
+           "count": 28,
+           "btnType": 1,
+           "value": "1002493"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_H",
+         "name": "H",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "HUANQIU",
+           "count": 18,
+           "btnType": 1,
+           "value": "1011738"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_O",
+         "name": "O",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "On",
+           "count": 10,
+           "btnType": 1,
+           "value": "1000654"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_P",
+         "name": "P",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "PEAK",
+           "count": 13,
+           "btnType": 1,
+           "value": "36"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_Q",
+         "name": "Q",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "QIAODAN",
+           "count": 25,
+           "btnType": 1,
+           "value": "1011748"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_S",
+         "name": "S",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "SylphlikeLoli",
+           "count": 11,
+           "btnType": 1,
+           "value": "1004473"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_W",
+         "name": "W",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "WARRIOR",
+           "count": 34,
+           "btnType": 1,
+           "value": "1000460"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_Y",
+         "name": "Y",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Y-3",
+           "count": 5,
+           "btnType": 1,
+           "value": "10002"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_#",
+         "name": "#",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "361도",
+           "count": 51,
+           "btnType": 1,
+           "value": "10242"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        }
+       ],
+       "key": "brandIds",
+       "unfold": true
+      }
+     ],
+     "key": "brandIds",
+     "unfold": true
+    },
+    {
+     "module": "main_color",
+     "name": "색상",
+     "defaultShow": true,
+     "type": 2,
+     "items": [
+      {
+       "name": "베이지",
+       "count": 794,
+       "label": "#FBF2D3",
+       "btnType": 1,
+       "value": "Beige"
+      },
+      {
+       "name": "블랙",
+       "count": 2226,
+       "label": "#14151A",
+       "btnType": 1,
+       "value": "Black"
+      },
+      {
+       "name": "블루",
+       "count": 722,
+       "label": "#3D86E7",
+       "btnType": 1,
+       "value": "Blue"
+      },
+      {
+       "name": "브라운",
+       "count": 546,
+       "label": "#845F57",
+       "btnType": 1,
+       "value": "Brown"
+      },
+      {
+       "name": "시안",
+       "count": 18,
+       "label": "#8EF1F1",
+       "btnType": 1,
+       "value": "Cyan"
+      },
+      {
+       "name": "골드",
+       "count": 44,
+       "labelUrl": "https://cdn.poizon.com/node-common/51e4e13d-b754-3d20-0cce-21566625d831-36-36.jpeg",
+       "btnType": 1,
+       "value": "Gold"
+      },
+      {
+       "name": "그레이",
+       "count": 726,
+       "label": "#D7D5CA",
+       "btnType": 1,
+       "value": "Gray"
+      },
+      {
+       "name": "그린",
+       "count": 332,
+       "label": "#78BB53",
+       "btnType": 1,
+       "value": "Green"
+      },
+      {
+       "name": "오렌지",
+       "count": 72,
+       "label": "#FF9500",
+       "btnType": 1,
+       "value": "Orange"
+      },
+      {
+       "name": "핑크",
+       "count": 310,
+       "label": "#F6AFCC",
+       "btnType": 1,
+       "value": "Pink"
+      },
+      {
+       "name": "퍼플",
+       "count": 170,
+       "label": "#C361C3",
+       "btnType": 1,
+       "value": "Purple"
+      },
+      {
+       "name": "레드",
+       "count": 350,
+       "label": "#E73A4B",
+       "btnType": 1,
+       "value": "Red"
+      },
+      {
+       "name": "실버",
+       "count": 124,
+       "labelUrl": "https://cdn.poizon.com/node-common/b8c56b22-fa7a-5b26-f0bb-b7438ba0ef59-36-36.jpeg",
+       "btnType": 1,
+       "value": "Silver"
+      },
+      {
+       "name": "화이트",
+       "count": 2104,
+       "label": "#FFFFFF",
+       "btnType": 1,
+       "value": "White"
+      },
+      {
+       "name": "옐로우",
+       "count": 220,
+       "label": "#FFEC5B",
+       "btnType": 1,
+       "value": "Yellow"
+      }
+     ],
+     "nested": false,
+     "key": "mainColor",
+     "unfold": true
+    },
+    {
+     "module": "price_range",
+     "name": "가격",
+     "defaultShow": true,
+     "type": 1,
+     "items": [
+      {
+       "name": "₩ 최저",
+       "count": 0,
+       "btnType": 1,
+       "value": ""
+      },
+      {
+       "name": "₩ 최고",
+       "count": 0,
+       "btnType": 1,
+       "value": ""
+      }
+     ],
+     "nested": false,
+     "key": "priceRange",
+     "unfold": true
+    }
+   ],
+   "pageNum": 22,
+   "facets": [],
+   "facetPanel": [
+    {
+     "module": "filter_have_price",
+     "name": "품절 상품 제외",
+     "defaultShow": true,
+     "type": 5,
+     "items": [
+      {
+       "name": "품절 상품 제외",
+       "count": 0,
+       "btnType": 1,
+       "value": "0"
+      }
+     ],
+     "nested": false,
+     "key": "filterHavePrice",
+     "unfold": true
+    },
+    {
+     "module": "size",
+     "name": "사이즈",
+     "defaultShow": true,
+     "items": [],
+     "nested": true,
+     "nestedFacets": [
+      {
+       "module": "core_size",
+       "name": "신발 - 일반 사이즈",
+       "defaultShow": true,
+       "type": 2,
+       "items": [
+        {
+         "name": "230",
+         "count": 1216,
+         "btnType": 1,
+         "value": "230"
+        },
+        {
+         "name": "235",
+         "count": 1030,
+         "btnType": 1,
+         "value": "235"
+        },
+        {
+         "name": "240",
+         "count": 1252,
+         "btnType": 1,
+         "value": "240"
+        },
+        {
+         "name": "245",
+         "count": 1652,
+         "btnType": 1,
+         "value": "245"
+        },
+        {
+         "name": "265",
+         "count": 1808,
+         "btnType": 1,
+         "value": "265"
+        },
+        {
+         "name": "270",
+         "count": 1750,
+         "btnType": 1,
+         "value": "270"
+        },
+        {
+         "name": "275",
+         "count": 1622,
+         "btnType": 1,
+         "value": "275"
+        },
+        {
+         "name": "280",
+         "count": 1678,
+         "btnType": 1,
+         "value": "280"
+        }
+       ],
+       "nested": false,
+       "key": "shoesSizes",
+       "unfold": true
+      },
+      {
+       "module": "all_size",
+       "name": "신발 - 전체",
+       "defaultShow": true,
+       "type": 2,
+       "items": [
+        {
+         "name": "210",
+         "count": 102,
+         "btnType": 1,
+         "value": "210"
+        },
+        {
+         "name": "215",
+         "count": 236,
+         "btnType": 1,
+         "value": "215"
+        },
+        {
+         "name": "220",
+         "count": 784,
+         "btnType": 1,
+         "value": "220"
+        },
+        {
+         "name": "225",
+         "count": 1064,
+         "btnType": 1,
+         "value": "225"
+        },
+        {
+         "name": "227.5",
+         "count": 12,
+         "btnType": 1,
+         "value": "227.5"
+        },
+        {
+         "name": "233",
+         "count": 38,
+         "btnType": 1,
+         "value": "233"
+        },
+        {
+         "name": "236",
+         "count": 36,
+         "btnType": 1,
+         "value": "236"
+        },
+        {
+         "name": "250",
+         "count": 1824,
+         "btnType": 1,
+         "value": "250"
+        },
+        {
+         "name": "252.5",
+         "count": 90,
+         "btnType": 1,
+         "value": "252.5"
+        },
+        {
+         "name": "255",
+         "count": 1858,
+         "btnType": 1,
+         "value": "255"
+        },
+        {
+         "name": "257.5",
+         "count": 26,
+         "btnType": 1,
+         "value": "257.5"
+        },
+        {
+         "name": "260",
+         "count": 1788,
+         "btnType": 1,
+         "value": "260"
+        },
+        {
+         "name": "267",
+         "count": 16,
+         "btnType": 1,
+         "value": "267"
+        },
+        {
+         "name": "282.5",
+         "count": 82,
+         "btnType": 1,
+         "value": "282.5"
+        },
+        {
+         "name": "285",
+         "count": 1486,
+         "btnType": 1,
+         "value": "285"
+        },
+        {
+         "name": "290",
+         "count": 1468,
+         "btnType": 1,
+         "value": "290"
+        },
+        {
+         "name": "295",
+         "count": 1166,
+         "btnType": 1,
+         "value": "295"
+        },
+        {
+         "name": "300",
+         "count": 1174,
+         "btnType": 1,
+         "value": "300"
+        },
+        {
+         "name": "305",
+         "count": 762,
+         "btnType": 1,
+         "value": "305"
+        },
+        {
+         "name": "310",
+         "count": 868,
+         "btnType": 1,
+         "value": "310"
+        },
+        {
+         "name": "315",
+         "count": 430,
+         "btnType": 1,
+         "value": "315"
+        },
+        {
+         "name": "320",
+         "count": 536,
+         "btnType": 1,
+         "value": "320"
+        },
+        {
+         "name": "325",
+         "count": 134,
+         "btnType": 1,
+         "value": "325"
+        },
+        {
+         "name": "330",
+         "count": 292,
+         "btnType": 1,
+         "value": "330"
+        },
+        {
+         "name": "335",
+         "count": 100,
+         "btnType": 1,
+         "value": "335"
+        },
+        {
+         "name": "340",
+         "count": 122,
+         "btnType": 1,
+         "value": "340"
+        },
+        {
+         "name": "345",
+         "count": 58,
+         "btnType": 1,
+         "value": "345"
+        },
+        {
+         "name": "350",
+         "count": 80,
+         "btnType": 1,
+         "value": "350"
+        },
+        {
+         "name": "360",
+         "count": 24,
+         "btnType": 1,
+         "value": "360"
+        }
+       ],
+       "nested": false,
+       "key": "shoesSizes",
+       "unfold": true
+      }
+     ],
+     "key": "sizeProperties",
+     "unfold": true
+    },
+    {
+     "module": "fit_type",
+     "name": "성별",
+     "defaultShow": true,
+     "type": 2,
+     "items": [
+      {
+       "name": "남녀공용",
+       "count": 1620,
+       "btnType": 1,
+       "value": "1"
+      },
+      {
+       "name": "남성",
+       "count": 3024,
+       "btnType": 1,
+       "value": "2"
+      },
+      {
+       "name": "여성",
+       "count": 2356,
+       "btnType": 1,
+       "value": "3"
+      }
+     ],
+     "nested": false,
+     "key": "fitIds",
+     "unfold": true
+    },
+    {
+     "module": "category",
+     "name": "카테고리",
+     "defaultShow": true,
+     "items": [],
+     "nested": true,
+     "nestedFacets": [
+      {
+       "module": "l3_category_group_by_l1_500000091",
+       "name": "스니커즈",
+       "defaultShow": true,
+       "type": 2,
+       "items": [
+        {
+         "name": "전체",
+         "count": 0,
+         "btnType": 2,
+         "value": "500000091"
+        },
+        {
+         "name": "러닝화",
+         "count": 637,
+         "btnType": 1,
+         "value": "500000375"
+        },
+        {
+         "name": "스케이트보드",
+         "count": 1118,
+         "btnType": 1,
+         "value": "500000371"
+        },
+        {
+         "name": "농구",
+         "count": 149,
+         "btnType": 1,
+         "value": "500000369"
+        },
+        {
+         "name": "라이프스타일",
+         "count": 1289,
+         "btnType": 1,
+         "value": "500000373"
+        },
+        {
+         "name": "축구화",
+         "count": 57,
+         "btnType": 1,
+         "value": "500000379"
+        },
+        {
+         "name": "아웃도어",
+         "count": 131,
+         "btnType": 1,
+         "value": "500000381"
+        },
+        {
+         "name": "트레이닝화",
+         "count": 112,
+         "btnType": 1,
+         "value": "500000377"
+        }
+       ],
+       "nested": false,
+       "value": "500000091",
+       "key": "frontCategoryIds",
+       "unfold": true
+      }
+     ],
+     "key": "frontCategoryIds",
+     "unfold": true
+    },
+    {
+     "module": "brand",
+     "name": "브랜드",
+     "defaultShow": true,
+     "items": [],
+     "nested": true,
+     "nestedFacets": [
+      {
+       "module": "featured_brands",
+       "name": "추천",
+       "defaultShow": true,
+       "type": 2,
+       "items": [
+        {
+         "name": "나이키",
+         "count": 223,
+         "btnType": 1,
+         "value": "144"
+        },
+        {
+         "name": "리닝",
+         "count": 69,
+         "btnType": 1,
+         "value": "33"
+        },
+        {
+         "name": "뉴발란스",
+         "count": 90,
+         "btnType": 1,
+         "value": "4"
+        },
+        {
+         "name": "아디다스 오리지널스",
+         "count": 71,
+         "btnType": 1,
+         "value": "494"
+        },
+        {
+         "name": "안타",
+         "count": 56,
+         "btnType": 1,
+         "value": "34"
+        },
+        {
+         "name": "컨버스",
+         "count": 64,
+         "btnType": 1,
+         "value": "176"
+        },
+        {
+         "name": "조던",
+         "count": 34,
+         "btnType": 1,
+         "value": "13"
+        },
+        {
+         "name": "아디다스",
+         "count": 119,
+         "btnType": 1,
+         "value": "3"
+        },
+        {
+         "name": "아디다스 네오",
+         "count": 7,
+         "btnType": 1,
+         "value": "10139"
+        },
+        {
+         "name": "푸마",
+         "count": 108,
+         "btnType": 1,
+         "value": "2"
+        },
+        {
+         "name": "엑스탭",
+         "count": 33,
+         "btnType": 1,
+         "value": "10239"
+        },
+        {
+         "name": "반스",
+         "count": 56,
+         "btnType": 1,
+         "value": "9"
+        },
+        {
+         "name": "WARRIOR",
+         "count": 34,
+         "btnType": 1,
+         "value": "1000460"
+        },
+        {
+         "name": "Erke",
+         "count": 28,
+         "btnType": 1,
+         "value": "1002493"
+        },
+        {
+         "name": "스케쳐스",
+         "count": 109,
+         "btnType": 1,
+         "value": "10336"
+        }
+       ],
+       "nested": false,
+       "key": "brandIds",
+       "unfold": true
+      },
+      {
+       "module": "all_brands",
+       "name": "전체",
+       "defaultShow": true,
+       "items": [],
+       "nested": true,
+       "nestedFacets": [
+        {
+         "module": "brand_group_first_letter_ᄀ",
+         "name": "ᄀ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "가버",
+           "count": 5,
+           "btnType": 1,
+           "value": "1017831"
+          },
+          {
+           "name": "골든구스",
+           "count": 20,
+           "btnType": 1,
+           "value": "10100"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄂ",
+         "name": "ᄂ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "나이키",
+           "count": 223,
+           "btnType": 1,
+           "value": "144"
+          },
+          {
+           "name": "노스페이스",
+           "count": 10,
+           "btnType": 1,
+           "value": "45"
+          },
+          {
+           "name": "뉴발란스",
+           "count": 90,
+           "btnType": 1,
+           "value": "4"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄃ",
+         "name": "ᄃ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "데상트",
+           "count": 5,
+           "btnType": 1,
+           "value": "1000755"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄅ",
+         "name": "ᄅ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "루이 비통",
+           "count": 8,
+           "btnType": 1,
+           "value": "10176"
+          },
+          {
+           "name": "리닝",
+           "count": 69,
+           "btnType": 1,
+           "value": "33"
+          },
+          {
+           "name": "리복",
+           "count": 49,
+           "btnType": 1,
+           "value": "6"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄆ",
+         "name": "ᄆ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "마이클 코어스",
+           "count": 5,
+           "btnType": 1,
+           "value": "10230"
+          },
+          {
+           "name": "머렐",
+           "count": 5,
+           "btnType": 1,
+           "value": "1004788"
+          },
+          {
+           "name": "미즈노",
+           "count": 36,
+           "btnType": 1,
+           "value": "10329"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄇ",
+         "name": "ᄇ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "반스",
+           "count": 56,
+           "btnType": 1,
+           "value": "9"
+          },
+          {
+           "name": "발렌시아가",
+           "count": 11,
+           "btnType": 1,
+           "value": "10012"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄉ",
+         "name": "ᄉ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "살로몬",
+           "count": 5,
+           "btnType": 1,
+           "value": "1000079"
+          },
+          {
+           "name": "세미르",
+           "count": 10,
+           "btnType": 1,
+           "value": "1022550"
+          },
+          {
+           "name": "스케쳐스",
+           "count": 109,
+           "btnType": 1,
+           "value": "10336"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄊ",
+         "name": "ᄊ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "써코니",
+           "count": 30,
+           "btnType": 1,
+           "value": "10480"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄋ",
+         "name": "ᄋ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "아디다스",
+           "count": 119,
+           "btnType": 1,
+           "value": "3"
+          },
+          {
+           "name": "아디다스 네오",
+           "count": 7,
+           "btnType": 1,
+           "value": "10139"
+          },
+          {
+           "name": "아디다스 오리지널스",
+           "count": 71,
+           "btnType": 1,
+           "value": "494"
+          },
+          {
+           "name": "아식스",
+           "count": 73,
+           "btnType": 1,
+           "value": "8"
+          },
+          {
+           "name": "아오캉",
+           "count": 6,
+           "btnType": 1,
+           "value": "1012210"
+          },
+          {
+           "name": "안타",
+           "count": 56,
+           "btnType": 1,
+           "value": "34"
+          },
+          {
+           "name": "언더아머",
+           "count": 23,
+           "btnType": 1,
+           "value": "7"
+          },
+          {
+           "name": "에코",
+           "count": 26,
+           "btnType": 1,
+           "value": "1003866"
+          },
+          {
+           "name": "엑스탭",
+           "count": 33,
+           "btnType": 1,
+           "value": "10239"
+          },
+          {
+           "name": "엠포리오 아르마니",
+           "count": 5,
+           "btnType": 1,
+           "value": "10116"
+          },
+          {
+           "name": "오니츠카 타이거",
+           "count": 18,
+           "btnType": 1,
+           "value": "10098"
+          },
+          {
+           "name": "오트리",
+           "count": 6,
+           "btnType": 1,
+           "value": "1007818"
+          },
+          {
+           "name": "오프화이트",
+           "count": 7,
+           "btnType": 1,
+           "value": "1245"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄌ",
+         "name": "ᄌ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "조던",
+           "count": 34,
+           "btnType": 1,
+           "value": "13"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄏ",
+         "name": "ᄏ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "카멜",
+           "count": 8,
+           "btnType": 1,
+           "value": "1009343"
+          },
+          {
+           "name": "카파",
+           "count": 7,
+           "btnType": 1,
+           "value": "10387"
+          },
+          {
+           "name": "캠퍼",
+           "count": 5,
+           "btnType": 1,
+           "value": "1005502"
+          },
+          {
+           "name": "컨버스",
+           "count": 64,
+           "btnType": 1,
+           "value": "176"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄐ",
+         "name": "ᄐ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "팀버랜드",
+           "count": 11,
+           "btnType": 1,
+           "value": "10065"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄑ",
+         "name": "ᄑ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "팔라디움",
+           "count": 7,
+           "btnType": 1,
+           "value": "1000637"
+          },
+          {
+           "name": "폴로 랄프 로렌",
+           "count": 5,
+           "btnType": 1,
+           "value": "1001716"
+          },
+          {
+           "name": "푸마",
+           "count": 108,
+           "btnType": 1,
+           "value": "2"
+          },
+          {
+           "name": "프라다",
+           "count": 7,
+           "btnType": 1,
+           "value": "10010"
+          },
+          {
+           "name": "프리미아타",
+           "count": 5,
+           "btnType": 1,
+           "value": "1009104"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_ᄒ",
+         "name": "ᄒ",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "핫윈드",
+           "count": 5,
+           "btnType": 1,
+           "value": "1011227"
+          },
+          {
+           "name": "험토",
+           "count": 5,
+           "btnType": 1,
+           "value": "1010926"
+          },
+          {
+           "name": "호간",
+           "count": 7,
+           "btnType": 1,
+           "value": "1004217"
+          },
+          {
+           "name": "호카",
+           "count": 5,
+           "btnType": 1,
+           "value": "10246"
+          },
+          {
+           "name": "휠라",
+           "count": 35,
+           "btnType": 1,
+           "value": "1318"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_B",
+         "name": "B",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "BELLE",
+           "count": 9,
+           "btnType": 1,
+           "value": "1011859"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_C",
+         "name": "C",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "C°BANNER",
+           "count": 10,
+           "btnType": 1,
+           "value": "1008431"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_D",
+         "name": "D",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "DAPHNE",
+           "count": 12,
+           "btnType": 1,
+           "value": "1008772"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_E",
+         "name": "E",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Erke",
+           "count": 28,
+           "btnType": 1,
+           "value": "1002493"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_H",
+         "name": "H",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "HUANQIU",
+           "count": 18,
+           "btnType": 1,
+           "value": "1011738"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_O",
+         "name": "O",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "On",
+           "count": 10,
+           "btnType": 1,
+           "value": "1000654"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_P",
+         "name": "P",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "PEAK",
+           "count": 13,
+           "btnType": 1,
+           "value": "36"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_Q",
+         "name": "Q",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "QIAODAN",
+           "count": 25,
+           "btnType": 1,
+           "value": "1011748"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_S",
+         "name": "S",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "SylphlikeLoli",
+           "count": 11,
+           "btnType": 1,
+           "value": "1004473"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_W",
+         "name": "W",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "WARRIOR",
+           "count": 34,
+           "btnType": 1,
+           "value": "1000460"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_Y",
+         "name": "Y",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "Y-3",
+           "count": 5,
+           "btnType": 1,
+           "value": "10002"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        },
+        {
+         "module": "brand_group_first_letter_#",
+         "name": "#",
+         "defaultShow": true,
+         "type": 2,
+         "items": [
+          {
+           "name": "361도",
+           "count": 51,
+           "btnType": 1,
+           "value": "10242"
+          }
+         ],
+         "nested": false,
+         "key": "brandIds",
+         "unfold": true
+        }
+       ],
+       "key": "brandIds",
+       "unfold": true
+      }
+     ],
+     "key": "brandIds",
+     "unfold": true
+    },
+    {
+     "module": "series",
+     "name": "시리즈",
+     "defaultShow": true,
+     "type": 2,
+     "items": [
+      {
+       "name": "덩크",
+       "count": 8,
+       "btnType": 1,
+       "value": "1000827"
+      },
+      {
+       "name": "에어포스 1",
+       "count": 22,
+       "btnType": 1,
+       "value": "1000681"
+      },
+      {
+       "name": "에어 조던 1",
+       "count": 9,
+       "btnType": 1,
+       "value": "1"
+      },
+      {
+       "name": "보메로 18",
+       "count": 5,
+       "btnType": 1,
+       "value": "1069451"
+      },
+      {
+       "name": "척 70",
+       "count": 5,
+       "btnType": 1,
+       "value": "1030771"
+      },
+      {
+       "name": "척 테일러 올스타",
+       "count": 18,
+       "btnType": 1,
+       "value": "1013752"
+      },
+      {
+       "name": "올드스쿨",
+       "count": 6,
+       "btnType": 1,
+       "value": "81"
+      },
+      {
+       "name": "슈퍼스타",
+       "count": 6,
+       "btnType": 1,
+       "value": "1032016"
+      },
+      {
+       "name": "슈퍼스타",
+       "count": 9,
+       "btnType": 1,
+       "value": "1001805"
+      },
+      {
+       "name": "클래식 레더",
+       "count": 5,
+       "btnType": 1,
+       "value": "1016028"
+      },
+      {
+       "name": "클래식 슬리브 삽입",
+       "count": 6,
+       "btnType": 1,
+       "value": "1069792"
+      }
+     ],
+     "nested": false,
+     "key": "frontSeries",
+     "unfold": true
+    },
+    {
+     "module": "main_color",
+     "name": "색상",
+     "defaultShow": true,
+     "type": 2,
+     "items": [
+      {
+       "name": "베이지",
+       "count": 794,
+       "label": "#FBF2D3",
+       "btnType": 1,
+       "value": "Beige"
+      },
+      {
+       "name": "블랙",
+       "count": 2226,
+       "label": "#14151A",
+       "btnType": 1,
+       "value": "Black"
+      },
+      {
+       "name": "블루",
+       "count": 722,
+       "label": "#3D86E7",
+       "btnType": 1,
+       "value": "Blue"
+      },
+      {
+       "name": "브라운",
+       "count": 546,
+       "label": "#845F57",
+       "btnType": 1,
+       "value": "Brown"
+      },
+      {
+       "name": "시안",
+       "count": 18,
+       "label": "#8EF1F1",
+       "btnType": 1,
+       "value": "Cyan"
+      },
+      {
+       "name": "골드",
+       "count": 44,
+       "labelUrl": "https://cdn.poizon.com/node-common/51e4e13d-b754-3d20-0cce-21566625d831-36-36.jpeg",
+       "btnType": 1,
+       "value": "Gold"
+      },
+      {
+       "name": "그레이",
+       "count": 726,
+       "label": "#D7D5CA",
+       "btnType": 1,
+       "value": "Gray"
+      },
+      {
+       "name": "그린",
+       "count": 332,
+       "label": "#78BB53",
+       "btnType": 1,
+       "value": "Green"
+      },
+      {
+       "name": "오렌지",
+       "count": 72,
+       "label": "#FF9500",
+       "btnType": 1,
+       "value": "Orange"
+      },
+      {
+       "name": "핑크",
+       "count": 310,
+       "label": "#F6AFCC",
+       "btnType": 1,
+       "value": "Pink"
+      },
+      {
+       "name": "퍼플",
+       "count": 170,
+       "label": "#C361C3",
+       "btnType": 1,
+       "value": "Purple"
+      },
+      {
+       "name": "레드",
+       "count": 350,
+       "label": "#E73A4B",
+       "btnType": 1,
+       "value": "Red"
+      },
+      {
+       "name": "실버",
+       "count": 124,
+       "labelUrl": "https://cdn.poizon.com/node-common/b8c56b22-fa7a-5b26-f0bb-b7438ba0ef59-36-36.jpeg",
+       "btnType": 1,
+       "value": "Silver"
+      },
+      {
+       "name": "화이트",
+       "count": 2104,
+       "label": "#FFFFFF",
+       "btnType": 1,
+       "value": "White"
+      },
+      {
+       "name": "옐로우",
+       "count": 220,
+       "label": "#FFEC5B",
+       "btnType": 1,
+       "value": "Yellow"
+      }
+     ],
+     "nested": false,
+     "key": "mainColor",
+     "unfold": true
+    },
+    {
+     "module": "price_range",
+     "name": "가격",
+     "defaultShow": true,
+     "type": 1,
+     "items": [
+      {
+       "name": "₩ 최저",
+       "count": 0,
+       "btnType": 1,
+       "value": ""
+      },
+      {
+       "name": "₩ 최고",
+       "count": 0,
+       "btnType": 1,
+       "value": ""
+      }
+     ],
+     "nested": false,
+     "key": "priceRange",
+     "unfold": true
+    }
+   ],
+   "facetCountInfo": {
+    "hitsCount": 1200,
+    "hitsCountText": "6만",
+    "hitsMax": true,
+    "hitsCountDisplayText": "6만개 상품 보기"
+   },
+   "total": 1200,
+   "spuList": [],
+   "notFirstSearchNoResult": "결과가 없습니다. 다른 상품을 확인해 보세요!",
+   "fallBackSpuListTitle": "추천"
+  },
+  "linkUrlInfo": {
+   "canonicalUrl": "/category/sneakers",
+   "tdk": "{\"keywords\":\"판매, 구매, POIZON\",\"title\":\"감별 후 발송 | 정품 판매 - POIZON\",\"desc\":\"감별 후 발송 절차, 걱정없는 반품, 24/7 지원을 즐기세요. POIZON에서 등 다양한 상품을 쇼핑하세요. 400개 이상의 글로벌 브랜드, 150만 개 이상의 제품을 즐기세요.\"}",
+   "redirectCode": 200,
+   "url": "/category/sneakers"
+  },
+  "categoryId": 500000091,
+  "showFavoriteSwitch": true
+ },
+ "status": 200
+}

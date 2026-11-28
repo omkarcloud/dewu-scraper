@@ -1,0 +1,1957 @@
+{
+ "msg": "Successful",
+ "serviceTimeStamp": 1795779483398,
+ "code": 200,
+ "data": {
+  "sellButton": {
+   "style": "stretch_buy_btn",
+   "buttonList": [
+    {
+     "canClick": true,
+     "fullText": "List Now",
+     "type": "Sell"
+    },
+    {
+     "canClick": true,
+     "partText": "Buy for",
+     "type": "Buy"
+    }
+   ]
+  },
+  "abTest": {
+   "skuBizTagAbValue": true,
+   "krSearchSimilarValue": true,
+   "pickUpAbValue": true
+  },
+  "groupType": 1,
+  "itemDetailsShowNum": 6,
+  "imageAndText": [],
+  "loginFlag": false,
+  "seriesItemsModel": [
+   {
+    "customSortState": false,
+    "itemType": "SERIES",
+    "name": "Series",
+    "linkUrl": "/trends?title=Swan&seriesIds=1013899&recSpuIds=60900979&sourceName=1&pageType=series",
+    "defaultShow": 1,
+    "value": "Swan",
+    "key": "Collection",
+    "seriesId": 1013899,
+    "primaryKey": "SERIES"
+   }
+  ],
+  "detailImageList": [
+   {
+    "width": 2500,
+    "genericType": "DETAIL_all",
+    "genericTypeSort": 5,
+    "imgEvenTrace": "{\"position\":\"image_text_floor\",\"typeKey\":\"DETAIL\"}",
+    "url": "https://cdn.poizon.com/trade/gondor/10468973/20230908-815447a8967fb0c4-w2500h2500.png",
+    "imgType": 10002,
+    "height": 2500,
+    "burialImgType": 10002
+   }
+  ],
+  "buyDialogModel": {
+   "saleImages": {
+    "228708661": [
+     {
+      "modelWear": false,
+      "imageId": 1001196268118880,
+      "propertyValueId": 228708661,
+      "channel": 1,
+      "sort": 1,
+      "label": 0,
+      "genericTypeSort": 1,
+      "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+      "url": "https://cdn.poizon.com/pro-img/origin-img/20260203/18015ded1eb3492a8f7e1b19cb78accc.jpeg",
+      "colorStyle": "FFFFFF",
+      "genericType": "PHOTO_white",
+      "imgType": 0,
+      "burialImgType": 0
+     },
+     {
+      "modelWear": false,
+      "imageId": 619164952,
+      "propertyValueId": 228708661,
+      "channel": 1,
+      "sort": 2,
+      "label": 0,
+      "genericTypeSort": 1,
+      "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+      "url": "https://cdn.poizon.com/pro-img/origin-img/20250702/08cbca178ddd4db286d8258ad5e17bfe.jpg",
+      "colorStyle": "FFFFFF",
+      "genericType": "PHOTO_white",
+      "imgType": 0,
+      "burialImgType": 0
+     },
+     {
+      "modelWear": false,
+      "imageId": 619164953,
+      "propertyValueId": 228708661,
+      "channel": 1,
+      "sort": 3,
+      "label": 0,
+      "genericTypeSort": 1,
+      "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+      "url": "https://cdn.poizon.com/pro-img/origin-img/20250702/6d62bb5a00924be8ae38ac3a1a980ec6.jpg",
+      "colorStyle": "FFFFFF",
+      "genericType": "PHOTO_white",
+      "imgType": 0,
+      "burialImgType": 0
+     },
+     {
+      "modelWear": false,
+      "imageId": 619164954,
+      "propertyValueId": 228708661,
+      "channel": 1,
+      "sort": 4,
+      "label": 0,
+      "genericTypeSort": 1,
+      "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+      "url": "https://cdn.poizon.com/pro-img/origin-img/20250702/9a7c002308ec41a6aeac44b07ff737ac.jpg",
+      "colorStyle": "FFFFFF",
+      "genericType": "PHOTO_white",
+      "imgType": 0,
+      "burialImgType": 0
+     },
+     {
+      "modelWear": true,
+      "imageId": 626126150,
+      "propertyValueId": 228708661,
+      "channel": 1,
+      "sort": 5,
+      "label": 1,
+      "genericTypeSort": 3,
+      "imgEvenTrace": "{\"position\":\"outfits\",\"typeKey\":\"PHOTO\",\"tagKey\":\"model\"}",
+      "url": "https://cdn.poizon.com/pro-img/20201221/b6951cf3b837415695e7b9224e4f68c9.jpg",
+      "colorStyle": "FFFFFF",
+      "genericType": "PHOTO_model",
+      "imgType": 0,
+      "burialImgType": 4
+     },
+     {
+      "modelWear": true,
+      "imageId": 626126146,
+      "propertyValueId": 228708661,
+      "channel": 1,
+      "sort": 6,
+      "label": 1,
+      "genericTypeSort": 3,
+      "imgEvenTrace": "{\"position\":\"outfits\",\"typeKey\":\"PHOTO\",\"tagKey\":\"model\"}",
+      "url": "https://cdn.poizon.com/pro-img/20201221/79a11729f1424ddf8f024d4aa3ce003e.jpg",
+      "colorStyle": "FFFFFF",
+      "genericType": "PHOTO_model",
+      "imgType": 0,
+      "burialImgType": 4
+     }
+    ]
+   },
+   "buyForTitle": "Buy for",
+   "googleProductCategory": "Apparel & Accessories > Jewelry > Necklaces",
+   "skus": [
+    {
+     "skuTitle": "Swarovski Swan Necklaces Women's Black Large One Size Box (Random Color)",
+     "skuSpeedInfo": [
+      {
+       "minDay": 7,
+       "speedInfoTip": "7-10 days",
+       "labelInfo": {
+        "name": "International"
+       },
+       "saleInventoryNo": "KR138831042862-18309",
+       "maxDay": 10,
+       "tradeLabel": "International",
+       "trackingMap": {
+        "freeShipping": "free_delivery"
+       },
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "109,120원",
+        "money": {
+         "amount": "109120",
+         "minUnitVal": 109120,
+         "currency": "KRW"
+        },
+        "amountText": "109,120",
+        "sign": "+",
+        "absText": "109,120"
+       },
+       "tradeLabelId": 2,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 04 – Dec 07$(freightInfo)해외 무료 배송"
+      },
+      {
+       "minDay": 6,
+       "speedInfoTip": "6-9 days",
+       "labelInfo": {
+        "name": "Local"
+       },
+       "saleInventoryNo": "KR1532287089641-24",
+       "maxDay": 9,
+       "tradeLabel": "Local",
+       "trackingMap": {},
+       "speedType": 12,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "122,180원",
+        "money": {
+         "amount": "122180",
+         "minUnitVal": 122180,
+         "currency": "KRW"
+        },
+        "amountText": "122,180",
+        "sign": "+",
+        "absText": "122,180"
+       },
+       "tradeLabelId": 1,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 03 – Dec 06$(freightInfo)일반배송 2,500 원"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "109,120원",
+      "money": {
+       "amount": "109120",
+       "minUnitVal": 109120,
+       "currency": "KRW"
+      },
+      "amountText": "109,120",
+      "sign": "+",
+      "absText": "109,120"
+     },
+     "spuId": 60900979,
+     "sourceSkuId": 413275816,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 881190994,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 228708661
+      },
+      {
+       "level": 2,
+       "propertyValueId": 441036814
+      },
+      {
+       "level": 3,
+       "propertyValueId": 441037011
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Swarovski Swan Necklaces Women's Black Large One Size Box D",
+     "skuSpeedInfo": [
+      {
+       "minDay": 7,
+       "speedInfoTip": "7-10 days",
+       "labelInfo": {
+        "name": "International"
+       },
+       "saleInventoryNo": "KR138853635854-1741",
+       "maxDay": 10,
+       "tradeLabel": "International",
+       "trackingMap": {
+        "freeShipping": "free_delivery"
+       },
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "117,800원",
+        "money": {
+         "amount": "117800",
+         "minUnitVal": 117800,
+         "currency": "KRW"
+        },
+        "amountText": "117,800",
+        "sign": "+",
+        "absText": "117,800"
+       },
+       "tradeLabelId": 2,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 04 – Dec 07$(freightInfo)해외 무료 배송"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "117,800원",
+      "money": {
+       "amount": "117800",
+       "minUnitVal": 117800,
+       "currency": "KRW"
+      },
+      "amountText": "117,800",
+      "sign": "+",
+      "absText": "117,800"
+     },
+     "spuId": 60900979,
+     "sourceSkuId": 610515186,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 881190998,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 228708661
+      },
+      {
+       "level": 2,
+       "propertyValueId": 441036814
+      },
+      {
+       "level": 3,
+       "propertyValueId": 441036950
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Swarovski Swan Necklaces Women's Black Large One Size Pink Bowknot Box",
+     "skuSpeedInfo": [
+      {
+       "minDay": 9,
+       "speedInfoTip": "9-12 days",
+       "labelInfo": {
+        "name": "International"
+       },
+       "saleInventoryNo": "KR138832143303-3572",
+       "maxDay": 12,
+       "tradeLabel": "International",
+       "trackingMap": {
+        "freeShipping": "free_delivery"
+       },
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "110,570원",
+        "money": {
+         "amount": "110570",
+         "minUnitVal": 110570,
+         "currency": "KRW"
+        },
+        "amountText": "110,570",
+        "sign": "+",
+        "absText": "110,570"
+       },
+       "tradeLabelId": 2,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 06 – Dec 09$(freightInfo)해외 무료 배송"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "110,570원",
+      "money": {
+       "amount": "110570",
+       "minUnitVal": 110570,
+       "currency": "KRW"
+      },
+      "amountText": "110,570",
+      "sign": "+",
+      "absText": "110,570"
+     },
+     "spuId": 60900979,
+     "sourceSkuId": 611306856,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 881191002,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 228708661
+      },
+      {
+       "level": 2,
+       "propertyValueId": 441036814
+      },
+      {
+       "level": 3,
+       "propertyValueId": 441036843
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Swarovski Swan Necklaces Women's Black Large One Size Shopping Bag (Random Color)",
+     "skuSpeedInfo": [
+      {
+       "minDay": 7,
+       "speedInfoTip": "7-10 days",
+       "labelInfo": {
+        "name": "International"
+       },
+       "saleInventoryNo": "KR138830507340-5546",
+       "maxDay": 10,
+       "tradeLabel": "International",
+       "trackingMap": {
+        "freeShipping": "free_delivery"
+       },
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "110,460원",
+        "money": {
+         "amount": "110460",
+         "minUnitVal": 110460,
+         "currency": "KRW"
+        },
+        "amountText": "110,460",
+        "sign": "+",
+        "absText": "110,460"
+       },
+       "tradeLabelId": 2,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 04 – Dec 07$(freightInfo)해외 무료 배송"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "110,460원",
+      "money": {
+       "amount": "110460",
+       "minUnitVal": 110460,
+       "currency": "KRW"
+      },
+      "amountText": "110,460",
+      "sign": "+",
+      "absText": "110,460"
+     },
+     "spuId": 60900979,
+     "sourceSkuId": 611958729,
+     "subscribeFlag": false,
+     "skuId": 881191004,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 228708661
+      },
+      {
+       "level": 2,
+       "propertyValueId": 441036814
+      },
+      {
+       "level": 3,
+       "propertyValueId": 441037053
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Swarovski Swan Necklaces Women's Black Large One Size Camellia Embossed Box",
+     "skuSpeedInfo": [
+      {
+       "minDay": 9,
+       "speedInfoTip": "9-12 days",
+       "labelInfo": {
+        "name": "International"
+       },
+       "saleInventoryNo": "KR138861194007-1605",
+       "maxDay": 12,
+       "tradeLabel": "International",
+       "trackingMap": {
+        "freeShipping": "free_delivery"
+       },
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "114,910원",
+        "money": {
+         "amount": "114910",
+         "minUnitVal": 114910,
+         "currency": "KRW"
+        },
+        "amountText": "114,910",
+        "sign": "+",
+        "absText": "114,910"
+       },
+       "tradeLabelId": 2,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 06 – Dec 09$(freightInfo)해외 무료 배송"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "114,910원",
+      "money": {
+       "amount": "114910",
+       "minUnitVal": 114910,
+       "currency": "KRW"
+      },
+      "amountText": "114,910",
+      "sign": "+",
+      "absText": "114,910"
+     },
+     "spuId": 60900979,
+     "sourceSkuId": 628672289,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 960504822,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 228708661
+      },
+      {
+       "level": 2,
+       "propertyValueId": 441036814
+      },
+      {
+       "level": 3,
+       "propertyValueId": 441036832
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Swarovski Swan Necklaces Women's Black Large One Size Pink Double-Open Magnetic Box+Shopping Bag",
+     "skuSpeedInfo": [
+      {
+       "minDay": 7,
+       "speedInfoTip": "7-10 days",
+       "labelInfo": {
+        "name": "International"
+       },
+       "saleInventoryNo": "KR1522272431580-1010",
+       "maxDay": 10,
+       "tradeLabel": "International",
+       "trackingMap": {
+        "freeShipping": "free_delivery"
+       },
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "112,610원",
+        "money": {
+         "amount": "112610",
+         "minUnitVal": 112610,
+         "currency": "KRW"
+        },
+        "amountText": "112,610",
+        "sign": "+",
+        "absText": "112,610"
+       },
+       "tradeLabelId": 2,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 04 – Dec 07$(freightInfo)해외 무료 배송"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "112,610원",
+      "money": {
+       "amount": "112610",
+       "minUnitVal": 112610,
+       "currency": "KRW"
+      },
+      "amountText": "112,610",
+      "sign": "+",
+      "absText": "112,610"
+     },
+     "spuId": 60900979,
+     "sourceSkuId": 1138863521,
+     "subscribeFlag": false,
+     "skuId": 8303482127960979,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 228708661
+      },
+      {
+       "level": 2,
+       "propertyValueId": 441036814
+      },
+      {
+       "level": 3,
+       "propertyValueId": 8303485102090979
+      }
+     ],
+     "status": 1
+    },
+    {
+     "skuTitle": "Swarovski Swan Necklaces Women's Black Large One Size Ribbon Box (Includes Greeting Card and Yellow Shopping Bag)",
+     "skuSpeedInfo": [
+      {
+       "minDay": 7,
+       "speedInfoTip": "7-10 days",
+       "labelInfo": {
+        "name": "International"
+       },
+       "saleInventoryNo": "KR1527023241368-108",
+       "maxDay": 10,
+       "tradeLabel": "International",
+       "trackingMap": {
+        "freeShipping": "free_delivery"
+       },
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "116,840원",
+        "money": {
+         "amount": "116840",
+         "minUnitVal": 116840,
+         "currency": "KRW"
+        },
+        "amountText": "116,840",
+        "sign": "+",
+        "absText": "116,840"
+       },
+       "tradeLabelId": 2,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 04 – Dec 07$(freightInfo)해외 무료 배송"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "116,840원",
+      "money": {
+       "amount": "116840",
+       "minUnitVal": 116840,
+       "currency": "KRW"
+      },
+      "amountText": "116,840",
+      "sign": "+",
+      "absText": "116,840"
+     },
+     "spuId": 60900979,
+     "sourceSkuId": 1223509461,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 8304104231580979,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 228708661
+      },
+      {
+       "level": 2,
+       "propertyValueId": 441036814
+      },
+      {
+       "level": 3,
+       "propertyValueId": 8304185729610979
+      }
+     ],
+     "status": 1
+    }
+   ],
+   "estimateDefaultDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>---, --$(freightInfo)해외 무료 배송",
+   "saleProperties": [
+    {
+     "displayStyle": 1,
+     "level": 1,
+     "pvIdSourceOverseaMap": {
+      "228708661": 551491
+     },
+     "propertyList": [
+      {
+       "propertyKey": "DEFAULT",
+       "propertyItemModels": [
+        {
+         "level": 1,
+         "propertyValueId": 228708661,
+         "name": "Style",
+         "spuId": 60900979,
+         "sort": 0,
+         "propertyId": 228708661,
+         "value": "Large",
+         "url": "https://cdn.poizon.com/pro-img/origin-img/20260203/18015ded1eb3492a8f7e1b19cb78accc.jpeg",
+         "selected": true,
+         "definitionId": 2752
+        },
+        {
+         "level": 1,
+         "propertyValueId": 228665659,
+         "name": "Style",
+         "spuId": 60898196,
+         "sort": 1,
+         "propertyId": 1024157,
+         "value": "Large",
+         "url": "https://cdn.poizon.com/pro-img/origin-img/20250704/edb55617a64b48a8bfa2a7597cf86531.jpg",
+         "selected": false,
+         "definitionId": 2752
+        },
+        {
+         "level": 1,
+         "propertyValueId": 278752363,
+         "name": "Style",
+         "spuId": 64618587,
+         "sort": 2,
+         "propertyId": 1024157,
+         "value": "Red Gold",
+         "url": "https://cdn.poizon.com/pro-img/origin-img/20250705/e1ed19371ccd4da9be9b4f6049f1ba1e.jpg",
+         "selected": false,
+         "definitionId": 2752
+        },
+        {
+         "level": 1,
+         "propertyValueId": 228661846,
+         "name": "Style",
+         "spuId": 60897927,
+         "sort": 3,
+         "propertyId": 1024157,
+         "value": "Gold",
+         "url": "https://cdn.poizon.com/pro-img/origin-img/20250703/f03ace52f3cb4405b0a487277f3a0beb.jpg",
+         "selected": false,
+         "definitionId": 2752
+        },
+        {
+         "level": 1,
+         "propertyValueId": 228661963,
+         "name": "Style",
+         "spuId": 60897934,
+         "sort": 4,
+         "propertyId": 1024157,
+         "value": "White",
+         "url": "https://cdn.poizon.com/pro-img/origin-img/20250702/15cd8a2ddf664452a8c1e563bf896436.jpg",
+         "selected": false,
+         "definitionId": 2752
+        },
+        {
+         "level": 1,
+         "propertyValueId": 215729117,
+         "name": "Style",
+         "spuId": 60121232,
+         "sort": 5,
+         "propertyId": 1024157,
+         "value": "Gradient Gold",
+         "url": "https://cdn.poizon.com/pro-img/origin-img/20250705/251f7551be6d4daf8d7c4a57dd7a7797.jpg",
+         "selected": false,
+         "definitionId": 2752
+        },
+        {
+         "level": 1,
+         "propertyValueId": 202958961,
+         "name": "Style",
+         "spuId": 59317758,
+         "sort": 6,
+         "propertyId": 1024157,
+         "value": "Silver White",
+         "url": "https://cdn.poizon.com/pro-img/origin-img/20250704/d6c1ab9b001240d898c1a3f6f39657de.jpg",
+         "selected": false,
+         "definitionId": 2752
+        },
+        {
+         "level": 1,
+         "propertyValueId": 228708849,
+         "name": "Style",
+         "spuId": 60900987,
+         "sort": 7,
+         "propertyId": 1024157,
+         "value": "Large",
+         "url": "https://cdn.poizon.com/pro-img/origin-img/20250705/0468a91110a8467789dc935728decddc.jpg",
+         "selected": false,
+         "definitionId": 2752
+        },
+        {
+         "level": 1,
+         "propertyValueId": 227462699,
+         "name": "Style",
+         "spuId": 60827130,
+         "sort": 8,
+         "propertyId": 1024157,
+         "value": "White Gold",
+         "url": "https://cdn.poizon.com/pro-img/origin-img/20250703/aa5ae42a1b554cdda602ac360129867b.jpg",
+         "selected": false,
+         "definitionId": 2752
+        },
+        {
+         "level": 1,
+         "propertyValueId": 213365735,
+         "name": "Style",
+         "spuId": 59976848,
+         "sort": 9,
+         "propertyId": 1024157,
+         "value": "Red",
+         "url": "https://cdn.poizon.com/pro-img/origin-img/20250703/5d06e29fbd57427b91393c0504199405.jpg",
+         "selected": false,
+         "definitionId": 2752
+        },
+        {
+         "level": 1,
+         "propertyValueId": 228708196,
+         "name": "Style",
+         "spuId": 60900950,
+         "sort": 10,
+         "propertyId": 1024157,
+         "value": "Large",
+         "url": "https://cdn.poizon.com/pro-img/origin-img/20250702/ebb48d21099146aaac764bbfbbca63ba.jpeg",
+         "selected": false,
+         "definitionId": 2752
+        },
+        {
+         "level": 1,
+         "propertyValueId": 228660809,
+         "name": "Style",
+         "spuId": 60897872,
+         "sort": 11,
+         "propertyId": 1024157,
+         "value": "Rose Gold",
+         "url": "https://cdn.poizon.com/pro-img/origin-img/20250704/f46b0c7b6101465dbf2e7919f1d649bf.jpg",
+         "selected": false,
+         "definitionId": 2752
+        }
+       ]
+      }
+     ],
+     "name": "Style",
+     "defaultShow": "DEFAULT",
+     "governType": 0,
+     "giftProp": false,
+     "definitionId": 2752
+    },
+    {
+     "guideTip": "Size Guide",
+     "displayStyle": 4,
+     "showGuide": 1,
+     "deviationCodePrompt": "",
+     "level": 2,
+     "propertyList": [
+      {
+       "propertyKey": "DEFAULT",
+       "propertyItemModels": [
+        {
+         "level": 2,
+         "propertyValueId": 441036814,
+         "name": "Size",
+         "spuId": 60900979,
+         "sort": 1,
+         "propertyId": 441036814,
+         "value": "One Size",
+         "selected": true,
+         "definitionId": 6
+        }
+       ]
+      }
+     ],
+     "name": "Size",
+     "defaultShow": "DEFAULT",
+     "governType": 1,
+     "giftProp": false,
+     "definitionId": 6
+    },
+    {
+     "displayStyle": 1,
+     "level": 3,
+     "propertyList": [
+      {
+       "propertyKey": "DEFAULT",
+       "propertyItemModels": [
+        {
+         "level": 3,
+         "propertyValueId": 441037011,
+         "name": "Box",
+         "spuId": 60900979,
+         "sort": 2,
+         "propertyId": 441037011,
+         "value": "Box (Random Color)",
+         "url": "https://cdn.dewu.com/noah/og/0623cfea-8bff-4ef1-a19c-8b985a3c1aa4.png",
+         "selected": true,
+         "definitionId": 3103
+        },
+        {
+         "level": 3,
+         "propertyValueId": 441037053,
+         "name": "Box",
+         "spuId": 60900979,
+         "sort": 3,
+         "propertyId": 441037053,
+         "value": "Shopping Bag (Random Color)",
+         "url": "https://cdn.dewu.com/noah/og/d874d846-a2b6-40a0-a98c-16e6a0025d62.png",
+         "definitionId": 3103
+        },
+        {
+         "level": 3,
+         "propertyValueId": 441036843,
+         "name": "Box",
+         "spuId": 60900979,
+         "sort": 5,
+         "propertyId": 441036843,
+         "value": "Pink Bowknot Box",
+         "url": "https://cdn.poizon.com/trade/gondor/10565092/20230906-0d3e73e5f3145775-w800h800.jpg",
+         "definitionId": 3103
+        },
+        {
+         "level": 3,
+         "propertyValueId": 441036832,
+         "name": "Box",
+         "spuId": 60900979,
+         "sort": 6,
+         "propertyId": 441036832,
+         "value": "Camellia Embossed Box",
+         "url": "https://cdn.dewu.com/noah/og/848b27f6-bcb1-42b8-850f-fffd55cc9665.png",
+         "definitionId": 3103
+        },
+        {
+         "level": 3,
+         "propertyValueId": 441036950,
+         "name": "Box",
+         "spuId": 60900979,
+         "sort": 8,
+         "propertyId": 441036950,
+         "value": "Box D",
+         "url": "https://cdn.poizon.com/trade/gondor/10565092/20230906-aaa29f2bbc52891e-w800h800.jpg",
+         "definitionId": 3103
+        },
+        {
+         "level": 3,
+         "propertyValueId": 8303485102090979,
+         "name": "Box",
+         "spuId": 60900979,
+         "sort": 17,
+         "propertyId": 8303485102090979,
+         "value": "Pink Double-Open Magnetic Box+Shopping Bag",
+         "url": "https://cdn.poizon.com/trade/gondor/10728987/20260508-1627b13aab5aac14-w800h800.jpg",
+         "definitionId": 3103
+        },
+        {
+         "level": 3,
+         "propertyValueId": 8304185729610979,
+         "name": "Box",
+         "spuId": 60900979,
+         "sort": 18,
+         "propertyId": 8304185729610979,
+         "value": "Ribbon Box (Includes Greeting Card and Yellow Shopping Bag)",
+         "url": "https://cdn.poizon.com/trade/gondor/10728987/20260729-b1a5e6770570152f-w1500h1500.jpg",
+         "definitionId": 3103
+        }
+       ]
+      }
+     ],
+     "name": "Box",
+     "defaultShow": "DEFAULT",
+     "governType": 0,
+     "giftProp": true,
+     "definitionId": 3103
+    }
+   ],
+   "pdFrameLayoutAbValue": "2",
+   "levelOneMinPriceSkus": {
+    "228708661": {
+     "skuTitle": "Swarovski Swan Necklaces Women's Black Large One Size Box (Random Color)",
+     "skuSpeedInfo": [
+      {
+       "minDay": 7,
+       "speedInfoTip": "7-10 days",
+       "labelInfo": {
+        "name": "International"
+       },
+       "saleInventoryNo": "KR138831042862-18309",
+       "maxDay": 10,
+       "tradeLabel": "International",
+       "trackingMap": {
+        "freeShipping": "free_delivery"
+       },
+       "speedType": 11,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "109,120원",
+        "money": {
+         "amount": "109120",
+         "minUnitVal": 109120,
+         "currency": "KRW"
+        },
+        "amountText": "109,120",
+        "sign": "+",
+        "absText": "109,120"
+       },
+       "tradeLabelId": 2,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 04 – Dec 07$(freightInfo)해외 무료 배송"
+      },
+      {
+       "minDay": 6,
+       "speedInfoTip": "6-9 days",
+       "labelInfo": {
+        "name": "Local"
+       },
+       "saleInventoryNo": "KR1532287089641-24",
+       "maxDay": 9,
+       "tradeLabel": "Local",
+       "trackingMap": {},
+       "speedType": 12,
+       "speedPrice": {
+        "symbol": "KRW",
+        "localizedDisplayText": "122,180원",
+        "money": {
+         "amount": "122180",
+         "minUnitVal": 122180,
+         "currency": "KRW"
+        },
+        "amountText": "122,180",
+        "sign": "+",
+        "absText": "122,180"
+       },
+       "tradeLabelId": 1,
+       "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 03 – Dec 06$(freightInfo)일반배송 2,500 원"
+      }
+     ],
+     "couponInfo": {
+      "backgroundColorHex": "#0A00ACAD",
+      "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+     },
+     "minPrice": {
+      "symbol": "KRW",
+      "localizedDisplayText": "109,120원",
+      "money": {
+       "amount": "109120",
+       "minUnitVal": 109120,
+       "currency": "KRW"
+      },
+      "amountText": "109,120",
+      "sign": "+",
+      "absText": "109,120"
+     },
+     "spuId": 60900979,
+     "sourceSkuId": 413275816,
+     "bizTagList": [
+      {
+       "name": "Selling out",
+       "type": 2,
+       "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+      }
+     ],
+     "subscribeFlag": false,
+     "skuId": 881190994,
+     "authPrice": 0,
+     "properties": [
+      {
+       "level": 1,
+       "propertyValueId": 228708661
+      },
+      {
+       "level": 2,
+       "propertyValueId": 441036814
+      },
+      {
+       "level": 3,
+       "propertyValueId": 441037011
+      }
+     ],
+     "status": 1
+    }
+   },
+   "imageModelList": [],
+   "spuPriorityLabel": {
+    "id": 78,
+    "labelName": "trends"
+   },
+   "defaultSelectSku": {
+    "defaultProperty": [
+     {
+      "propertyKey": "DEFAULT",
+      "level": 1,
+      "propertyValueId": 228708661,
+      "definitionId": 2752
+     },
+     {
+      "propertyKey": "DEFAULT",
+      "level": 2,
+      "propertyValueId": 441036814,
+      "definitionId": 6
+     },
+     {
+      "propertyKey": "DEFAULT",
+      "level": 3,
+      "propertyValueId": 441037011,
+      "definitionId": 3103
+     }
+    ],
+    "spuId": 60900979,
+    "skuId": 881190994
+   },
+   "skuSpeedTitle": "DELIVERY OPTIONS",
+   "contentCategory": 117,
+   "sizeConversionAsianToUS": false,
+   "containGiftProp": true,
+   "noAvailableInvTitle": "Sold Out",
+   "giftPropAbValue": "1",
+   "floatingLayerTitle": "Selected: ",
+   "skuMinPriceInfoDTO": {
+    "skuTitle": "Swarovski Swan Necklaces Women's Black Large One Size Box (Random Color)",
+    "skuSpeedInfo": [
+     {
+      "minDay": 7,
+      "speedInfoTip": "7-10 days",
+      "labelInfo": {
+       "name": "International"
+      },
+      "saleInventoryNo": "KR138831042862-18309",
+      "maxDay": 10,
+      "tradeLabel": "International",
+      "trackingMap": {
+       "freeShipping": "free_delivery"
+      },
+      "speedType": 11,
+      "speedPrice": {
+       "symbol": "KRW",
+       "localizedDisplayText": "109,120원",
+       "money": {
+        "amount": "109120",
+        "minUnitVal": 109120,
+        "currency": "KRW"
+       },
+       "amountText": "109,120",
+       "sign": "+",
+       "absText": "109,120"
+      },
+      "tradeLabelId": 2,
+      "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 04 – Dec 07$(freightInfo)해외 무료 배송"
+     },
+     {
+      "minDay": 6,
+      "speedInfoTip": "6-9 days",
+      "labelInfo": {
+       "name": "Local"
+      },
+      "saleInventoryNo": "KR1532287089641-24",
+      "maxDay": 9,
+      "tradeLabel": "Local",
+      "trackingMap": {},
+      "speedType": 12,
+      "speedPrice": {
+       "symbol": "KRW",
+       "localizedDisplayText": "122,180원",
+       "money": {
+        "amount": "122180",
+        "minUnitVal": 122180,
+        "currency": "KRW"
+       },
+       "amountText": "122,180",
+       "sign": "+",
+       "absText": "122,180"
+      },
+      "tradeLabelId": 1,
+      "skuDeliveryDesc": "<span style=\"text-decoration: underline;\">서울,중구,</span>도착 예정일, Dec 03 – Dec 06$(freightInfo)일반배송 2,500 원"
+     }
+    ],
+    "couponInfo": {
+     "backgroundColorHex": "#0A00ACAD",
+     "content": "<poizon style='color:#01C2C3; poizon-font:POIZONText12Regular;'>Get $100 coupon bundle</poizon><poizonIconFont style='color:#01C2C3; font-size: 12px;' >icon_arrow_enter_line</poizonIconFont>"
+    },
+    "minPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "109,120원",
+     "money": {
+      "amount": "109120",
+      "minUnitVal": 109120,
+      "currency": "KRW"
+     },
+     "amountText": "109,120",
+     "sign": "+",
+     "absText": "109,120"
+    },
+    "spuId": 60900979,
+    "sourceSkuId": 413275816,
+    "bizTagList": [
+     {
+      "name": "Selling out",
+      "type": 2,
+      "tracking": "{\"labelName\":\"低库存标签\",\"labelType\":\"2\",\"labelSubType\":\"a09\"}"
+     }
+    ],
+    "subscribeFlag": false,
+    "skuId": 881190994,
+    "authPrice": 0,
+    "properties": [
+     {
+      "level": 1,
+      "propertyValueId": 228708661
+     },
+     {
+      "level": 2,
+      "propertyValueId": 441036814
+     },
+     {
+      "level": 3,
+      "propertyValueId": 441037011
+     }
+    ],
+    "status": 1
+   },
+   "detail": {
+    "googleProductCategory": "Apparel & Accessories > Jewelry > Necklaces",
+    "fitId": 3,
+    "chineseMade": false,
+    "language": "en",
+    "title": "Swarovski Swan Necklaces Women's Black",
+    "frontCategoryId": 500000196,
+    "seriesIds": [
+     1013899
+    ],
+    "frontCategoryName": "Accessories",
+    "sourceSpuId": 68880,
+    "brandUrl": "/brand/swarovski",
+    "areaName": "KR",
+    "level1CategoryId": 92,
+    "brandName": "Swarovski",
+    "sellDateTimestamp": 1565798400000,
+    "bagWatchAccessory": true,
+    "logoUrl": "https://cdn.poizon.com/pro-img/origin-img/20260203/18015ded1eb3492a8f7e1b19cb78accc.jpeg",
+    "contentCategory": 117,
+    "labelList": [
+     {
+      "id": 78,
+      "labelName": ""
+     },
+     {
+      "id": 98,
+      "labelName": ""
+     },
+     {
+      "id": 500212826,
+      "labelName": ""
+     },
+     {
+      "id": 500213844,
+      "labelName": ""
+     },
+     {
+      "id": 500213854,
+      "labelName": ""
+     },
+     {
+      "id": 500213956,
+      "labelName": ""
+     },
+     {
+      "id": 500213970,
+      "labelName": ""
+     },
+     {
+      "id": 500213995,
+      "labelName": ""
+     },
+     {
+      "id": 500214045,
+      "labelName": ""
+     },
+     {
+      "id": 500214048,
+      "labelName": ""
+     },
+     {
+      "id": 500214050,
+      "labelName": ""
+     },
+     {
+      "id": 500214143,
+      "labelName": ""
+     },
+     {
+      "id": 500214153,
+      "labelName": ""
+     },
+     {
+      "id": 500214154,
+      "labelName": ""
+     }
+    ],
+    "frontCategoryUrl": "/category/accessories",
+    "createdBy": "DEWU",
+    "brandId": 10260,
+    "buyStatus": 1,
+    "spuId": 60900979,
+    "level2CategoryId": 421,
+    "sellDate": "2019秋冬",
+    "sourceName": "default",
+    "globalSpuId": 10000068880,
+    "categoryId": 117,
+    "status": 1
+   },
+   "groupSpuList": [
+    60898196,
+    64618587,
+    60897927,
+    60897934,
+    60121232,
+    59317758,
+    60900987,
+    60827130,
+    59976848,
+    60900950,
+    60897872
+   ],
+   "categoryUiOptimization": false,
+   "buttonShowSpeed": true
+  },
+  "authenticatedInfo": {
+   "rightIcon": {
+    "icon": "https://cdn.poizon.com/node-common/b709a9c5-aa90-bdb0-f026-eee8fbdc1fab-102-117.png",
+    "width": 0,
+    "height": 0
+   },
+   "leftIcon": {
+    "icon": "https://cdn.poizon.com/node-common/b37bd9d7-4434-cb76-376c-3e731a7341ff-93-54.png",
+    "width": 0,
+    "height": 0
+   },
+   "bgImgUrl": "https://cdn.poizon.com/node-common/7fe3ac39-755f-7117-4c32-4a441ababd7a-1125-96.png",
+   "stepNum": 7,
+   "title": "AUTHENTICATED BY EXPERTS & AI",
+   "content": "Accessories: 7-step authentication process"
+  },
+  "propertyModule": {
+   "propertyBlocks": [
+    {
+     "propertyList": [
+      {
+       "propertyDefinitionId": 208,
+       "name": "Dimensions",
+       "value": "Chain Length Approx. 38+5cm, Pendant Height Approx. 1.5cm, Width Approx. 1.4cm"
+      },
+      {
+       "propertyDefinitionId": 1453,
+       "name": "Colorway",
+       "value": "Black"
+      }
+     ],
+     "isShowTitle": false,
+     "title": "Key Details",
+     "type": "main"
+    },
+    {
+     "propertyList": [
+      {
+       "propertyDefinitionId": 208,
+       "name": "Dimensions",
+       "value": "Chain Length Approx. 38+5cm, Pendant Height Approx. 1.5cm, Width Approx. 1.4cm"
+      },
+      {
+       "propertyDefinitionId": 426,
+       "name": "Length",
+       "value": "Mid-Length"
+      }
+     ],
+     "isShowTitle": true,
+     "title": "Dimensions",
+     "type": "group"
+    },
+    {
+     "propertyList": [
+      {
+       "propertyDefinitionId": 4171,
+       "name": "Pendant Size",
+       "value": "1.5cm*1.4cm"
+      },
+      {
+       "propertyDefinitionId": 2761,
+       "name": "Element",
+       "value": "Swan"
+      },
+      {
+       "propertyDefinitionId": 1450,
+       "name": "Packing List",
+       "value": "Box, Jewelry Box, Jewelry Display Card"
+      },
+      {
+       "name": "Style ID",
+       "value": "5204134"
+      }
+     ],
+     "isShowTitle": true,
+     "title": "Additional Details",
+     "type": "minor"
+    }
+   ],
+   "iconUrl": "https://cdn.poizon.com/node-common/c51434c8-3b60-8252-2dd5-9f668a09e5d4-48-48.png"
+  },
+  "commodityArModel": {
+   "guideArText": "AR Try-On",
+   "existArInfo": false
+  },
+  "price": {
+   "symbol": "KRW",
+   "localizedDisplayText": "109,120원",
+   "money": {
+    "amount": "109120",
+    "minUnitVal": 109120,
+    "currency": "KRW"
+   },
+   "amountText": "109,120",
+   "sign": "+",
+   "absText": "109,120"
+  },
+  "baseProperties": [
+   {
+    "customSortState": true,
+    "itemType": "BASE_PROPERTY",
+    "customSort": 3,
+    "sort": 8,
+    "value": "Chain Length Approx. 38+5cm, Pendant Height Approx. 1.5cm, Width Approx. 1.4cm",
+    "key": "Dimensions",
+    "primaryKey": "BASE_PROPERTY_IMPORT"
+   },
+   {
+    "customSortState": true,
+    "itemType": "BASE_PROPERTY",
+    "customSort": 5,
+    "sort": 1,
+    "value": "1.5cm*1.4cm",
+    "key": "Pendant Size",
+    "primaryKey": "BASE_PROPERTY_DEFAULT"
+   },
+   {
+    "customSortState": true,
+    "itemType": "BASE_PROPERTY",
+    "customSort": 6,
+    "sort": 6,
+    "value": "Mid-Length",
+    "key": "Length",
+    "primaryKey": "BASE_PROPERTY_IMPORT"
+   },
+   {
+    "customSortState": true,
+    "itemType": "BASE_PROPERTY",
+    "customSort": 9,
+    "sort": 2,
+    "value": "Swan",
+    "key": "Element",
+    "primaryKey": "BASE_PROPERTY_DEFAULT"
+   },
+   {
+    "customSortState": true,
+    "itemType": "BASE_PROPERTY",
+    "customSort": 10,
+    "sort": 4,
+    "value": "Black",
+    "key": "Colorway",
+    "primaryKey": "BASE_PROPERTY_IMPORT"
+   },
+   {
+    "customSortState": true,
+    "itemType": "BASE_PROPERTY",
+    "customSort": 12,
+    "sort": 5,
+    "value": "Box, Jewelry Box, Jewelry Display Card",
+    "key": "Packing List",
+    "primaryKey": "BASE_PROPERTY_DEFAULT"
+   },
+   {
+    "customSortState": false,
+    "itemType": "ARTICLE_NUMBER",
+    "supportCopy": 1,
+    "name": "primary",
+    "defaultShow": 1,
+    "value": "5204134",
+    "key": "Style ID",
+    "primaryKey": "BASE_PARAMETER"
+   }
+  ],
+  "paymentMethods": [
+   "visa",
+   "master",
+   "paypal",
+   "express"
+  ],
+  "commodityReviews": {
+   "reviewsDescription": "null(58)",
+   "contentTagList": [
+    {
+     "tagId": 2194,
+     "count": 37,
+     "tagName": "스타일"
+    },
+    {
+     "tagId": 2117,
+     "count": 9,
+     "tagName": "코디 활용도"
+    },
+    {
+     "tagId": 2298,
+     "count": 5,
+     "tagName": "사이즈"
+    }
+   ],
+   "reviewsCount": "58",
+   "title": "REVIEWS",
+   "scoreDesc": "Customer reviews, complete with star ratings, offer a wealth of detailed insights into our items, helping customers determine if it meets their needs. \nTo ensure the validity and accuracy of reviews and ratings, we utilize sophisticated machine learning algorithms rather than basic averaging. These algorithms take into account multiple factors, such as the recency and relevance of the content, to provide a more nuanced evaluation of the feedback's authenticity and reliability. By employing multidimensional criteria, we are committed to delivering a more authentic shopping guide for our users, ensuring their experience is as informed and reliable as possible.",
+   "reviewsDetailList": [
+    {
+     "publishDate": "Nov 21, 2025",
+     "hasImage": 1,
+     "userName": "D***0",
+     "userId": 422594453,
+     "skuProperty": "사이즈: 프리 사이즈, 스타일: L",
+     "tagList": [
+      {
+       "tagId": 2194,
+       "tagName": "스타일"
+      },
+      {
+       "tagId": 2117,
+       "tagName": "코디 활용도"
+      }
+     ],
+     "score": "5.0",
+     "reviewData": "목걸이가 정말 예쁘고, 큐빅도 떨어지지 않아요. 클래식한 스타일로 모든 연령대에 잘 어울려요.",
+     "originType": 3,
+     "defaultIcon": "https://cdn.poizon.com/node-common/66515c7d-af48-3130-f558-cd98c46d9f7b-70-70.png",
+     "userIcon": "https://cdn.poizon.com/node-common/a34a9a06-2ac1-9fd7-910e-f0e7a8d9e932-160-160.png",
+     "firstLetter": "D",
+     "trackingId": "796326"
+    },
+    {
+     "publishDate": "Nov 20, 2025",
+     "hasImage": 1,
+     "userName": "F***y",
+     "userId": 422498653,
+     "skuProperty": "사이즈: 프리 사이즈, 스타일: L",
+     "tagList": [
+      {
+       "tagId": 2194,
+       "tagName": "스타일"
+      },
+      {
+       "tagId": 2117,
+       "tagName": "코디 활용도"
+      }
+     ],
+     "score": "5.0",
+     "reviewData": "역시 스와로브스키 블랙스완 본체, 특히 어울려요. 클래식 중의 클래식, 절대 유행을 타지 않아요! 너무 마음에 들어요😻",
+     "originType": 3,
+     "defaultIcon": "https://cdn.poizon.com/node-common/66515c7d-af48-3130-f558-cd98c46d9f7b-70-70.png",
+     "userIcon": "https://cdn.poizon.com/node-common/576e9ee4-3597-cd59-5da7-f57733b53cd8-160-160.png",
+     "firstLetter": "F",
+     "trackingId": "796327"
+    }
+   ],
+   "goodsContents": [
+    {
+     "images": [
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/49878825_byte2868230byte_8f4a7ef77a43bec2d7cbf725bc92f93c_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/49878825_byte3287062byte_bd976a1ff4e3f45e1efce4afb4fc68e3_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/49878825_byte3340174byte_85725898a35f8a76cf2ee7776037db9d_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/49878825_byte3571141byte_06a62787fb2db771f564001f02425b72_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      }
+     ],
+     "contentData": [],
+     "contentId": "1562387499_1",
+     "publishDate": "Sep 04, 2026",
+     "likeCount": 0,
+     "userName": "H***z",
+     "userId": 1562387499,
+     "skuProperty": "",
+     "originType": 1,
+     "likeStatus": 3,
+     "userIcon": "https://cdn.poizon.com/node-common/c35055d5-b825-c289-28b7-4dff0ceb3382-160-160.png",
+     "firstLetter": "H",
+     "trackingId": "525189974"
+    },
+    {
+     "images": [
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/2914355992_modelPCT-AL10model_byte78408byte_604ba66f3c9b342c4b82ca37154e79ef_1787463753850_du_android_w768_h1365.jpg",
+       "width": 768,
+       "height": 1365
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/2914355992_modelPCT-AL10model_byte80066byte_b5cb1589a7295c8f22b2a99bfd4e91f9_1787463753848_du_android_w768_h1365.jpg",
+       "width": 768,
+       "height": 1365
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/2914355992_modelPCT-AL10model_byte81498byte_7904c81e5879a17fee8d3f534e39b639_1787463753850_du_android_w768_h1365.jpg",
+       "width": 768,
+       "height": 1365
+      }
+     ],
+     "contentData": [],
+     "contentId": "1562389173_1",
+     "publishDate": "Aug 23, 2026",
+     "likeCount": 0,
+     "userName": "A***3",
+     "userId": 1562389173,
+     "skuProperty": "",
+     "originType": 1,
+     "likeStatus": 3,
+     "userIcon": "https://cdn.poizon.com/node-common/87dcd31e-e7ed-61e1-4fee-1a26b2ea78c9-160-160.png",
+     "firstLetter": "A",
+     "trackingId": "521089235"
+    },
+    {
+     "images": [
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/1245147022_byte2190717byte_3cf924ad0d0ae7d7339c5a625c4e35c9_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/1245147022_byte2541551byte_fb721c16fc8e4d66547d358fa3cffec7_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/1245147022_byte2677148byte_83b854ac22781739af51919e2f10ce83_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      }
+     ],
+     "contentData": [],
+     "contentId": "1562387266_1",
+     "publishDate": "Jun 03, 2026",
+     "likeCount": 0,
+     "userName": "X***i",
+     "userId": 1562387266,
+     "skuProperty": "",
+     "originType": 1,
+     "likeStatus": 3,
+     "userIcon": "https://cdn.poizon.com/node-common/d1236e6e-361a-2d45-ef0d-6ed34332365d-160-160.png",
+     "firstLetter": "X",
+     "trackingId": "494448774"
+    },
+    {
+     "images": [
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/93937978_byte2070857byte_6727a41ba8adb94b64402987d16a736b_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/93937978_byte3018910byte_130ece3976a1d15fadfd38ca31330b98_iOS_w1480h1920.jpg",
+       "width": 1480,
+       "height": 1920
+      }
+     ],
+     "contentData": [],
+     "contentId": "1562390113_1",
+     "publishDate": "May 17, 2026",
+     "likeCount": 0,
+     "userName": "A***e",
+     "userId": 1562390113,
+     "skuProperty": "",
+     "originType": 1,
+     "likeStatus": 3,
+     "userIcon": "https://cdn.poizon.com/node-common/c61b9726-2d11-7ae2-8510-8f9b059e0b22-160-160.png",
+     "firstLetter": "A",
+     "trackingId": "487838360"
+    },
+    {
+     "images": [
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/16907761_byte1378721byte_5baa9e5252164597b3be6fd1bb31a75a_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/16907761_byte1952941byte_72d6ee723d546072ae08787a63bf8de7_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/16907761_byte2353317byte_7d3b1b4a3da0d0d7db00d19fb446dc4f_iOS_w1440h1920.jpg",
+       "width": 1440,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/16907761_byte1855969byte_41dc8df77f9a64c054966c0b6437448b_iOS_w1920h1920.jpg",
+       "width": 1920,
+       "height": 1920
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/16907761_byte2045415byte_9a645cb737892b82f820660c641d56de_iOS_w1920h1920.jpg",
+       "width": 1920,
+       "height": 1920
+      }
+     ],
+     "contentData": [],
+     "contentId": "1562390446_1",
+     "publishDate": "Apr 25, 2026",
+     "likeCount": 0,
+     "userName": "Z***2",
+     "userId": 1562390446,
+     "skuProperty": "",
+     "originType": 1,
+     "likeStatus": 3,
+     "userIcon": "https://cdn.poizon.com/node-common/a6d5cbe5-d4b8-3c6a-7c17-f4e4bb0f3a5d-160-160.png",
+     "firstLetter": "Z",
+     "trackingId": "478867468"
+    },
+    {
+     "images": [
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/2272022682_byte658798byte_ae8144260255d89a671763bbe3f3cc81_iOS_w887h1166.jpg",
+       "width": 887,
+       "height": 1166
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/2272022682_byte898256byte_1d19e9d6f5898570620e14d1b0ce7f10_iOS_w887h1348.jpg",
+       "width": 887,
+       "height": 1348
+      },
+      {
+       "imageUrl": "https://image-cdn.poizon.com/app/2026/community/2272022682_byte849405byte_0f3e4002a723c8ad1b7cef45f7bd5ad4_iOS_w887h1081.jpg",
+       "width": 887,
+       "height": 1081
+      }
+     ],
+     "contentData": [],
+     "contentId": "1562394238_1",
+     "publishDate": "Feb 12, 2026",
+     "likeCount": 0,
+     "userName": "X***L",
+     "userId": 1562394238,
+     "skuProperty": "",
+     "originType": 1,
+     "likeStatus": 3,
+     "userIcon": "https://cdn.poizon.com/node-common/7a7f2f26-ebc4-6d81-ee44-1869d26fe9e9-160-160.png",
+     "firstLetter": "X",
+     "trackingId": "454793543"
+    }
+   ]
+  },
+  "configInfo": {
+   "abTestResult": {
+    "597kr-detail-expression": "1"
+   },
+   "detailImageCountSufficient": false
+  },
+  "sizeImageList": [],
+  "favoriteResp": {},
+  "waistbandModule": {
+   "name": "KR－黑五",
+   "id": 10
+  },
+  "deliveryInfo": {
+   "icon": {
+    "icon": "https://cdn.poizon.com/node-common/4bdd1249-8c93-6364-0f24-468aa275fc24-48-48.png",
+    "width": 24,
+    "height": 24
+   },
+   "title": "DELIVERY",
+   "content": ""
+  },
+  "commodity3DModel": {
+   "exist3dInfo": false,
+   "guide3dText": "View in 3D"
+  },
+  "brandItemsModel": {
+   "isShowBrand": 1,
+   "brandName": "Swarovski",
+   "brandId": 10260,
+   "linkUrl": "/brand/swarovski?title=Swarovski&brandId=10260&recSpuIds=60900979&sourceName=1&pageType=brand",
+   "brandItems": "7.3K items",
+   "brandLogo": "https://cdn.poizon.com/pro-img/brand-logo/cut-img/20250221/15df8051abe94710895d008c2294b3d1.png"
+  },
+  "productTextInfo": {
+   "extendClickArea": false,
+   "icon": "https://cdn.poizon.com/node-common/104d98b7-e1a3-a974-2d7e-dd263ee74ec0-160-160.png",
+   "soldTextCanBeClick": true,
+   "maskUserName": "U***U",
+   "firstLetter": "U"
+  },
+  "styleMode": 2,
+  "imText": "Support",
+  "itemDetailsAbValue": true,
+  "returnAndBack": {
+   "title": "DELIVERY & RETURNS",
+   "content": "<p>9-13 days delivery via UPS.</p><p>Easy returns within 3 days of delivery.</p>"
+  },
+  "isAdd": false,
+  "easyReturnInfo": {
+   "contents": [
+    "POIZON Verified",
+    "Free Global Shipping",
+    "7-Day Returns"
+   ],
+   "trackingList": [
+    "seamless_return"
+   ],
+   "icon": {
+    "icon": "https://cdn-img.poizonapp.com/node-common/ade42ba7-7dd0-4fc1-3c16-9813a93a3eab-60-60.png",
+    "width": 24,
+    "height": 24
+   },
+   "title": "HASSLE FREE RETURN POLICY",
+   "content": "7-Day Returns",
+   "jumpUrl": "https://www.poizon.com/pages/685901c675f41c009e7dc64b?lang=ko"
+  },
+  "shipProtectionInfo": {
+   "iconList": [
+    {
+     "icon": "https://cdn.poizon.com/node-common/e9895a75-24c2-4202-abbe-27a22f9b1102-80-32.png",
+     "width": 33,
+     "height": 10
+    }
+   ],
+   "icon": {
+    "icon": "https://cdn.poizon.com/node-common/c0159574-153f-28bc-1b44-69c1c8a57267-44-44.png",
+    "width": 1,
+    "height": 1
+   },
+   "support": false,
+   "content": "Shipping protection available with {logo}"
+  },
+  "favoriteNum": "857K",
+  "imageModels": [
+   {
+    "modelWear": false,
+    "imageId": 1001196268118880,
+    "propertyValueId": 228708661,
+    "channel": 1,
+    "sort": 1,
+    "label": 0,
+    "genericTypeSort": 1,
+    "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+    "url": "https://cdn.poizon.com/pro-img/origin-img/20260203/18015ded1eb3492a8f7e1b19cb78accc.jpeg",
+    "colorStyle": "FFFFFF",
+    "genericType": "PHOTO_white",
+    "imgType": 0,
+    "burialImgType": 0
+   },
+   {
+    "modelWear": false,
+    "imageId": 619164952,
+    "propertyValueId": 228708661,
+    "channel": 1,
+    "sort": 2,
+    "label": 0,
+    "genericTypeSort": 1,
+    "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+    "url": "https://cdn.poizon.com/pro-img/origin-img/20250702/08cbca178ddd4db286d8258ad5e17bfe.jpg",
+    "colorStyle": "FFFFFF",
+    "genericType": "PHOTO_white",
+    "imgType": 0,
+    "burialImgType": 0
+   },
+   {
+    "modelWear": false,
+    "imageId": 619164953,
+    "propertyValueId": 228708661,
+    "channel": 1,
+    "sort": 3,
+    "label": 0,
+    "genericTypeSort": 1,
+    "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+    "url": "https://cdn.poizon.com/pro-img/origin-img/20250702/6d62bb5a00924be8ae38ac3a1a980ec6.jpg",
+    "colorStyle": "FFFFFF",
+    "genericType": "PHOTO_white",
+    "imgType": 0,
+    "burialImgType": 0
+   },
+   {
+    "modelWear": false,
+    "imageId": 619164954,
+    "propertyValueId": 228708661,
+    "channel": 1,
+    "sort": 4,
+    "label": 0,
+    "genericTypeSort": 1,
+    "imgEvenTrace": "{\"position\":\"item\",\"typeKey\":\"PHOTO\",\"tagKey\":\"white\"}",
+    "url": "https://cdn.poizon.com/pro-img/origin-img/20250702/9a7c002308ec41a6aeac44b07ff737ac.jpg",
+    "colorStyle": "FFFFFF",
+    "genericType": "PHOTO_white",
+    "imgType": 0,
+    "burialImgType": 0
+   },
+   {
+    "modelWear": true,
+    "imageId": 626126150,
+    "propertyValueId": 228708661,
+    "channel": 1,
+    "sort": 5,
+    "label": 1,
+    "genericTypeSort": 3,
+    "imgEvenTrace": "{\"position\":\"outfits\",\"typeKey\":\"PHOTO\",\"tagKey\":\"model\"}",
+    "url": "https://cdn.poizon.com/pro-img/20201221/b6951cf3b837415695e7b9224e4f68c9.jpg",
+    "colorStyle": "FFFFFF",
+    "genericType": "PHOTO_model",
+    "imgType": 0,
+    "burialImgType": 4
+   },
+   {
+    "modelWear": true,
+    "imageId": 626126146,
+    "propertyValueId": 228708661,
+    "channel": 1,
+    "sort": 6,
+    "label": 1,
+    "genericTypeSort": 3,
+    "imgEvenTrace": "{\"position\":\"outfits\",\"typeKey\":\"PHOTO\",\"tagKey\":\"model\"}",
+    "url": "https://cdn.poizon.com/pro-img/20201221/79a11729f1424ddf8f024d4aa3ce003e.jpg",
+    "colorStyle": "FFFFFF",
+    "genericType": "PHOTO_model",
+    "imgType": 0,
+    "burialImgType": 4
+   }
+  ],
+  "shoppingAtEase": {
+   "content": "Support 9am-12am"
+  }
+ },
+ "status": 200
+}

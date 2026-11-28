@@ -1,0 +1,5748 @@
+{
+ "msg": "Successful",
+ "serviceTimeStamp": 1795779386351,
+ "code": 200,
+ "data": {
+  "noResultsTitle": "No results for \"nike\"",
+  "noResultsTips": "Please check the spelling or use more general keywords.",
+  "acmResp": {
+   "deyiInfo": "{\"queryWord\":\"nike\",\"prepWord\":\"nike\",\"deyiWord\":\"nike\",\"language\":\"en\",\"isTruncated\":false,\"translator\":\"cache\",\"searchSource\":\"\"}",
+   "requestId": "33613656eac4823d"
+  },
+  "searchTracer": {
+   "deyiInfo": "{\"queryWord\":\"nike\",\"prepWord\":\"nike\",\"deyiWord\":\"nike\",\"language\":\"en\",\"isTruncated\":false,\"translator\":\"cache\",\"searchSource\":\"\"}",
+   "trackingInfo": "{\"request\":{\"keywords\":\"nike\",\"scene\":1,\"brandIds\":[],\"categoryIds\":[],\"frontLevel3CategoryIds\":[],\"seriesIds\":[],\"fitIds\":[],\"sortType\":4,\"sortMode\":0}}",
+   "requestId": "33613656eac4823d"
+  },
+  "aggTotal": 1500,
+  "sortTabInfo": {
+   "tabSortMappings": [
+    {
+     "sortType": 0,
+     "tabText": "Recommended",
+     "sortModes": [
+      {
+       "sortMode": 1
+      }
+     ]
+    },
+    {
+     "sortType": 1,
+     "tabText": "Best Selling",
+     "sortModes": [
+      {
+       "sortMode": 1
+      }
+     ]
+    },
+    {
+     "sortType": 4,
+     "tabText": "Price",
+     "sortModes": [
+      {
+       "tabText": "low to high",
+       "sortMode": 0
+      },
+      {
+       "tabText": "high to low",
+       "sortMode": 1
+      }
+     ]
+    },
+    {
+     "sortType": 3,
+     "tabText": "New In",
+     "sortModes": [
+      {
+       "sortMode": 1
+      }
+     ]
+    }
+   ],
+   "sortTitle": "Sort By",
+   "sortType": 4,
+   "sortMode": 0
+  },
+  "facetList": [
+   {
+    "module": "filter_have_price",
+    "name": "In-stock only",
+    "defaultShow": true,
+    "type": 5,
+    "items": [
+     {
+      "name": "In-stock only",
+      "count": 0,
+      "btnType": 1,
+      "value": "0"
+     }
+    ],
+    "nested": false,
+    "key": "filterHavePrice",
+    "unfold": true
+   },
+   {
+    "module": "size",
+    "name": "Size",
+    "defaultShow": true,
+    "items": [],
+    "nested": true,
+    "nestedFacets": [
+     {
+      "module": "shoes_size",
+      "name": "Shoes",
+      "defaultShow": true,
+      "items": [],
+      "nested": true,
+      "nestedFacets": [
+       {
+        "module": "core_size",
+        "name": "Common",
+        "defaultShow": true,
+        "type": 2,
+        "items": [
+         {
+          "name": "230",
+          "count": 1262,
+          "btnType": 1,
+          "value": "230"
+         },
+         {
+          "name": "235",
+          "count": 516,
+          "btnType": 1,
+          "value": "235"
+         },
+         {
+          "name": "240",
+          "count": 888,
+          "btnType": 1,
+          "value": "240"
+         },
+         {
+          "name": "245",
+          "count": 1856,
+          "btnType": 1,
+          "value": "245"
+         },
+         {
+          "name": "265",
+          "count": 1910,
+          "btnType": 1,
+          "value": "265"
+         },
+         {
+          "name": "270",
+          "count": 1942,
+          "btnType": 1,
+          "value": "270"
+         },
+         {
+          "name": "275",
+          "count": 1858,
+          "btnType": 1,
+          "value": "275"
+         },
+         {
+          "name": "280",
+          "count": 1888,
+          "btnType": 1,
+          "value": "280"
+         }
+        ],
+        "nested": false,
+        "key": "shoesSizes",
+        "unfold": true
+       },
+       {
+        "module": "all_size",
+        "name": "All",
+        "defaultShow": true,
+        "type": 2,
+        "items": [
+         {
+          "name": "210",
+          "count": 8,
+          "btnType": 1,
+          "value": "210"
+         },
+         {
+          "name": "215",
+          "count": 38,
+          "btnType": 1,
+          "value": "215"
+         },
+         {
+          "name": "220",
+          "count": 532,
+          "btnType": 1,
+          "value": "220"
+         },
+         {
+          "name": "225",
+          "count": 1146,
+          "btnType": 1,
+          "value": "225"
+         },
+         {
+          "name": "250",
+          "count": 1996,
+          "btnType": 1,
+          "value": "250"
+         },
+         {
+          "name": "255",
+          "count": 1934,
+          "btnType": 1,
+          "value": "255"
+         },
+         {
+          "name": "260",
+          "count": 1960,
+          "btnType": 1,
+          "value": "260"
+         },
+         {
+          "name": "285",
+          "count": 1850,
+          "btnType": 1,
+          "value": "285"
+         },
+         {
+          "name": "290",
+          "count": 1868,
+          "btnType": 1,
+          "value": "290"
+         },
+         {
+          "name": "295",
+          "count": 1176,
+          "btnType": 1,
+          "value": "295"
+         },
+         {
+          "name": "300",
+          "count": 1594,
+          "btnType": 1,
+          "value": "300"
+         },
+         {
+          "name": "305",
+          "count": 1028,
+          "btnType": 1,
+          "value": "305"
+         },
+         {
+          "name": "310",
+          "count": 1512,
+          "btnType": 1,
+          "value": "310"
+         },
+         {
+          "name": "315",
+          "count": 858,
+          "btnType": 1,
+          "value": "315"
+         },
+         {
+          "name": "320",
+          "count": 1326,
+          "btnType": 1,
+          "value": "320"
+         },
+         {
+          "name": "325",
+          "count": 136,
+          "btnType": 1,
+          "value": "325"
+         },
+         {
+          "name": "330",
+          "count": 704,
+          "btnType": 1,
+          "value": "330"
+         },
+         {
+          "name": "335",
+          "count": 214,
+          "btnType": 1,
+          "value": "335"
+         },
+         {
+          "name": "340",
+          "count": 402,
+          "btnType": 1,
+          "value": "340"
+         },
+         {
+          "name": "345",
+          "count": 114,
+          "btnType": 1,
+          "value": "345"
+         },
+         {
+          "name": "350",
+          "count": 332,
+          "btnType": 1,
+          "value": "350"
+         },
+         {
+          "name": "355",
+          "count": 36,
+          "btnType": 1,
+          "value": "355"
+         },
+         {
+          "name": "360",
+          "count": 102,
+          "btnType": 1,
+          "value": "360"
+         },
+         {
+          "name": "365",
+          "count": 18,
+          "btnType": 1,
+          "value": "365"
+         }
+        ],
+        "nested": false,
+        "key": "shoesSizes",
+        "unfold": true
+       }
+      ],
+      "key": "shoesSizes",
+      "unfold": true
+     },
+     {
+      "module": "clothing_size",
+      "name": "Apparel",
+      "defaultShow": true,
+      "type": 2,
+      "items": [
+       {
+        "name": "XXXS",
+        "count": 8,
+        "btnType": 1,
+        "value": "XXXS"
+       },
+       {
+        "name": "2XS",
+        "count": 100,
+        "btnType": 1,
+        "value": "2XS"
+       },
+       {
+        "name": "XXS",
+        "count": 816,
+        "btnType": 1,
+        "value": "XXS"
+       },
+       {
+        "name": "XS",
+        "count": 2790,
+        "btnType": 1,
+        "value": "XS"
+       },
+       {
+        "name": "S",
+        "count": 3814,
+        "btnType": 1,
+        "value": "S"
+       },
+       {
+        "name": "M",
+        "count": 3832,
+        "btnType": 1,
+        "value": "M"
+       },
+       {
+        "name": "L",
+        "count": 3834,
+        "btnType": 1,
+        "value": "L"
+       },
+       {
+        "name": "XL",
+        "count": 3818,
+        "btnType": 1,
+        "value": "XL"
+       },
+       {
+        "name": "2XL",
+        "count": 1268,
+        "btnType": 1,
+        "value": "2XL"
+       },
+       {
+        "name": "XXL",
+        "count": 2244,
+        "btnType": 1,
+        "value": "XXL"
+       },
+       {
+        "name": "3XL",
+        "count": 856,
+        "btnType": 1,
+        "value": "3XL"
+       },
+       {
+        "name": "XXXL",
+        "count": 1266,
+        "btnType": 1,
+        "value": "XXXL"
+       },
+       {
+        "name": "4XL",
+        "count": 522,
+        "btnType": 1,
+        "value": "4XL"
+       },
+       {
+        "name": "XXXXL",
+        "count": 822,
+        "btnType": 1,
+        "value": "XXXXL"
+       },
+       {
+        "name": "5XL",
+        "count": 108,
+        "btnType": 1,
+        "value": "5XL"
+       },
+       {
+        "name": "XXXXXL",
+        "count": 16,
+        "btnType": 1,
+        "value": "XXXXXL"
+       },
+       {
+        "name": "30",
+        "count": 10,
+        "btnType": 1,
+        "value": "30"
+       },
+       {
+        "name": "32",
+        "count": 12,
+        "btnType": 1,
+        "value": "32"
+       },
+       {
+        "name": "34",
+        "count": 12,
+        "btnType": 1,
+        "value": "34"
+       },
+       {
+        "name": "36",
+        "count": 22,
+        "btnType": 1,
+        "value": "36"
+       },
+       {
+        "name": "38",
+        "count": 10,
+        "btnType": 1,
+        "value": "38"
+       },
+       {
+        "name": "40",
+        "count": 24,
+        "btnType": 1,
+        "value": "40"
+       },
+       {
+        "name": "44",
+        "count": 14,
+        "btnType": 1,
+        "value": "44"
+       },
+       {
+        "name": "48",
+        "count": 12,
+        "btnType": 1,
+        "value": "48"
+       }
+      ],
+      "nested": false,
+      "key": "clothingSizes",
+      "unfold": true
+     }
+    ],
+    "key": "sizeProperties",
+    "unfold": true
+   },
+   {
+    "module": "fit_type",
+    "name": "Gender",
+    "defaultShow": true,
+    "type": 2,
+    "items": [
+     {
+      "name": "Unisex",
+      "count": 1188,
+      "btnType": 1,
+      "value": "1"
+     },
+     {
+      "name": "Men's",
+      "count": 3922,
+      "btnType": 1,
+      "value": "2"
+     },
+     {
+      "name": "Women's",
+      "count": 1890,
+      "btnType": 1,
+      "value": "3"
+     }
+    ],
+    "nested": false,
+    "key": "fitIds",
+    "unfold": true
+   },
+   {
+    "module": "category",
+    "name": "Category",
+    "defaultShow": true,
+    "items": [],
+    "nested": true,
+    "nestedFacets": [
+     {
+      "module": "l3_category_group_by_l1_500000091",
+      "name": "Sneakers",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000091",
+      "items": [
+       {
+        "name": "All",
+        "count": 0,
+        "btnType": 2,
+        "value": "500000091"
+       },
+       {
+        "name": "Skateboarding",
+        "count": 272,
+        "btnType": 1,
+        "value": "500000371"
+       },
+       {
+        "name": "Running",
+        "count": 413,
+        "btnType": 1,
+        "value": "500000375"
+       },
+       {
+        "name": "Basketball",
+        "count": 161,
+        "btnType": 1,
+        "value": "500000369"
+       },
+       {
+        "name": "Lifestyle",
+        "count": 117,
+        "btnType": 1,
+        "value": "500000373"
+       },
+       {
+        "name": "Cleats",
+        "count": 89,
+        "btnType": 1,
+        "value": "500000379"
+       },
+       {
+        "name": "Training",
+        "count": 88,
+        "btnType": 1,
+        "value": "500000377"
+       },
+       {
+        "name": "Outdoors",
+        "count": 5,
+        "btnType": 1,
+        "value": "500000381"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     },
+     {
+      "module": "l3_category_group_by_l1_500000125",
+      "name": "Apparel",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000125",
+      "items": [
+       {
+        "name": "All",
+        "count": 0,
+        "btnType": 2,
+        "value": "500000125"
+       },
+       {
+        "name": "Down",
+        "count": 11,
+        "btnType": 1,
+        "value": "500000269"
+       },
+       {
+        "name": "Jackets",
+        "count": 162,
+        "btnType": 1,
+        "value": "500000274"
+       },
+       {
+        "name": "Sweatpants",
+        "count": 98,
+        "btnType": 1,
+        "value": "500000292"
+       },
+       {
+        "name": "T-Shirts",
+        "count": 613,
+        "btnType": 1,
+        "value": "500000281"
+       },
+       {
+        "name": "Sweatshirts & Hoodies",
+        "count": 276,
+        "btnType": 1,
+        "value": "500000264"
+       },
+       {
+        "name": "Sports Bottoms",
+        "count": 83,
+        "btnType": 1,
+        "value": "500000304"
+       },
+       {
+        "name": "Jerseys",
+        "count": 146,
+        "btnType": 1,
+        "value": "500000303"
+       },
+       {
+        "name": "Padded Coats",
+        "count": 13,
+        "btnType": 1,
+        "value": "500000270"
+       },
+       {
+        "name": "Chinos",
+        "count": 64,
+        "btnType": 1,
+        "value": "500000290"
+       },
+       {
+        "name": "Shorts",
+        "count": 111,
+        "btnType": 1,
+        "value": "500000295"
+       },
+       {
+        "name": "Sports Tops",
+        "count": 57,
+        "btnType": 1,
+        "value": "500000306"
+       },
+       {
+        "name": "Vests & Tank Tops",
+        "count": 48,
+        "btnType": 1,
+        "value": "500000282"
+       },
+       {
+        "name": "Socks",
+        "count": 27,
+        "btnType": 1,
+        "value": "500000310"
+       },
+       {
+        "name": "Cargo Pants",
+        "count": 9,
+        "btnType": 1,
+        "value": "500000289"
+       },
+       {
+        "name": "Sweaters & Knitwear",
+        "count": 6,
+        "btnType": 1,
+        "value": "500000277"
+       },
+       {
+        "name": "Shirts & Blouses",
+        "count": 10,
+        "btnType": 1,
+        "value": "500000280"
+       },
+       {
+        "name": "Sports Underwear",
+        "count": 34,
+        "btnType": 1,
+        "value": "500000307"
+       },
+       {
+        "name": "Waistcoats & Gilets",
+        "count": 15,
+        "btnType": 1,
+        "value": "500000268"
+       },
+       {
+        "name": "Skirts",
+        "count": 8,
+        "btnType": 1,
+        "value": "500000296"
+       },
+       {
+        "name": "Sports Sets",
+        "count": 100,
+        "btnType": 1,
+        "value": "500000305"
+       },
+       {
+        "name": "Jumpsuits & Overalls",
+        "count": 6,
+        "btnType": 1,
+        "value": "500000300"
+       },
+       {
+        "name": "Underwear",
+        "count": 12,
+        "btnType": 1,
+        "value": "500000311"
+       },
+       {
+        "name": "Matching Sets",
+        "count": 14,
+        "btnType": 1,
+        "value": "500000301"
+       },
+       {
+        "name": "Polo Shirts",
+        "count": 37,
+        "btnType": 1,
+        "value": "500000279"
+       },
+       {
+        "name": "Leggings",
+        "count": 11,
+        "btnType": 1,
+        "value": "500000291"
+       },
+       {
+        "name": "Baseball Jackets",
+        "count": 18,
+        "btnType": 1,
+        "value": "500000271"
+       },
+       {
+        "name": "Swimsuits",
+        "count": 5,
+        "btnType": 1,
+        "value": "500000314"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     },
+     {
+      "module": "l3_category_group_by_l1_500000178",
+      "name": "Bags",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000178",
+      "items": [
+       {
+        "name": "All",
+        "count": 0,
+        "btnType": 2,
+        "value": "500000178"
+       },
+       {
+        "name": "Backpacks",
+        "count": 48,
+        "btnType": 1,
+        "value": "500000322"
+       },
+       {
+        "name": "Duffles",
+        "count": 12,
+        "btnType": 1,
+        "value": "500000328"
+       },
+       {
+        "name": "Crossbody Bags",
+        "count": 8,
+        "btnType": 1,
+        "value": "500000320"
+       },
+       {
+        "name": "Bum Bags & Belt Bags",
+        "count": 13,
+        "btnType": 1,
+        "value": "500000324"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     },
+     {
+      "module": "l3_category_group_by_l1",
+      "name": "Shoes",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000106",
+      "items": [
+       {
+        "name": "Flip Flops",
+        "count": 19,
+        "btnType": 1,
+        "value": "500000397"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     },
+     {
+      "module": "l3_category_group_by_l1_500000196",
+      "name": "Accessories",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000196",
+      "items": [
+       {
+        "name": "All",
+        "count": 0,
+        "btnType": 2,
+        "value": "500000196"
+       },
+       {
+        "name": "Peaked Caps",
+        "count": 61,
+        "btnType": 1,
+        "value": "500000343"
+       },
+       {
+        "name": "Beanies",
+        "count": 15,
+        "btnType": 1,
+        "value": "500000342"
+       },
+       {
+        "name": "Hair Accessories",
+        "count": 8,
+        "btnType": 1,
+        "value": "500000363"
+       },
+       {
+        "name": "Gloves",
+        "count": 6,
+        "btnType": 1,
+        "value": "500000349"
+       },
+       {
+        "name": "Caps",
+        "count": 18,
+        "btnType": 1,
+        "value": "500000341"
+       },
+       {
+        "name": "Bucket Hats",
+        "count": 6,
+        "btnType": 1,
+        "value": "500000344"
+       },
+       {
+        "name": "Glasses & Frames",
+        "count": 7,
+        "btnType": 1,
+        "value": "500000352"
+       },
+       {
+        "name": "Sunglasses",
+        "count": 12,
+        "btnType": 1,
+        "value": "500000351"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     }
+    ],
+    "key": "frontCategoryIds",
+    "unfold": true
+   },
+   {
+    "module": "main_color",
+    "name": "Color",
+    "defaultShow": true,
+    "type": 2,
+    "items": [
+     {
+      "name": "Beige",
+      "count": 82,
+      "label": "#FBF2D3",
+      "btnType": 1,
+      "value": "Beige"
+     },
+     {
+      "name": "Black",
+      "count": 600,
+      "label": "#14151A",
+      "btnType": 1,
+      "value": "Black"
+     },
+     {
+      "name": "Blue",
+      "count": 232,
+      "label": "#3D86E7",
+      "btnType": 1,
+      "value": "Blue"
+     },
+     {
+      "name": "Brown",
+      "count": 88,
+      "label": "#845F57",
+      "btnType": 1,
+      "value": "Brown"
+     },
+     {
+      "name": "Cyan",
+      "count": 8,
+      "label": "#8EF1F1",
+      "btnType": 1,
+      "value": "Cyan"
+     },
+     {
+      "name": "Gold",
+      "count": 12,
+      "labelUrl": "https://cdn-img.poizonapp.com/node-common/51e4e13d-b754-3d20-0cce-21566625d831-36-36.jpeg",
+      "btnType": 1,
+      "value": "Gold"
+     },
+     {
+      "name": "Gray",
+      "count": 244,
+      "label": "#D7D5CA",
+      "btnType": 1,
+      "value": "Gray"
+     },
+     {
+      "name": "Green",
+      "count": 168,
+      "label": "#78BB53",
+      "btnType": 1,
+      "value": "Green"
+     },
+     {
+      "name": "Orange",
+      "count": 36,
+      "label": "#FF9500",
+      "btnType": 1,
+      "value": "Orange"
+     },
+     {
+      "name": "Pink",
+      "count": 134,
+      "label": "#F6AFCC",
+      "btnType": 1,
+      "value": "Pink"
+     },
+     {
+      "name": "Purple",
+      "count": 62,
+      "label": "#C361C3",
+      "btnType": 1,
+      "value": "Purple"
+     },
+     {
+      "name": "Red",
+      "count": 162,
+      "label": "#E73A4B",
+      "btnType": 1,
+      "value": "Red"
+     },
+     {
+      "name": "Silver",
+      "count": 28,
+      "labelUrl": "https://cdn-img.poizonapp.com/node-common/b8c56b22-fa7a-5b26-f0bb-b7438ba0ef59-36-36.jpeg",
+      "btnType": 1,
+      "value": "Silver"
+     },
+     {
+      "name": "White",
+      "count": 652,
+      "label": "#FFFFFF",
+      "btnType": 1,
+      "value": "White"
+     },
+     {
+      "name": "Yellow",
+      "count": 64,
+      "label": "#FFEC5B",
+      "btnType": 1,
+      "value": "Yellow"
+     }
+    ],
+    "nested": false,
+    "key": "mainColor",
+    "unfold": true
+   },
+   {
+    "module": "price_range",
+    "name": "Price",
+    "defaultShow": true,
+    "type": 1,
+    "items": [
+     {
+      "name": "$ Low",
+      "count": 0,
+      "btnType": 1,
+      "value": ""
+     },
+     {
+      "name": "$ High",
+      "count": 0,
+      "btnType": 1,
+      "value": ""
+     }
+    ],
+    "nested": false,
+    "key": "priceRange",
+    "unfold": true
+   },
+   {
+    "module": "brand",
+    "name": "Brands",
+    "defaultShow": true,
+    "items": [],
+    "nested": true,
+    "nestedFacets": [
+     {
+      "module": "featured_brands",
+      "name": "Featured",
+      "defaultShow": true,
+      "type": 2,
+      "items": [
+       {
+        "name": "Nike",
+        "count": 3498,
+        "btnType": 1,
+        "value": "144"
+       },
+       {
+        "name": "Cav Empt",
+        "count": 1,
+        "btnType": 1,
+        "value": "10021"
+       },
+       {
+        "name": "Travis Scott",
+        "count": 1,
+        "btnType": 1,
+        "value": "1000642"
+       }
+      ],
+      "nested": false,
+      "key": "brandIds",
+      "unfold": true
+     },
+     {
+      "module": "all_brands",
+      "name": "All",
+      "defaultShow": true,
+      "type": 2,
+      "items": [],
+      "nested": true,
+      "nestedFacets": [
+       {
+        "module": "brand_group_first_letter_C",
+        "name": "C",
+        "defaultShow": true,
+        "type": 2,
+        "items": [
+         {
+          "name": "Cav Empt",
+          "count": 1,
+          "btnType": 1,
+          "value": "10021"
+         }
+        ],
+        "nested": false,
+        "key": "brandIds",
+        "unfold": true
+       },
+       {
+        "module": "brand_group_first_letter_N",
+        "name": "N",
+        "defaultShow": true,
+        "type": 2,
+        "items": [
+         {
+          "name": "Nike",
+          "count": 3498,
+          "btnType": 1,
+          "value": "144"
+         }
+        ],
+        "nested": false,
+        "key": "brandIds",
+        "unfold": true
+       },
+       {
+        "module": "brand_group_first_letter_T",
+        "name": "T",
+        "defaultShow": true,
+        "type": 2,
+        "items": [
+         {
+          "name": "Travis Scott",
+          "count": 1,
+          "btnType": 1,
+          "value": "1000642"
+         }
+        ],
+        "nested": false,
+        "key": "brandIds",
+        "unfold": true
+       }
+      ],
+      "key": "brandIds",
+      "unfold": true
+     }
+    ],
+    "key": "brandIds",
+    "unfold": true
+   }
+  ],
+  "pageNum": 2,
+  "facetPanel": [
+   {
+    "module": "filter_have_price",
+    "name": "In-stock only",
+    "defaultShow": true,
+    "type": 5,
+    "items": [
+     {
+      "name": "In-stock only",
+      "count": 0,
+      "btnType": 1,
+      "value": "0"
+     }
+    ],
+    "nested": false,
+    "key": "filterHavePrice",
+    "unfold": true
+   },
+   {
+    "module": "size",
+    "name": "Size",
+    "defaultShow": true,
+    "items": [],
+    "nested": true,
+    "nestedFacets": [
+     {
+      "module": "core_size",
+      "name": "Shoes - Common",
+      "defaultShow": true,
+      "type": 2,
+      "items": [
+       {
+        "name": "230",
+        "count": 1262,
+        "btnType": 1,
+        "value": "230"
+       },
+       {
+        "name": "235",
+        "count": 516,
+        "btnType": 1,
+        "value": "235"
+       },
+       {
+        "name": "240",
+        "count": 888,
+        "btnType": 1,
+        "value": "240"
+       },
+       {
+        "name": "245",
+        "count": 1856,
+        "btnType": 1,
+        "value": "245"
+       },
+       {
+        "name": "265",
+        "count": 1910,
+        "btnType": 1,
+        "value": "265"
+       },
+       {
+        "name": "270",
+        "count": 1942,
+        "btnType": 1,
+        "value": "270"
+       },
+       {
+        "name": "275",
+        "count": 1858,
+        "btnType": 1,
+        "value": "275"
+       },
+       {
+        "name": "280",
+        "count": 1888,
+        "btnType": 1,
+        "value": "280"
+       }
+      ],
+      "nested": false,
+      "key": "shoesSizes",
+      "unfold": true
+     },
+     {
+      "module": "all_size",
+      "name": "Shoes - All",
+      "defaultShow": true,
+      "type": 2,
+      "items": [
+       {
+        "name": "210",
+        "count": 8,
+        "btnType": 1,
+        "value": "210"
+       },
+       {
+        "name": "215",
+        "count": 38,
+        "btnType": 1,
+        "value": "215"
+       },
+       {
+        "name": "220",
+        "count": 532,
+        "btnType": 1,
+        "value": "220"
+       },
+       {
+        "name": "225",
+        "count": 1146,
+        "btnType": 1,
+        "value": "225"
+       },
+       {
+        "name": "250",
+        "count": 1996,
+        "btnType": 1,
+        "value": "250"
+       },
+       {
+        "name": "255",
+        "count": 1934,
+        "btnType": 1,
+        "value": "255"
+       },
+       {
+        "name": "260",
+        "count": 1960,
+        "btnType": 1,
+        "value": "260"
+       },
+       {
+        "name": "285",
+        "count": 1850,
+        "btnType": 1,
+        "value": "285"
+       },
+       {
+        "name": "290",
+        "count": 1868,
+        "btnType": 1,
+        "value": "290"
+       },
+       {
+        "name": "295",
+        "count": 1176,
+        "btnType": 1,
+        "value": "295"
+       },
+       {
+        "name": "300",
+        "count": 1594,
+        "btnType": 1,
+        "value": "300"
+       },
+       {
+        "name": "305",
+        "count": 1028,
+        "btnType": 1,
+        "value": "305"
+       },
+       {
+        "name": "310",
+        "count": 1512,
+        "btnType": 1,
+        "value": "310"
+       },
+       {
+        "name": "315",
+        "count": 858,
+        "btnType": 1,
+        "value": "315"
+       },
+       {
+        "name": "320",
+        "count": 1326,
+        "btnType": 1,
+        "value": "320"
+       },
+       {
+        "name": "325",
+        "count": 136,
+        "btnType": 1,
+        "value": "325"
+       },
+       {
+        "name": "330",
+        "count": 704,
+        "btnType": 1,
+        "value": "330"
+       },
+       {
+        "name": "335",
+        "count": 214,
+        "btnType": 1,
+        "value": "335"
+       },
+       {
+        "name": "340",
+        "count": 402,
+        "btnType": 1,
+        "value": "340"
+       },
+       {
+        "name": "345",
+        "count": 114,
+        "btnType": 1,
+        "value": "345"
+       },
+       {
+        "name": "350",
+        "count": 332,
+        "btnType": 1,
+        "value": "350"
+       },
+       {
+        "name": "355",
+        "count": 36,
+        "btnType": 1,
+        "value": "355"
+       },
+       {
+        "name": "360",
+        "count": 102,
+        "btnType": 1,
+        "value": "360"
+       },
+       {
+        "name": "365",
+        "count": 18,
+        "btnType": 1,
+        "value": "365"
+       }
+      ],
+      "nested": false,
+      "key": "shoesSizes",
+      "unfold": true
+     },
+     {
+      "module": "clothing_size",
+      "name": "Apparel",
+      "defaultShow": true,
+      "type": 2,
+      "items": [
+       {
+        "name": "XXXS",
+        "count": 8,
+        "btnType": 1,
+        "value": "XXXS"
+       },
+       {
+        "name": "2XS",
+        "count": 100,
+        "btnType": 1,
+        "value": "2XS"
+       },
+       {
+        "name": "XXS",
+        "count": 816,
+        "btnType": 1,
+        "value": "XXS"
+       },
+       {
+        "name": "XS",
+        "count": 2790,
+        "btnType": 1,
+        "value": "XS"
+       },
+       {
+        "name": "S",
+        "count": 3814,
+        "btnType": 1,
+        "value": "S"
+       },
+       {
+        "name": "M",
+        "count": 3832,
+        "btnType": 1,
+        "value": "M"
+       },
+       {
+        "name": "L",
+        "count": 3834,
+        "btnType": 1,
+        "value": "L"
+       },
+       {
+        "name": "XL",
+        "count": 3818,
+        "btnType": 1,
+        "value": "XL"
+       },
+       {
+        "name": "2XL",
+        "count": 1268,
+        "btnType": 1,
+        "value": "2XL"
+       },
+       {
+        "name": "XXL",
+        "count": 2244,
+        "btnType": 1,
+        "value": "XXL"
+       },
+       {
+        "name": "3XL",
+        "count": 856,
+        "btnType": 1,
+        "value": "3XL"
+       },
+       {
+        "name": "XXXL",
+        "count": 1266,
+        "btnType": 1,
+        "value": "XXXL"
+       },
+       {
+        "name": "4XL",
+        "count": 522,
+        "btnType": 1,
+        "value": "4XL"
+       },
+       {
+        "name": "XXXXL",
+        "count": 822,
+        "btnType": 1,
+        "value": "XXXXL"
+       },
+       {
+        "name": "5XL",
+        "count": 108,
+        "btnType": 1,
+        "value": "5XL"
+       },
+       {
+        "name": "XXXXXL",
+        "count": 16,
+        "btnType": 1,
+        "value": "XXXXXL"
+       },
+       {
+        "name": "30",
+        "count": 10,
+        "btnType": 1,
+        "value": "30"
+       },
+       {
+        "name": "32",
+        "count": 12,
+        "btnType": 1,
+        "value": "32"
+       },
+       {
+        "name": "34",
+        "count": 12,
+        "btnType": 1,
+        "value": "34"
+       },
+       {
+        "name": "36",
+        "count": 22,
+        "btnType": 1,
+        "value": "36"
+       },
+       {
+        "name": "38",
+        "count": 10,
+        "btnType": 1,
+        "value": "38"
+       },
+       {
+        "name": "40",
+        "count": 24,
+        "btnType": 1,
+        "value": "40"
+       },
+       {
+        "name": "44",
+        "count": 14,
+        "btnType": 1,
+        "value": "44"
+       },
+       {
+        "name": "48",
+        "count": 12,
+        "btnType": 1,
+        "value": "48"
+       }
+      ],
+      "nested": false,
+      "key": "clothingSizes",
+      "unfold": true
+     }
+    ],
+    "key": "sizeProperties",
+    "unfold": true
+   },
+   {
+    "module": "fit_type",
+    "name": "Gender",
+    "defaultShow": true,
+    "type": 2,
+    "items": [
+     {
+      "name": "Unisex",
+      "count": 1188,
+      "btnType": 1,
+      "value": "1"
+     },
+     {
+      "name": "Men's",
+      "count": 3922,
+      "btnType": 1,
+      "value": "2"
+     },
+     {
+      "name": "Women's",
+      "count": 1890,
+      "btnType": 1,
+      "value": "3"
+     }
+    ],
+    "nested": false,
+    "key": "fitIds",
+    "unfold": true
+   },
+   {
+    "module": "category",
+    "name": "Category",
+    "defaultShow": true,
+    "items": [],
+    "nested": true,
+    "nestedFacets": [
+     {
+      "module": "l3_category_group_by_l1_500000091",
+      "name": "Sneakers",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000091",
+      "items": [
+       {
+        "name": "All",
+        "count": 0,
+        "btnType": 2,
+        "value": "500000091"
+       },
+       {
+        "name": "Skateboarding",
+        "count": 272,
+        "btnType": 1,
+        "value": "500000371"
+       },
+       {
+        "name": "Running",
+        "count": 413,
+        "btnType": 1,
+        "value": "500000375"
+       },
+       {
+        "name": "Basketball",
+        "count": 161,
+        "btnType": 1,
+        "value": "500000369"
+       },
+       {
+        "name": "Lifestyle",
+        "count": 117,
+        "btnType": 1,
+        "value": "500000373"
+       },
+       {
+        "name": "Cleats",
+        "count": 89,
+        "btnType": 1,
+        "value": "500000379"
+       },
+       {
+        "name": "Training",
+        "count": 88,
+        "btnType": 1,
+        "value": "500000377"
+       },
+       {
+        "name": "Outdoors",
+        "count": 5,
+        "btnType": 1,
+        "value": "500000381"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     },
+     {
+      "module": "l3_category_group_by_l1_500000125",
+      "name": "Apparel",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000125",
+      "items": [
+       {
+        "name": "All",
+        "count": 0,
+        "btnType": 2,
+        "value": "500000125"
+       },
+       {
+        "name": "Down",
+        "count": 11,
+        "btnType": 1,
+        "value": "500000269"
+       },
+       {
+        "name": "Jackets",
+        "count": 162,
+        "btnType": 1,
+        "value": "500000274"
+       },
+       {
+        "name": "Sweatpants",
+        "count": 98,
+        "btnType": 1,
+        "value": "500000292"
+       },
+       {
+        "name": "T-Shirts",
+        "count": 613,
+        "btnType": 1,
+        "value": "500000281"
+       },
+       {
+        "name": "Sweatshirts & Hoodies",
+        "count": 276,
+        "btnType": 1,
+        "value": "500000264"
+       },
+       {
+        "name": "Sports Bottoms",
+        "count": 83,
+        "btnType": 1,
+        "value": "500000304"
+       },
+       {
+        "name": "Jerseys",
+        "count": 146,
+        "btnType": 1,
+        "value": "500000303"
+       },
+       {
+        "name": "Padded Coats",
+        "count": 13,
+        "btnType": 1,
+        "value": "500000270"
+       },
+       {
+        "name": "Chinos",
+        "count": 64,
+        "btnType": 1,
+        "value": "500000290"
+       },
+       {
+        "name": "Shorts",
+        "count": 111,
+        "btnType": 1,
+        "value": "500000295"
+       },
+       {
+        "name": "Sports Tops",
+        "count": 57,
+        "btnType": 1,
+        "value": "500000306"
+       },
+       {
+        "name": "Vests & Tank Tops",
+        "count": 48,
+        "btnType": 1,
+        "value": "500000282"
+       },
+       {
+        "name": "Socks",
+        "count": 27,
+        "btnType": 1,
+        "value": "500000310"
+       },
+       {
+        "name": "Cargo Pants",
+        "count": 9,
+        "btnType": 1,
+        "value": "500000289"
+       },
+       {
+        "name": "Sweaters & Knitwear",
+        "count": 6,
+        "btnType": 1,
+        "value": "500000277"
+       },
+       {
+        "name": "Shirts & Blouses",
+        "count": 10,
+        "btnType": 1,
+        "value": "500000280"
+       },
+       {
+        "name": "Sports Underwear",
+        "count": 34,
+        "btnType": 1,
+        "value": "500000307"
+       },
+       {
+        "name": "Waistcoats & Gilets",
+        "count": 15,
+        "btnType": 1,
+        "value": "500000268"
+       },
+       {
+        "name": "Skirts",
+        "count": 8,
+        "btnType": 1,
+        "value": "500000296"
+       },
+       {
+        "name": "Sports Sets",
+        "count": 100,
+        "btnType": 1,
+        "value": "500000305"
+       },
+       {
+        "name": "Jumpsuits & Overalls",
+        "count": 6,
+        "btnType": 1,
+        "value": "500000300"
+       },
+       {
+        "name": "Underwear",
+        "count": 12,
+        "btnType": 1,
+        "value": "500000311"
+       },
+       {
+        "name": "Matching Sets",
+        "count": 14,
+        "btnType": 1,
+        "value": "500000301"
+       },
+       {
+        "name": "Polo Shirts",
+        "count": 37,
+        "btnType": 1,
+        "value": "500000279"
+       },
+       {
+        "name": "Leggings",
+        "count": 11,
+        "btnType": 1,
+        "value": "500000291"
+       },
+       {
+        "name": "Baseball Jackets",
+        "count": 18,
+        "btnType": 1,
+        "value": "500000271"
+       },
+       {
+        "name": "Swimsuits",
+        "count": 5,
+        "btnType": 1,
+        "value": "500000314"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     },
+     {
+      "module": "l3_category_group_by_l1_500000178",
+      "name": "Bags",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000178",
+      "items": [
+       {
+        "name": "All",
+        "count": 0,
+        "btnType": 2,
+        "value": "500000178"
+       },
+       {
+        "name": "Backpacks",
+        "count": 48,
+        "btnType": 1,
+        "value": "500000322"
+       },
+       {
+        "name": "Duffles",
+        "count": 12,
+        "btnType": 1,
+        "value": "500000328"
+       },
+       {
+        "name": "Crossbody Bags",
+        "count": 8,
+        "btnType": 1,
+        "value": "500000320"
+       },
+       {
+        "name": "Bum Bags & Belt Bags",
+        "count": 13,
+        "btnType": 1,
+        "value": "500000324"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     },
+     {
+      "module": "l3_category_group_by_l1",
+      "name": "Shoes",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000106",
+      "items": [
+       {
+        "name": "Flip Flops",
+        "count": 19,
+        "btnType": 1,
+        "value": "500000397"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     },
+     {
+      "module": "l3_category_group_by_l1_500000196",
+      "name": "Accessories",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000196",
+      "items": [
+       {
+        "name": "All",
+        "count": 0,
+        "btnType": 2,
+        "value": "500000196"
+       },
+       {
+        "name": "Peaked Caps",
+        "count": 61,
+        "btnType": 1,
+        "value": "500000343"
+       },
+       {
+        "name": "Beanies",
+        "count": 15,
+        "btnType": 1,
+        "value": "500000342"
+       },
+       {
+        "name": "Hair Accessories",
+        "count": 8,
+        "btnType": 1,
+        "value": "500000363"
+       },
+       {
+        "name": "Gloves",
+        "count": 6,
+        "btnType": 1,
+        "value": "500000349"
+       },
+       {
+        "name": "Caps",
+        "count": 18,
+        "btnType": 1,
+        "value": "500000341"
+       },
+       {
+        "name": "Bucket Hats",
+        "count": 6,
+        "btnType": 1,
+        "value": "500000344"
+       },
+       {
+        "name": "Glasses & Frames",
+        "count": 7,
+        "btnType": 1,
+        "value": "500000352"
+       },
+       {
+        "name": "Sunglasses",
+        "count": 12,
+        "btnType": 1,
+        "value": "500000351"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     }
+    ],
+    "key": "frontCategoryIds",
+    "unfold": true
+   },
+   {
+    "module": "series",
+    "name": "Collection",
+    "defaultShow": true,
+    "type": 2,
+    "items": [
+     {
+      "name": "Dunk",
+      "count": 51,
+      "btnType": 1,
+      "value": "1000827"
+     },
+     {
+      "name": "Air Force 1",
+      "count": 90,
+      "btnType": 1,
+      "value": "1000681"
+     },
+     {
+      "name": "WINDRUNNER",
+      "count": 9,
+      "btnType": 1,
+      "value": "1076815"
+     },
+     {
+      "name": "Dri-Fit",
+      "count": 75,
+      "btnType": 1,
+      "value": "1025838"
+     },
+     {
+      "name": "Sportswear",
+      "count": 64,
+      "btnType": 1,
+      "value": "1020537"
+     },
+     {
+      "name": "Dunk SB",
+      "count": 14,
+      "btnType": 1,
+      "value": "1000871"
+     },
+     {
+      "name": "Blazer",
+      "count": 10,
+      "btnType": 1,
+      "value": "1000825"
+     },
+     {
+      "name": "Vomero 5",
+      "count": 8,
+      "btnType": 1,
+      "value": "1072548"
+     },
+     {
+      "name": "Air Max 97",
+      "count": 9,
+      "btnType": 1,
+      "value": "1000146"
+     },
+     {
+      "name": "Vomero 18",
+      "count": 5,
+      "btnType": 1,
+      "value": "1069451"
+     },
+     {
+      "name": "Sportswear Essentials",
+      "count": 15,
+      "btnType": 1,
+      "value": "1025550"
+     },
+     {
+      "name": "Heritage",
+      "count": 13,
+      "btnType": 1,
+      "value": "1009253"
+     },
+     {
+      "name": "ACG",
+      "count": 29,
+      "btnType": 1,
+      "value": "444"
+     },
+     {
+      "name": "Dunk High",
+      "count": 8,
+      "btnType": 1,
+      "value": "1000826"
+     },
+     {
+      "name": "Solo Swoosh",
+      "count": 7,
+      "btnType": 1,
+      "value": "1038313"
+     },
+     {
+      "name": "Air Max 90",
+      "count": 32,
+      "btnType": 1,
+      "value": "1000149"
+     },
+     {
+      "name": "Air Max 270",
+      "count": 8,
+      "btnType": 1,
+      "value": "1000151"
+     },
+     {
+      "name": "Air Max 1",
+      "count": 13,
+      "btnType": 1,
+      "value": "1000154"
+     },
+     {
+      "name": "Therma-FIT",
+      "count": 8,
+      "btnType": 1,
+      "value": "1029679"
+     },
+     {
+      "name": "NBA",
+      "count": 5,
+      "btnType": 1,
+      "value": "1019157"
+     },
+     {
+      "name": "Sportswear Club",
+      "count": 22,
+      "btnType": 1,
+      "value": "1029822"
+     },
+     {
+      "name": "Swoosh",
+      "count": 16,
+      "btnType": 1,
+      "value": "1029829"
+     },
+     {
+      "name": "Nike clothing",
+      "count": 33,
+      "btnType": 1,
+      "value": "321"
+     },
+     {
+      "name": "Air Max 95",
+      "count": 12,
+      "btnType": 1,
+      "value": "1000148"
+     },
+     {
+      "name": "Max90",
+      "count": 7,
+      "btnType": 1,
+      "value": "1029700"
+     },
+     {
+      "name": "Club",
+      "count": 17,
+      "btnType": 1,
+      "value": "1029699"
+     },
+     {
+      "name": "Air Huarache",
+      "count": 11,
+      "btnType": 1,
+      "value": "1016766"
+     },
+     {
+      "name": "SB",
+      "count": 5,
+      "btnType": 1,
+      "value": "1029680"
+     },
+     {
+      "name": "Pro",
+      "count": 8,
+      "btnType": 1,
+      "value": "1029828"
+     },
+     {
+      "name": "Air Max Plus",
+      "count": 13,
+      "btnType": 1,
+      "value": "1000158"
+     },
+     {
+      "name": "Sportswear Tech Fleece",
+      "count": 5,
+      "btnType": 1,
+      "value": "1029682"
+     },
+     {
+      "name": "SB Stefan Janoski",
+      "count": 8,
+      "btnType": 1,
+      "value": "530"
+     },
+     {
+      "name": "Tanjun",
+      "count": 5,
+      "btnType": 1,
+      "value": "868"
+     },
+     {
+      "name": "College",
+      "count": 17,
+      "btnType": 1,
+      "value": "1029838"
+     },
+     {
+      "name": "NFL",
+      "count": 39,
+      "btnType": 1,
+      "value": "1026052"
+     },
+     {
+      "name": "Nike X MLB",
+      "count": 13,
+      "btnType": 1,
+      "value": "1019566"
+     },
+     {
+      "name": "Dri-Fit College",
+      "count": 8,
+      "btnType": 1,
+      "value": "1029824"
+     },
+     {
+      "name": " Sportswear Phoenix Fleece",
+      "count": 6,
+      "btnType": 1,
+      "value": "1029683"
+     }
+    ],
+    "nested": false,
+    "key": "frontSeries",
+    "unfold": true
+   },
+   {
+    "module": "main_color",
+    "name": "Color",
+    "defaultShow": true,
+    "type": 2,
+    "items": [
+     {
+      "name": "Beige",
+      "count": 82,
+      "label": "#FBF2D3",
+      "btnType": 1,
+      "value": "Beige"
+     },
+     {
+      "name": "Black",
+      "count": 600,
+      "label": "#14151A",
+      "btnType": 1,
+      "value": "Black"
+     },
+     {
+      "name": "Blue",
+      "count": 232,
+      "label": "#3D86E7",
+      "btnType": 1,
+      "value": "Blue"
+     },
+     {
+      "name": "Brown",
+      "count": 88,
+      "label": "#845F57",
+      "btnType": 1,
+      "value": "Brown"
+     },
+     {
+      "name": "Cyan",
+      "count": 8,
+      "label": "#8EF1F1",
+      "btnType": 1,
+      "value": "Cyan"
+     },
+     {
+      "name": "Gold",
+      "count": 12,
+      "labelUrl": "https://cdn-img.poizonapp.com/node-common/51e4e13d-b754-3d20-0cce-21566625d831-36-36.jpeg",
+      "btnType": 1,
+      "value": "Gold"
+     },
+     {
+      "name": "Gray",
+      "count": 244,
+      "label": "#D7D5CA",
+      "btnType": 1,
+      "value": "Gray"
+     },
+     {
+      "name": "Green",
+      "count": 168,
+      "label": "#78BB53",
+      "btnType": 1,
+      "value": "Green"
+     },
+     {
+      "name": "Orange",
+      "count": 36,
+      "label": "#FF9500",
+      "btnType": 1,
+      "value": "Orange"
+     },
+     {
+      "name": "Pink",
+      "count": 134,
+      "label": "#F6AFCC",
+      "btnType": 1,
+      "value": "Pink"
+     },
+     {
+      "name": "Purple",
+      "count": 62,
+      "label": "#C361C3",
+      "btnType": 1,
+      "value": "Purple"
+     },
+     {
+      "name": "Red",
+      "count": 162,
+      "label": "#E73A4B",
+      "btnType": 1,
+      "value": "Red"
+     },
+     {
+      "name": "Silver",
+      "count": 28,
+      "labelUrl": "https://cdn-img.poizonapp.com/node-common/b8c56b22-fa7a-5b26-f0bb-b7438ba0ef59-36-36.jpeg",
+      "btnType": 1,
+      "value": "Silver"
+     },
+     {
+      "name": "White",
+      "count": 652,
+      "label": "#FFFFFF",
+      "btnType": 1,
+      "value": "White"
+     },
+     {
+      "name": "Yellow",
+      "count": 64,
+      "label": "#FFEC5B",
+      "btnType": 1,
+      "value": "Yellow"
+     }
+    ],
+    "nested": false,
+    "key": "mainColor",
+    "unfold": true
+   },
+   {
+    "module": "price_range",
+    "name": "Price",
+    "defaultShow": true,
+    "type": 1,
+    "items": [
+     {
+      "name": "$ Low",
+      "count": 0,
+      "btnType": 1,
+      "value": ""
+     },
+     {
+      "name": "$ High",
+      "count": 0,
+      "btnType": 1,
+      "value": ""
+     }
+    ],
+    "nested": false,
+    "key": "priceRange",
+    "unfold": true
+   },
+   {
+    "module": "brand",
+    "name": "Brands",
+    "defaultShow": true,
+    "items": [],
+    "nested": true,
+    "nestedFacets": [
+     {
+      "module": "featured_brands",
+      "name": "Featured",
+      "defaultShow": true,
+      "type": 2,
+      "items": [
+       {
+        "name": "Nike",
+        "count": 3498,
+        "btnType": 1,
+        "value": "144"
+       },
+       {
+        "name": "Cav Empt",
+        "count": 1,
+        "btnType": 1,
+        "value": "10021"
+       },
+       {
+        "name": "Travis Scott",
+        "count": 1,
+        "btnType": 1,
+        "value": "1000642"
+       }
+      ],
+      "nested": false,
+      "key": "brandIds",
+      "unfold": true
+     },
+     {
+      "module": "all_brands",
+      "name": "All",
+      "defaultShow": true,
+      "items": [],
+      "nested": true,
+      "nestedFacets": [
+       {
+        "module": "brand_group_first_letter_C",
+        "name": "C",
+        "defaultShow": true,
+        "type": 2,
+        "items": [
+         {
+          "name": "Cav Empt",
+          "count": 1,
+          "btnType": 1,
+          "value": "10021"
+         }
+        ],
+        "nested": false,
+        "key": "brandIds",
+        "unfold": true
+       },
+       {
+        "module": "brand_group_first_letter_N",
+        "name": "N",
+        "defaultShow": true,
+        "type": 2,
+        "items": [
+         {
+          "name": "Nike",
+          "count": 3498,
+          "btnType": 1,
+          "value": "144"
+         }
+        ],
+        "nested": false,
+        "key": "brandIds",
+        "unfold": true
+       },
+       {
+        "module": "brand_group_first_letter_T",
+        "name": "T",
+        "defaultShow": true,
+        "type": 2,
+        "items": [
+         {
+          "name": "Travis Scott",
+          "count": 1,
+          "btnType": 1,
+          "value": "1000642"
+         }
+        ],
+        "nested": false,
+        "key": "brandIds",
+        "unfold": true
+       }
+      ],
+      "key": "brandIds",
+      "unfold": true
+     }
+    ],
+    "key": "brandIds",
+    "unfold": true
+   }
+  ],
+  "showFavoriteSwitch": true,
+  "facets": [
+   {
+    "name": "Category",
+    "type": 2,
+    "items": [
+     {
+      "name": "Skateboarding",
+      "count": 271,
+      "value": "500000371"
+     },
+     {
+      "name": "Running",
+      "count": 412,
+      "value": "500000375"
+     },
+     {
+      "name": "Basketball",
+      "count": 161,
+      "value": "500000369"
+     },
+     {
+      "name": "Down",
+      "count": 11,
+      "value": "500000269"
+     },
+     {
+      "name": "Lifestyle",
+      "count": 118,
+      "value": "500000373"
+     },
+     {
+      "name": "Jackets",
+      "count": 157,
+      "value": "500000274"
+     },
+     {
+      "name": "Backpacks",
+      "count": 49,
+      "value": "500000322"
+     },
+     {
+      "name": "Sweatpants",
+      "count": 99,
+      "value": "500000292"
+     },
+     {
+      "name": "T-Shirts",
+      "count": 611,
+      "value": "500000281"
+     },
+     {
+      "name": "Sweatshirts & Hoodies",
+      "count": 276,
+      "value": "500000264"
+     },
+     {
+      "name": "Cleats",
+      "count": 88,
+      "value": "500000379"
+     },
+     {
+      "name": "Sports Bottoms",
+      "count": 84,
+      "value": "500000304"
+     },
+     {
+      "name": "Jerseys",
+      "count": 148,
+      "value": "500000303"
+     },
+     {
+      "name": "Flip Flops",
+      "count": 19,
+      "value": "500000397"
+     },
+     {
+      "name": "Padded Coats",
+      "count": 13,
+      "value": "500000270"
+     },
+     {
+      "name": "Chinos",
+      "count": 64,
+      "value": "500000290"
+     },
+     {
+      "name": "Shorts",
+      "count": 112,
+      "value": "500000295"
+     },
+     {
+      "name": "Sports Tops",
+      "count": 54,
+      "value": "500000306"
+     },
+     {
+      "name": "Training",
+      "count": 86,
+      "value": "500000377"
+     },
+     {
+      "name": "Vests & Tank Tops",
+      "count": 47,
+      "value": "500000282"
+     },
+     {
+      "name": "Socks",
+      "count": 26,
+      "value": "500000310"
+     },
+     {
+      "name": "Outdoors",
+      "count": 5,
+      "value": "500000381"
+     },
+     {
+      "name": "Duffles",
+      "count": 12,
+      "value": "500000328"
+     },
+     {
+      "name": "Cargo Pants",
+      "count": 10,
+      "value": "500000289"
+     },
+     {
+      "name": "Crossbody Bags",
+      "count": 8,
+      "value": "500000320"
+     },
+     {
+      "name": "Sweaters & Knitwear",
+      "count": 6,
+      "value": "500000277"
+     },
+     {
+      "name": "Peaked Caps",
+      "count": 61,
+      "value": "500000343"
+     },
+     {
+      "name": "Shirts & Blouses",
+      "count": 10,
+      "value": "500000280"
+     },
+     {
+      "name": "Sports Underwear",
+      "count": 35,
+      "value": "500000307"
+     },
+     {
+      "name": "Waistcoats & Gilets",
+      "count": 15,
+      "value": "500000268"
+     },
+     {
+      "name": "Bum Bags & Belt Bags",
+      "count": 13,
+      "value": "500000324"
+     },
+     {
+      "name": "Beanies",
+      "count": 14,
+      "value": "500000342"
+     },
+     {
+      "name": "Skirts",
+      "count": 7,
+      "value": "500000296"
+     },
+     {
+      "name": "Hair Accessories",
+      "count": 8,
+      "value": "500000363"
+     },
+     {
+      "name": "Sports Sets",
+      "count": 104,
+      "value": "500000305"
+     },
+     {
+      "name": "Underwear",
+      "count": 12,
+      "value": "500000311"
+     },
+     {
+      "name": "Matching Sets",
+      "count": 14,
+      "value": "500000301"
+     },
+     {
+      "name": "Gloves",
+      "count": 6,
+      "value": "500000349"
+     },
+     {
+      "name": "Caps",
+      "count": 18,
+      "value": "500000341"
+     },
+     {
+      "name": "Polo Shirts",
+      "count": 37,
+      "value": "500000279"
+     },
+     {
+      "name": "Bucket Hats",
+      "count": 6,
+      "value": "500000344"
+     },
+     {
+      "name": "Glasses & Frames",
+      "count": 7,
+      "value": "500000352"
+     },
+     {
+      "name": "Sunglasses",
+      "count": 12,
+      "value": "500000351"
+     },
+     {
+      "name": "Leggings",
+      "count": 12,
+      "value": "500000291"
+     },
+     {
+      "name": "Baseball Jackets",
+      "count": 18,
+      "value": "500000271"
+     },
+     {
+      "name": "Swimsuits",
+      "count": 5,
+      "value": "500000314"
+     }
+    ],
+    "key": "frontCategoryIds",
+    "unfold": true
+   },
+   {
+    "name": "Brands",
+    "type": 2,
+    "items": [
+     {
+      "name": "Nike",
+      "count": 3498,
+      "value": "144"
+     },
+     {
+      "name": "Cav Empt",
+      "count": 1,
+      "value": "10021"
+     },
+     {
+      "name": "Travis Scott",
+      "count": 1,
+      "value": "1000642"
+     }
+    ],
+    "key": "brandIds",
+    "unfold": true
+   },
+   {
+    "name": "Gender",
+    "type": 2,
+    "items": [
+     {
+      "name": "Unisex",
+      "count": 1178,
+      "value": "1"
+     },
+     {
+      "name": "Men",
+      "count": 3926,
+      "value": "2"
+     },
+     {
+      "name": "Women",
+      "count": 1896,
+      "value": "3"
+     }
+    ],
+    "key": "fitIds",
+    "unfold": true
+   },
+   {
+    "name": "Shoes",
+    "type": 2,
+    "items": [
+     {
+      "name": "220",
+      "count": 202,
+      "value": "220"
+     },
+     {
+      "name": "225",
+      "count": 260,
+      "value": "225"
+     },
+     {
+      "name": "230",
+      "count": 356,
+      "value": "230"
+     },
+     {
+      "name": "235",
+      "count": 222,
+      "value": "235"
+     },
+     {
+      "name": "240",
+      "count": 264,
+      "value": "240"
+     },
+     {
+      "name": "245",
+      "count": 576,
+      "value": "245"
+     },
+     {
+      "name": "250",
+      "count": 676,
+      "value": "250"
+     },
+     {
+      "name": "255",
+      "count": 644,
+      "value": "255"
+     },
+     {
+      "name": "260",
+      "count": 682,
+      "value": "260"
+     },
+     {
+      "name": "265",
+      "count": 660,
+      "value": "265"
+     },
+     {
+      "name": "270",
+      "count": 704,
+      "value": "270"
+     },
+     {
+      "name": "275",
+      "count": 606,
+      "value": "275"
+     },
+     {
+      "name": "280",
+      "count": 610,
+      "value": "280"
+     },
+     {
+      "name": "285",
+      "count": 544,
+      "value": "285"
+     },
+     {
+      "name": "290",
+      "count": 488,
+      "value": "290"
+     },
+     {
+      "name": "295",
+      "count": 210,
+      "value": "295"
+     },
+     {
+      "name": "300",
+      "count": 350,
+      "value": "300"
+     },
+     {
+      "name": "305",
+      "count": 76,
+      "value": "305"
+     },
+     {
+      "name": "310",
+      "count": 198,
+      "value": "310"
+     },
+     {
+      "name": "315",
+      "count": 14,
+      "value": "315"
+     },
+     {
+      "name": "320",
+      "count": 64,
+      "value": "320"
+     },
+     {
+      "name": "330",
+      "count": 56,
+      "value": "330"
+     },
+     {
+      "name": "360",
+      "count": 6,
+      "value": "360"
+     }
+    ],
+    "key": "shoesSizes",
+    "unfold": true
+   },
+   {
+    "name": "Apparel",
+    "type": 2,
+    "items": [
+     {
+      "name": "2XS",
+      "count": 8,
+      "value": "2XS"
+     },
+     {
+      "name": "XXS",
+      "count": 8,
+      "value": "XXS"
+     },
+     {
+      "name": "XS",
+      "count": 252,
+      "value": "XS"
+     },
+     {
+      "name": "S",
+      "count": 694,
+      "value": "S"
+     },
+     {
+      "name": "M",
+      "count": 818,
+      "value": "M"
+     },
+     {
+      "name": "L",
+      "count": 810,
+      "value": "L"
+     },
+     {
+      "name": "XL",
+      "count": 754,
+      "value": "XL"
+     },
+     {
+      "name": "2XL",
+      "count": 254,
+      "value": "2XL"
+     },
+     {
+      "name": "XXL",
+      "count": 266,
+      "value": "XXL"
+     },
+     {
+      "name": "3XL",
+      "count": 90,
+      "value": "3XL"
+     },
+     {
+      "name": "XXXL",
+      "count": 64,
+      "value": "XXXL"
+     },
+     {
+      "name": "4XL",
+      "count": 18,
+      "value": "4XL"
+     },
+     {
+      "name": "XXXXL",
+      "count": 28,
+      "value": "XXXXL"
+     },
+     {
+      "name": "30",
+      "count": 6,
+      "value": "30"
+     },
+     {
+      "name": "32",
+      "count": 6,
+      "value": "32"
+     },
+     {
+      "name": "34",
+      "count": 6,
+      "value": "34"
+     },
+     {
+      "name": "36",
+      "count": 8,
+      "value": "36"
+     }
+    ],
+    "key": "clothingSizes",
+    "unfold": true
+   },
+   {
+    "name": "Price",
+    "type": 1,
+    "items": [
+     {
+      "name": "0원",
+      "count": 0,
+      "value": "0"
+     },
+     {
+      "name": "4,391,592원",
+      "count": 0,
+      "value": "4391592"
+     }
+    ],
+    "key": "priceRange",
+    "unfold": true
+   }
+  ],
+  "facetCountInfo": {
+   "hitsCount": 1200,
+   "hitsCountText": "60K",
+   "hitsMax": true,
+   "hitsCountDisplayText": "View 60K items"
+  },
+  "total": 1200,
+  "requestId": "33613656eac4823d",
+  "spuList": [
+   {
+    "saleTag": "36 sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "15,170원",
+     "money": {
+      "amount": "15170",
+      "minUnitVal": 15170,
+      "currency": "KRW"
+     },
+     "amountText": "15,170",
+     "sign": "+",
+     "absText": "15,170"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_74682987.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Knee High Socks Women's World Indigo",
+    "categoryName": "Knee-High Socks",
+    "articleNumber": "SK0047-482",
+    "currency": "KRW",
+    "skuId": 987160518,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240819/7282a367aa6d427496170fd0319fd394.jpg",
+    "url": "/product/nike-women-s-knee-high-socks-74682987",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 74682987,
+    "sellDate": 1602691200000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003051,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing Accessories > Hair Accessories > Ponytail Holders",
+    "saleTag": "123 sold",
+    "level2CategoryName": "Hair Accessories",
+    "salesTags": [],
+    "level1CategoryName": "Fashion Accessories, Eyewear & Apparel Accessories",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "15,650원",
+     "money": {
+      "amount": "15650",
+      "minUnitVal": 15650,
+      "currency": "KRW"
+     },
+     "amountText": "15,650",
+     "sign": "+",
+     "absText": "15,650"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_59915442.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Hair Ties Unisex",
+    "categoryName": "Hair Ties",
+    "articleNumber": "CZ0545-639",
+    "currency": "KRW",
+    "skuId": 873770370,
+    "level1CategoryId": 92,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240411/2d67ab0bc7984bc687269e5f478bf03d.jpg",
+    "url": "/product/nike-hair-ties-unisex-59915442",
+    "displayRecommendLabels": [],
+    "contentCategory": 1000078,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 59915442,
+    "sellDate": 1633017600000,
+    "level2CategoryId": 102,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1000078,
+    "status": 1
+   },
+   {
+    "saleTag": "171 sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "15,710원",
+     "money": {
+      "amount": "15710",
+      "minUnitVal": 15710,
+      "currency": "KRW"
+     },
+     "amountText": "15,710",
+     "sign": "+",
+     "absText": "15,710"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_67408474.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Women's Sheer Crew Socks 1 Pair",
+    "categoryName": "Crew Socks",
+    "articleNumber": "DV5701-100",
+    "currency": "KRW",
+    "skuId": 927202358,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240820/da9be44ef34c4c449c3ade834bf15ddb.jpg",
+    "url": "/product/nike-women-s-sheer-crew-socks-1-pair-67408474",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 67408474,
+    "sellDate": 1675180800000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "saleTag": "487 sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "15,730원",
+     "money": {
+      "amount": "15730",
+      "minUnitVal": 15730,
+      "currency": "KRW"
+     },
+     "amountText": "15,730",
+     "sign": "+",
+     "absText": "15,730"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60383296.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Unisex Crew Socks",
+    "categoryName": "Crew Socks",
+    "articleNumber": "DH4058-550",
+    "currency": "KRW",
+    "skuId": 877331003,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240807/b100651b583c41fe8f0394445de0185f.jpg",
+    "url": "/product/nike-unisex-mid-calf-socks-60383296",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60383296,
+    "sellDate": 1612108800000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "saleTag": "5.9K sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "15,900원",
+     "money": {
+      "amount": "15900",
+      "minUnitVal": 15900,
+      "currency": "KRW"
+     },
+     "amountText": "15,900",
+     "sign": "+",
+     "absText": "15,900"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60841985.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Basketball Socks All Unisex Black Couple's",
+    "categoryName": "Basketball Socks",
+    "articleNumber": "SX7625-013",
+    "currency": "KRW",
+    "skuId": 880733626,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240806/5691af1aab394caeb73a3db7544cdc89.jpg",
+    "url": "/product/nike-basketball-socks-all-unisex-black-60841985",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60841985,
+    "sellDate": 1588262400000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003077,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing Accessories > Hair Accessories > Ponytail Holders",
+    "saleTag": "186 sold",
+    "level2CategoryName": "Hair Accessories",
+    "salesTags": [],
+    "level1CategoryName": "Fashion Accessories, Eyewear & Apparel Accessories",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "15,990원",
+     "money": {
+      "amount": "15990",
+      "minUnitVal": 15990,
+      "currency": "KRW"
+     },
+     "amountText": "15,990",
+     "sign": "+",
+     "absText": "15,990"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60292163.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Bowknot Polyester Hair Tie Hair Band Women's University Red/White",
+    "categoryName": "Hair Ties",
+    "articleNumber": "CZ0545-657",
+    "currency": "KRW",
+    "skuId": 876670796,
+    "level1CategoryId": 92,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240411/ea4b4e56b33346c3bf4d45525673ec34.jpg",
+    "url": "/product/nike-polyester-hair-tie-hair-band-women-s-university-red-white-60292163",
+    "displayRecommendLabels": [],
+    "contentCategory": 1000078,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60292163,
+    "sellDate": 1634227200000,
+    "level2CategoryId": 102,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1000078,
+    "status": 1
+   },
+   {
+    "saleTag": "17 sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "15,990원",
+     "money": {
+      "amount": "15990",
+      "minUnitVal": 15990,
+      "currency": "KRW"
+     },
+     "amountText": "15,990",
+     "sign": "+",
+     "absText": "15,990"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_618083573.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0,2-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Everyday Essentials Fair Isle Crew Socks 1 Pair",
+    "categoryName": "Crew Socks",
+    "articleNumber": "FZ3071-113",
+    "currency": "KRW",
+    "skuId": 2042856917,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240810/e8afbb311166440d81643f41fa726d4b.jpg",
+    "url": "/product/nike-everyday-essentials-fair-isle-crew-socks-1-pair-618083573",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 618083573,
+    "sellDate": 1714492800000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "saleTag": "2.8K sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "16,240원",
+     "money": {
+      "amount": "16240",
+      "minUnitVal": 16240,
+      "currency": "KRW"
+     },
+     "amountText": "16,240",
+     "sign": "+",
+     "absText": "16,240"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_588356036.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Crew Socks Men's 1 Pack Geode Water Duck Cyan/Ice Jadeite Green",
+    "categoryName": "Crew Socks",
+    "articleNumber": "DH4058-302",
+    "currency": "KRW",
+    "skuId": 1631111767,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240318/30c2bf15750645b59999375b4ce585db.jpg",
+    "url": "/product/nike-mid-calf-socks-men-s-1-pack-crystal-cave-water-duck-cyan-ice-emerald-green-588356036",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 588356036,
+    "sellDate": 1651334400000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "saleTag": "44 sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "16,710원",
+     "money": {
+      "amount": "16710",
+      "minUnitVal": 16710,
+      "currency": "KRW"
+     },
+     "amountText": "16,710",
+     "sign": "+",
+     "absText": "16,710"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300004506880734.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Everyday Plus Cushioned Crew Socks 1 Pair",
+    "categoryName": "Crew Socks",
+    "articleNumber": "IB2285-010",
+    "currency": "KRW",
+    "skuId": 8300082137880734,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250407/0753d9d920be4e279f2c0d6d6295bd12.jpg",
+    "url": "/product/nike-everyday-plus-cushioned-crew-socks-1-pair-8300004506880734",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300004506880734,
+    "sellDate": 0,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "saleTag": "1K sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "17,020원",
+     "money": {
+      "amount": "17020",
+      "minUnitVal": 17020,
+      "currency": "KRW"
+     },
+     "amountText": "17,020",
+     "sign": "+",
+     "absText": "17,020"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_59327793.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Everyday Essentials Crew Socks Unisex 1 Pack Coconut Milk Couple's",
+    "categoryName": "Crew Socks",
+    "articleNumber": "DQ0788-219",
+    "currency": "KRW",
+    "skuId": 869726775,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240807/e8b080a077144545ae59a021360d1b3e.png",
+    "url": "/product/nike-everyday-essentials-crew-mid-calf-socks-unisex-1-pack-coconut-milk-59327793",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 59327793,
+    "sellDate": 1651334400000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "saleTag": "51 sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "17,320원",
+     "money": {
+      "amount": "17320",
+      "minUnitVal": 17320,
+      "currency": "KRW"
+     },
+     "amountText": "17,320",
+     "sign": "+",
+     "absText": "17,320"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_575234481.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Men's Knee-High Socks",
+    "categoryName": "Knee-High Socks",
+    "articleNumber": "DR9994-213",
+    "currency": "KRW",
+    "skuId": 1492234284,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20231017/7ec8a6dba93047eea02a4781dc7fa82d.jpg",
+    "url": "/product/nike-men-s-knee-high-socks-575234481",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 575234481,
+    "sellDate": 1682784000000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003051,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing Accessories > Hair Accessories > Ponytail Holders",
+    "saleTag": "19K sold",
+    "level2CategoryName": "Hair Accessories",
+    "salesTags": [],
+    "level1CategoryName": "Fashion Accessories, Eyewear & Apparel Accessories",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "17,410원",
+     "money": {
+      "amount": "17410",
+      "minUnitVal": 17410,
+      "currency": "KRW"
+     },
+     "amountText": "17,410",
+     "sign": "+",
+     "absText": "17,410"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60790606.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Hair Bands Women's Purple/White",
+    "categoryName": "Hair Ties",
+    "articleNumber": "CZ0545-524/N1001764524OS",
+    "currency": "KRW",
+    "skuId": 880325226,
+    "level1CategoryId": 92,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240411/fdd0461064e44eea9a6afdf169cbb230.jpg",
+    "url": "/product/nike-hair-bands-women-s-purple-white-60790606",
+    "displayRecommendLabels": [],
+    "contentCategory": 1000078,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60790606,
+    "sellDate": 1593532800000,
+    "level2CategoryId": 102,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1000078,
+    "status": 1
+   },
+   {
+    "saleTag": "",
+    "level2CategoryName": "Cups, Water Bottles & Kettles",
+    "salesTags": [],
+    "level1CategoryName": "Kitchen Cookware & Tableware",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "17,600원",
+     "money": {
+      "amount": "17600",
+      "minUnitVal": 17600,
+      "currency": "KRW"
+     },
+     "amountText": "17,600",
+     "sign": "+",
+     "absText": "17,600"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300038734765366.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Sports Water Bottles",
+    "categoryName": "Sports Water Bottles",
+    "articleNumber": "FQ1267-093",
+    "currency": "KRW",
+    "skuId": 8300774645775366,
+    "level1CategoryId": 1004485,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250718/243d11fdfc084a7eacbc046c8ed59466.jpg",
+    "url": "/product/nike-sports-water-bottles-fq1267-093-8300038734765366",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300038734765366,
+    "sellDate": 1752508800000,
+    "level2CategoryId": 1004748,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1009592,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing Accessories > Hair Accessories > Hair Pins, Claws & Clips",
+    "saleTag": "128 sold",
+    "level2CategoryName": "Hair Accessories",
+    "salesTags": [],
+    "level1CategoryName": "Fashion Accessories, Eyewear & Apparel Accessories",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "17,730원",
+     "money": {
+      "amount": "17730",
+      "minUnitVal": 17730,
+      "currency": "KRW"
+     },
+     "amountText": "17,730",
+     "sign": "+",
+     "absText": "17,730"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_59252444.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Bowknot Polyester Hair Clips Unisex Green",
+    "categoryName": "Hair Clips",
+    "articleNumber": "CZ0545-319",
+    "currency": "KRW",
+    "skuId": 869157919,
+    "level1CategoryId": 92,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240411/71f7e9c225bc4146ab8ffc0cac75f41a.jpg",
+    "url": "/product/nike-polyester-hair-clips-unisex-green-59252444",
+    "displayRecommendLabels": [],
+    "contentCategory": 1000040,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 59252444,
+    "sellDate": 1628956800000,
+    "level2CategoryId": 102,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1000040,
+    "status": 1
+   },
+   {
+    "saleTag": "144 sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "17,780원",
+     "money": {
+      "amount": "17780",
+      "minUnitVal": 17780,
+      "currency": "KRW"
+     },
+     "amountText": "17,780",
+     "sign": "+",
+     "absText": "17,780"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_609686244.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Ankle Socks Unisex 1 Pack Dark Reddish brown / Dark Reddish brown / Sail White",
+    "categoryName": "Ankle Socks",
+    "articleNumber": "DH4058-201",
+    "currency": "KRW",
+    "skuId": 1890688457,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250530/f74185250a6d433e81260dc17c20fae2.jpg",
+    "url": "/product/nike-ankle-socks-unisex-1-pack-dark-reddish-brown-dark-reddish-brown-sail-white-609686244",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 609686244,
+    "sellDate": 1714492800000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003049,
+    "status": 1
+   },
+   {
+    "saleTag": "169 sold",
+    "level2CategoryName": "Tops",
+    "salesTags": [],
+    "level1CategoryName": "Women's Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "17,970원",
+     "money": {
+      "amount": "17970",
+      "minUnitVal": 17970,
+      "currency": "KRW"
+     },
+     "amountText": "17,970",
+     "sign": "+",
+     "absText": "17,970"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_66602353.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Tank Tops Women's Purple Other",
+    "categoryName": "Tank Tops",
+    "articleNumber": "FD1215-536",
+    "currency": "KRW",
+    "skuId": 920493027,
+    "level1CategoryId": 1000095,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250410/f1a8f20a7b4c4a8a99351391c745953e.jpg",
+    "url": "/product/nike-tank-tops-women-s-purple-66602353",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 66602353,
+    "sellDate": 1682870400000,
+    "level2CategoryId": 1001326,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1002853,
+    "status": 1
+   },
+   {
+    "saleTag": "1.3K sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "18,000원",
+     "money": {
+      "amount": "18000",
+      "minUnitVal": 18000,
+      "currency": "KRW"
+     },
+     "amountText": "18,000",
+     "sign": "+",
+     "absText": "18,000"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_638465124.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0,2-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Crew Socks Men's 2 Pack Red",
+    "categoryName": "Crew Socks",
+    "articleNumber": "HJ9384-900",
+    "currency": "KRW",
+    "skuId": 2410038912,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250102/b4c8044dbcaa4007b184122a10edab3a.png",
+    "url": "/product/nike-mid-calf-socks-men-s-2-pack-red-638465124",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 638465124,
+    "sellDate": 1738339200000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "saleTag": "3K sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "18,010원",
+     "money": {
+      "amount": "18010",
+      "minUnitVal": 18010,
+      "currency": "KRW"
+     },
+     "amountText": "18,010",
+     "sign": "+",
+     "absText": "18,010"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_62347296.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0,2-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Knee High Socks All Unisex White",
+    "categoryName": "Crew Socks",
+    "articleNumber": "DQ9165-133",
+    "currency": "KRW",
+    "skuId": 8301852746987296,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260110/2989da7facff45839d39b527604ed7cf.jpg",
+    "url": "/product/nike-knee-high-socks-all-unisex-white-62347296",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 62347296,
+    "sellDate": 1660492800000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing > Shirts & Tops",
+    "saleTag": "72 sold",
+    "level2CategoryName": "Tops",
+    "salesTags": [],
+    "level1CategoryName": "Women's Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "18,060원",
+     "money": {
+      "amount": "18060",
+      "minUnitVal": 18060,
+      "currency": "KRW"
+     },
+     "amountText": "18,060",
+     "sign": "+",
+     "absText": "18,060"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_58806634.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Dri-Fit T-Shirts Women's Black Crew Neck Moderate",
+    "categoryName": "T-Shirts",
+    "articleNumber": "DQ6372-010",
+    "currency": "KRW",
+    "skuId": 865904011,
+    "level1CategoryId": 1000095,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250412/b064f6f1b4e44579b7fd8945202bd58d.jpg",
+    "url": "/product/nike-dri-fit-t-shirts-women-s-black-58806634",
+    "displayRecommendLabels": [],
+    "contentCategory": 1001328,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 58806634,
+    "sellDate": 1660492800000,
+    "level2CategoryId": 1001326,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1001328,
+    "status": 1
+   },
+   {
+    "saleTag": "66 sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "18,100원",
+     "money": {
+      "amount": "18100",
+      "minUnitVal": 18100,
+      "currency": "KRW"
+     },
+     "amountText": "18,100",
+     "sign": "+",
+     "absText": "18,100"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_576264158.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Everyday Essential Crew Socks Unisex 1 Pack Light Orange",
+    "categoryName": "Crew Socks",
+    "articleNumber": "FV4750-838",
+    "currency": "KRW",
+    "skuId": 1502046792,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20241219/eaea2b75ab3047989ed2009ad2262e73.jpg",
+    "url": "/product/nike-everyday-essential-crew-socks-unisex-1-pack-light-orange-576264158",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 576264158,
+    "sellDate": 1692028800000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "saleTag": "124 sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "18,310원",
+     "money": {
+      "amount": "18310",
+      "minUnitVal": 18310,
+      "currency": "KRW"
+     },
+     "amountText": "18,310",
+     "sign": "+",
+     "absText": "18,310"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60681677.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Women's Ankle Socks",
+    "categoryName": "Ankle Socks",
+    "articleNumber": "SX7827-010",
+    "currency": "KRW",
+    "skuId": 879510535,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20220523/2976d10d9e834fadbb359f0e6c38f3e1.jpg",
+    "url": "/product/nike-women-s-socks-60681677",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60681677,
+    "sellDate": 1597420800000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003049,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing Accessories > Hair Accessories > Ponytail Holders",
+    "saleTag": "4.6K sold",
+    "level2CategoryName": "Hair Accessories",
+    "salesTags": [],
+    "level1CategoryName": "Fashion Accessories, Eyewear & Apparel Accessories",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "18,360원",
+     "money": {
+      "amount": "18360",
+      "minUnitVal": 18360,
+      "currency": "KRW"
+     },
+     "amountText": "18,360",
+     "sign": "+",
+     "absText": "18,360"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60658009.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Polyester Hair Bands Women's Pink",
+    "categoryName": "Hair Ties",
+    "articleNumber": "N1001764639OS",
+    "currency": "KRW",
+    "skuId": 879353033,
+    "level1CategoryId": 92,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240411/79edf47f3d854cb4ab33743132de4f94.png",
+    "url": "/product/nike-polyester-hair-bands-women-s-pink-60658009",
+    "displayRecommendLabels": [],
+    "contentCategory": 1000078,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60658009,
+    "sellDate": 1594742400000,
+    "level2CategoryId": 102,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1000078,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing Accessories > Hair Accessories > Headbands",
+    "saleTag": "212 sold",
+    "level2CategoryName": "Hair Accessories",
+    "salesTags": [],
+    "level1CategoryName": "Fashion Accessories, Eyewear & Apparel Accessories",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "18,510원",
+     "money": {
+      "amount": "18510",
+      "minUnitVal": 18510,
+      "currency": "KRW"
+     },
+     "amountText": "18,510",
+     "sign": "+",
+     "absText": "18,510"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60390197.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Hair Bands Unisex",
+    "categoryName": "Hair Bands",
+    "articleNumber": "DM3747-136",
+    "currency": "KRW",
+    "skuId": 877383092,
+    "level1CategoryId": 92,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240411/41ddf3b092ab4a7287d99cca05e43ed5.jpg",
+    "url": "/product/nike-hair-bands-unisex-60390197",
+    "displayRecommendLabels": [],
+    "contentCategory": 156,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60390197,
+    "sellDate": 1617206400000,
+    "level2CategoryId": 102,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 156,
+    "status": 1
+   },
+   {
+    "saleTag": "204 sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "18,560원",
+     "money": {
+      "amount": "18560",
+      "minUnitVal": 18560,
+      "currency": "KRW"
+     },
+     "amountText": "18,560",
+     "sign": "+",
+     "absText": "18,560"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60219580.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Men's Ankle Socks",
+    "categoryName": "Ankle Socks",
+    "articleNumber": "DA3588-010",
+    "currency": "KRW",
+    "skuId": 876122960,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20220601/84a7fc0239f84736a8a8eb5a0e2223a7.jpg",
+    "url": "/product/nike-men-s-socks-60219580",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60219580,
+    "sellDate": 1628956800000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003049,
+    "status": 1
+   },
+   {
+    "saleTag": "163 sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "18,590원",
+     "money": {
+      "amount": "18590",
+      "minUnitVal": 18590,
+      "currency": "KRW"
+     },
+     "amountText": "18,590",
+     "sign": "+",
+     "absText": "18,590"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_66995007.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Knee High Socks Men's 1 Pack Green",
+    "categoryName": "Crew Socks",
+    "articleNumber": "DD2795-300",
+    "currency": "KRW",
+    "skuId": 923787229,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20230413/afe2e73d01794eceb1a8fdebc13cf643.jpg",
+    "url": "/product/nike-knee-high-socks-men-s-1-pack-green-66995007",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 66995007,
+    "sellDate": 1675180800000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "saleTag": "1.7K sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "18,640원",
+     "money": {
+      "amount": "18640",
+      "minUnitVal": 18640,
+      "currency": "KRW"
+     },
+     "amountText": "18,640",
+     "sign": "+",
+     "absText": "18,640"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_65243402.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Crew Socks Unisex Coconut Milk",
+    "categoryName": "Crew Socks",
+    "articleNumber": "DR9994-113",
+    "currency": "KRW",
+    "skuId": 909905965,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250530/5bca359affc54594be86db8a2db95523.jpg",
+    "url": "/product/nike-mid-calf-socks-unisex-coconut-milk-65243402",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 65243402,
+    "sellDate": 1675180800000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "saleTag": "102 sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "19,010원",
+     "money": {
+      "amount": "19010",
+      "minUnitVal": 19010,
+      "currency": "KRW"
+     },
+     "amountText": "19,010",
+     "sign": "+",
+     "absText": "19,010"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300014808816139.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Knee High Socks Unisex 1 Pack Orange",
+    "categoryName": "Knee-High Socks",
+    "articleNumber": "DD2795-880",
+    "currency": "KRW",
+    "skuId": 8300287578096139,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250508/c41670b612a34655926ba4672c08800d.jpg",
+    "url": "/product/nike-knee-high-socks-unisex-1-pack-orange-8300014808816139",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300014808816139,
+    "sellDate": 0,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003051,
+    "status": 1
+   },
+   {
+    "saleTag": "",
+    "level2CategoryName": "Tops",
+    "salesTags": [],
+    "level1CategoryName": "Women's Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "19,040원",
+     "money": {
+      "amount": "19040",
+      "minUnitVal": 19040,
+      "currency": "KRW"
+     },
+     "amountText": "19,040",
+     "sign": "+",
+     "absText": "19,040"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300025726005201.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Swoosh Tank Tops Women's Green Crew Neck Moderate Straight Fit",
+    "categoryName": "Tank Tops",
+    "articleNumber": "534235-396",
+    "currency": "KRW",
+    "skuId": 8300494650335201,
+    "level1CategoryId": 1000095,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250701/ec02a7020ecb4306b49b560e161ac422.jpg",
+    "url": "/product/nike-swoosh-tank-tops-women-s-green-8300025726005201",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300025726005201,
+    "sellDate": 1746028800000,
+    "level2CategoryId": 1001326,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1002853,
+    "status": 1
+   },
+   {
+    "saleTag": "23 sold",
+    "level2CategoryName": "Tops",
+    "salesTags": [],
+    "level1CategoryName": "Women's Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "19,070원",
+     "money": {
+      "amount": "19070",
+      "minUnitVal": 19070,
+      "currency": "KRW"
+     },
+     "amountText": "19,070",
+     "sign": "+",
+     "absText": "19,070"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60915414.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Tank Tops Women's White Moderate Straight Fit",
+    "categoryName": "Tank Tops",
+    "articleNumber": "CI1128-100",
+    "currency": "KRW",
+    "skuId": 881295608,
+    "level1CategoryId": 1000095,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250409/288ae63f0480416ba3155c5bc981ad64.jpg",
+    "url": "/product/nike-tank-tops-women-s-white-60915414",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60915414,
+    "sellDate": 1556640000000,
+    "level2CategoryId": 1001326,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1002853,
+    "status": 1
+   },
+   {
+    "saleTag": "406 sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "19,080원",
+     "money": {
+      "amount": "19080",
+      "minUnitVal": 19080,
+      "currency": "KRW"
+     },
+     "amountText": "19,080",
+     "sign": "+",
+     "absText": "19,080"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60756402.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Unisex Crew Socks",
+    "categoryName": "Crew Socks",
+    "articleNumber": "SX7289-940",
+    "currency": "KRW",
+    "skuId": 880061237,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20220601/56e6ee05f2d4476a9032b3337314843a.jpg",
+    "url": "/product/nike-unisex-mid-calf-socks-60756402",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60756402,
+    "sellDate": 1548950400000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing Accessories > Hair Accessories > Headbands",
+    "saleTag": "35 sold",
+    "level2CategoryName": "Hair Accessories",
+    "salesTags": [],
+    "level1CategoryName": "Fashion Accessories, Eyewear & Apparel Accessories",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "19,230원",
+     "money": {
+      "amount": "19230",
+      "minUnitVal": 19230,
+      "currency": "KRW"
+     },
+     "amountText": "19,230",
+     "sign": "+",
+     "absText": "19,230"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_576490246.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_2-rid_33613656eac4823d-lev_unknown-acn_2-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Hair Bands Women's",
+    "categoryName": "Hair Bands",
+    "articleNumber": "DR5202-222",
+    "currency": "KRW",
+    "skuId": 1504098547,
+    "level1CategoryId": 92,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240411/6b4ab9a69adb4853afb6dda9f6b18649.png",
+    "url": "/product/nike-hair-bands-women-s-576490246",
+    "displayRecommendLabels": [],
+    "contentCategory": 156,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 576490246,
+    "sellDate": 1698768000000,
+    "level2CategoryId": 102,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 156,
+    "status": 1
+   },
+   {
+    "saleTag": "2.1K sold",
+    "level2CategoryName": "Soccer",
+    "salesTags": [],
+    "level1CategoryName": "Ball Sports",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "19,430원",
+     "money": {
+      "amount": "19430",
+      "minUnitVal": 19430,
+      "currency": "KRW"
+     },
+     "amountText": "19,430",
+     "sign": "+",
+     "absText": "19,430"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_74455423.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Soccer Shin Guards",
+    "categoryName": "Soccer Shin Guards",
+    "articleNumber": "SP0040-009-黑色",
+    "currency": "KRW",
+    "skuId": 8300445933705423,
+    "level1CategoryId": 1004488,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20230918/1ae11a963dca44b9b427218b5e8eb5ac.jpg",
+    "url": "/product/nike-soccer-shin-guards-74455423",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 74455423,
+    "sellDate": 1692028800000,
+    "level2CategoryId": 1004855,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1005746,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing Accessories > Hair Accessories > Headbands",
+    "saleTag": "233 sold",
+    "level2CategoryName": "Hair Accessories",
+    "salesTags": [],
+    "level1CategoryName": "Fashion Accessories, Eyewear & Apparel Accessories",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "19,620원",
+     "money": {
+      "amount": "19620",
+      "minUnitVal": 19620,
+      "currency": "KRW"
+     },
+     "amountText": "19,620",
+     "sign": "+",
+     "absText": "19,620"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60511221.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0,2-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Hair Bands Unisex",
+    "categoryName": "Hair Bands",
+    "articleNumber": "DM3718-136",
+    "currency": "KRW",
+    "skuId": 878294190,
+    "level1CategoryId": 92,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240411/478ba2436aeb49d3a575b70a036717a8.jpg",
+    "url": "/product/nike-hair-bands-unisex-60511221",
+    "displayRecommendLabels": [],
+    "contentCategory": 156,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60511221,
+    "sellDate": 1617206400000,
+    "level2CategoryId": 102,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 156,
+    "status": 1
+   },
+   {
+    "saleTag": "",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "19,840원",
+     "money": {
+      "amount": "19840",
+      "minUnitVal": 19840,
+      "currency": "KRW"
+     },
+     "amountText": "19,840",
+     "sign": "+",
+     "absText": "19,840"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_590674062.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Everyday Plus Cushioned Crew Socks 1 Pair",
+    "categoryName": "Crew Socks",
+    "articleNumber": "FQ0326-010",
+    "currency": "KRW",
+    "skuId": 1661340292,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240602/b228126501d54b7ba62afe739388b99c.jpg",
+    "url": "/product/nike-everyday-plus-cushioned-crew-socks-1-pair-590674062",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 590674062,
+    "sellDate": 1722355200000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "saleTag": "45 sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "19,850원",
+     "money": {
+      "amount": "19850",
+      "minUnitVal": 19850,
+      "currency": "KRW"
+     },
+     "amountText": "19,850",
+     "sign": "+",
+     "absText": "19,850"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_64437336.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Crew Socks Men's 1 Pack Black",
+    "categoryName": "Crew Socks",
+    "articleNumber": "DQ6450-010",
+    "currency": "KRW",
+    "skuId": 904223231,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20261020/73e18b391e6d44e5b8195f94353e4bf6.jpg",
+    "url": "/product/nike-mid-calf-socks-men-s-1-pack-black-64437336",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 64437336,
+    "sellDate": 1660492800000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "saleTag": "",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "19,940원",
+     "money": {
+      "amount": "19940",
+      "minUnitVal": 19940,
+      "currency": "KRW"
+     },
+     "amountText": "19,940",
+     "sign": "+",
+     "absText": "19,940"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_590325677.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Mid-Calf Socks Unisex 2 Pack",
+    "categoryName": "Crew Socks",
+    "articleNumber": "SX7557-991",
+    "currency": "KRW",
+    "skuId": 1656368375,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240819/7828a595979a4d4c982b60ede48d5483.jpg",
+    "url": "/product/nike-mid-calf-socks-unisex-2-pack-590325677",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 590325677,
+    "sellDate": 1651334400000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing > Shirts & Tops",
+    "saleTag": "105 sold",
+    "level2CategoryName": "Tops",
+    "salesTags": [],
+    "level1CategoryName": "Women's Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "19,960원",
+     "money": {
+      "amount": "19960",
+      "minUnitVal": 19960,
+      "currency": "KRW"
+     },
+     "amountText": "19,960",
+     "sign": "+",
+     "absText": "19,960"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_584259473.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike T-Shirts Women's Purple Crew Neck Moderate Other",
+    "categoryName": "T-Shirts",
+    "articleNumber": "FZ6567-551",
+    "currency": "KRW",
+    "skuId": 1585655998,
+    "level1CategoryId": 1000095,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250412/8df480bd898a4172b870aeaaa36ff2d9.jpg",
+    "url": "/product/nike-t-shirts-women-s-purple-584259473",
+    "displayRecommendLabels": [],
+    "contentCategory": 1001328,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 584259473,
+    "sellDate": 1706716800000,
+    "level2CategoryId": 1001326,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1001328,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing > Underwear & Socks > Bras",
+    "saleTag": "2K sold",
+    "level2CategoryName": "Activewear",
+    "salesTags": [],
+    "level1CategoryName": "Women's Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "19,990원",
+     "money": {
+      "amount": "19990",
+      "minUnitVal": 19990,
+      "currency": "KRW"
+     },
+     "amountText": "19,990",
+     "sign": "+",
+     "absText": "19,990"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60047461.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_2-rid_33613656eac4823d-lev_unknown-acn_2-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Sports Underwear Women's Black",
+    "categoryName": "Sports Underwear",
+    "articleNumber": "832093-010",
+    "currency": "KRW",
+    "skuId": 874789730,
+    "level1CategoryId": 1000095,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250423/b75e3d8a10d54e73a809cf3dcc07097a.jpg",
+    "url": "/product/nike-sports-underwear-women-s-black-60047461",
+    "displayRecommendLabels": [],
+    "contentCategory": 1001402,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60047461,
+    "sellDate": 1612108800000,
+    "level2CategoryId": 1002643,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1001402,
+    "status": 1
+   },
+   {
+    "saleTag": "5K sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "20,020원",
+     "money": {
+      "amount": "20020",
+      "minUnitVal": 20020,
+      "currency": "KRW"
+     },
+     "amountText": "20,020",
+     "sign": "+",
+     "absText": "20,020"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_59568815.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Ankle Socks Unisex Black Couple's",
+    "categoryName": "Ankle Socks",
+    "articleNumber": "DX5080-010",
+    "currency": "KRW",
+    "skuId": 871446732,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240807/bd5ee7cd6286478f91bf38c54f38b19c.jpg",
+    "url": "/product/nike-unisex-socks-59568815",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 59568815,
+    "sellDate": 1634227200000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003049,
+    "status": 1
+   },
+   {
+    "saleTag": "7.8K sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "20,160원",
+     "money": {
+      "amount": "20160",
+      "minUnitVal": 20160,
+      "currency": "KRW"
+     },
+     "amountText": "20,160",
+     "sign": "+",
+     "absText": "20,160"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_59584846.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Crew Socks Men's 3 Pack White",
+    "categoryName": "Crew Socks",
+    "articleNumber": "DX5089-103",
+    "currency": "KRW",
+    "skuId": 871552227,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20241019/19999abf82984a4e91a4a460ea745863.jpg",
+    "url": "/product/nike-mid-calf-socks-men-s-3-pack-white-59584846",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 59584846,
+    "sellDate": 1634227200000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing > Shirts & Tops",
+    "saleTag": "432 sold",
+    "level2CategoryName": "Tops",
+    "salesTags": [],
+    "level1CategoryName": "Women's Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "20,430원",
+     "money": {
+      "amount": "20430",
+      "minUnitVal": 20430,
+      "currency": "KRW"
+     },
+     "amountText": "20,430",
+     "sign": "+",
+     "absText": "20,430"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60534521.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Set in Sleeve T Shirt Women's Pink",
+    "categoryName": "T-Shirts",
+    "articleNumber": "DC4324-685",
+    "currency": "KRW",
+    "skuId": 878478412,
+    "level1CategoryId": 1000095,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/cut-img/20250528/8c0b3134157449a7a0f7939b69f2b201.jpg",
+    "url": "/product/nike-set-in-sleeve-t-shirt-women-s-pink-60534521",
+    "displayRecommendLabels": [],
+    "contentCategory": 1001328,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60534521,
+    "sellDate": 1612108800000,
+    "level2CategoryId": 1001326,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1001328,
+    "status": 1
+   },
+   {
+    "saleTag": "153 sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "20,530원",
+     "money": {
+      "amount": "20530",
+      "minUnitVal": 20530,
+      "currency": "KRW"
+     },
+     "amountText": "20,530",
+     "sign": "+",
+     "absText": "20,530"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_67535442.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Unisex Ankle Socks",
+    "categoryName": "Ankle Socks",
+    "articleNumber": "FJ2239-100",
+    "currency": "KRW",
+    "skuId": 928276568,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240820/25338333f0ef4f18b83a89d66811d802.jpg",
+    "url": "/product/nike-unisex-socks-67535442",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 67535442,
+    "sellDate": 1682870400000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003049,
+    "status": 1
+   },
+   {
+    "saleTag": "6K sold",
+    "level2CategoryName": "Soccer",
+    "salesTags": [],
+    "level1CategoryName": "Ball Sports",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "20,560원",
+     "money": {
+      "amount": "20560",
+      "minUnitVal": 20560,
+      "currency": "KRW"
+     },
+     "amountText": "20,560",
+     "sign": "+",
+     "absText": "20,560"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60677281.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Soccer Shin Guards Polyethylene Vinyl Acetate Adults",
+    "categoryName": "Soccer Shin Guards",
+    "articleNumber": "SP0040-101",
+    "currency": "KRW",
+    "skuId": 879480536,
+    "level1CategoryId": 1004488,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240416/c1c19e60e7474d3e80023bf4d199928d.jpg",
+    "url": "/product/nike-soccer-shin-guards-polyethylene-vinyl-acetate-adults-60677281",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60677281,
+    "sellDate": 1597420800000,
+    "level2CategoryId": 1004855,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1005746,
+    "status": 1
+   },
+   {
+    "saleTag": "155 sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "20,720원",
+     "money": {
+      "amount": "20720",
+      "minUnitVal": 20720,
+      "currency": "KRW"
+     },
+     "amountText": "20,720",
+     "sign": "+",
+     "absText": "20,720"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_577423391.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0,2-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Mid Calf Socks Unisex 2 Pack",
+    "categoryName": "Crew Socks",
+    "articleNumber": "DQ6394-905",
+    "currency": "KRW",
+    "skuId": 1512842696,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20231117/44ef61aaed0241e59991f75416dc373d.jpg",
+    "url": "/product/nike-mid-calf-socks-unisex-2-pack-577423391",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 577423391,
+    "sellDate": 1692028800000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "saleTag": "338 sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "20,850원",
+     "money": {
+      "amount": "20850",
+      "minUnitVal": 20850,
+      "currency": "KRW"
+     },
+     "amountText": "20,850",
+     "sign": "+",
+     "absText": "20,850"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_638433433.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_2-rid_33613656eac4823d-lev_unknown-acn_2-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Crew Socks Unisex 1 Pack Coconut Milk",
+    "categoryName": "Crew Socks",
+    "articleNumber": "DD2795-113",
+    "currency": "KRW",
+    "skuId": 2409540727,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20241218/dfc05b2e21a94e219bf0613e44027385.jpg",
+    "url": "/product/nike-mid-calf-socks-unisex-1-pack-coconut-milk-638433433",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 638433433,
+    "sellDate": 0,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Costumes & Accessories > Costume Accessories",
+    "saleTag": "1.5K sold",
+    "level2CategoryName": "Accessories",
+    "salesTags": [],
+    "level1CategoryName": "Fashion Accessories, Eyewear & Apparel Accessories",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "20,870원",
+     "money": {
+      "amount": "20870",
+      "minUnitVal": 20870,
+      "currency": "KRW"
+     },
+     "amountText": "20,870",
+     "sign": "+",
+     "absText": "20,870"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60677019.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike 80% Polyester 5% Elastane 5% Silicone Accessories Unisex Black",
+    "categoryName": "Other Accessories",
+    "articleNumber": "AC4183-027",
+    "currency": "KRW",
+    "skuId": 879478690,
+    "level1CategoryId": 92,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260911/1f955da7264849868c8d53cf9e422efb.jpg",
+    "url": "/product/nike-polyester-accessories-unisex-black-60677019",
+    "displayRecommendLabels": [],
+    "contentCategory": 1000081,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60677019,
+    "sellDate": 1597420800000,
+    "level2CategoryId": 116,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1000081,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing Accessories > Wristbands",
+    "saleTag": "41 sold",
+    "level2CategoryName": "Other Accessories",
+    "salesTags": [],
+    "level1CategoryName": "Fashion Accessories, Eyewear & Apparel Accessories",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "20,890원",
+     "money": {
+      "amount": "20890",
+      "minUnitVal": 20890,
+      "currency": "KRW"
+     },
+     "amountText": "20,890",
+     "sign": "+",
+     "absText": "20,890"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60390278.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Wristbands Unisex",
+    "categoryName": "Wristbands",
+    "articleNumber": "DM3766-136",
+    "currency": "KRW",
+    "skuId": 877383868,
+    "level1CategoryId": 92,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260325/a14813462ea0451fb2bbbd91494ca1db.jpg",
+    "url": "/product/nike-wristbands-unisex-60390278",
+    "displayRecommendLabels": [],
+    "contentCategory": 1000356,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60390278,
+    "sellDate": 1609430400000,
+    "level2CategoryId": 1000091,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1000356,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Luggage & Bags > Messenger Bags",
+    "saleTag": "350 sold",
+    "level2CategoryName": "Bags",
+    "salesTags": [],
+    "level1CategoryName": "Bags & Luggage",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "20,900원",
+     "money": {
+      "amount": "20900",
+      "minUnitVal": 20900,
+      "currency": "KRW"
+     },
+     "amountText": "20,900",
+     "sign": "+",
+     "absText": "20,900"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_624696145.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0,2-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Faux Fur Crossbody Bags Women's Black",
+    "categoryName": "Crossbody Bags",
+    "articleNumber": "FZ1326-010",
+    "currency": "KRW",
+    "skuId": 2168777274,
+    "level1CategoryId": 48,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240918/502515a610e246eb942bc584b711e268.jpg",
+    "url": "/product/nike-sportswear-futura-365-faux-fur-crossbody-bag-1l-624696145",
+    "displayRecommendLabels": [],
+    "contentCategory": 51,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 624696145,
+    "sellDate": 0,
+    "level2CategoryId": 49,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 51,
+    "status": 1
+   },
+   {
+    "saleTag": "2.6K sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "20,910원",
+     "money": {
+      "amount": "20910",
+      "minUnitVal": 20910,
+      "currency": "KRW"
+     },
+     "amountText": "20,910",
+     "sign": "+",
+     "absText": "20,910"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60681701.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0,2-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Knee High Socks All Unisex Couple's",
+    "categoryName": "Knee-High Socks",
+    "articleNumber": "CK6021-904",
+    "currency": "KRW",
+    "skuId": 879510654,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20231214/3f8107a2bb424b90a67be503c69473ea.jpg",
+    "url": "/product/nike-knee-high-socks-all-unisex-60681701",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60681701,
+    "sellDate": 1597420800000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003051,
+    "status": 1
+   },
+   {
+    "saleTag": "29 sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "21,010원",
+     "money": {
+      "amount": "21010",
+      "minUnitVal": 21010,
+      "currency": "KRW"
+     },
+     "amountText": "21,010",
+     "sign": "+",
+     "absText": "21,010"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_575324304.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Men's Crew Socks",
+    "categoryName": "Crew Socks",
+    "articleNumber": "SX7866-312",
+    "currency": "KRW",
+    "skuId": 2520891661,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20231018/0c5253ffa7ce460ab6e065c4b998f48b.jpg",
+    "url": "/product/nike-men-s-mid-calf-socks-575324304",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 575324304,
+    "sellDate": 1675180800000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing Accessories > Hair Accessories > Ponytail Holders",
+    "saleTag": "1.7K sold",
+    "level2CategoryName": "Hair Accessories",
+    "salesTags": [],
+    "level1CategoryName": "Fashion Accessories, Eyewear & Apparel Accessories",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "21,070원",
+     "money": {
+      "amount": "21070",
+      "minUnitVal": 21070,
+      "currency": "KRW"
+     },
+     "amountText": "21,070",
+     "sign": "+",
+     "absText": "21,070"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60545947.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Polyester, Rubber, Elastane Hair Tie Women's Black White",
+    "categoryName": "Hair Ties",
+    "articleNumber": "N1002455-127",
+    "currency": "KRW",
+    "skuId": 878569087,
+    "level1CategoryId": 92,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240411/2691a14907c74afaa3a6280943f89db8.jpg",
+    "url": "/product/nike-polyester-rubber-elastane-hair-tie-women-s-black-white-60545947",
+    "displayRecommendLabels": [],
+    "contentCategory": 1000078,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60545947,
+    "sellDate": 1612108800000,
+    "level2CategoryId": 102,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1000078,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing Accessories > Wristbands",
+    "saleTag": "29 sold",
+    "level2CategoryName": "Other Accessories",
+    "salesTags": [],
+    "level1CategoryName": "Fashion Accessories, Eyewear & Apparel Accessories",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "21,140원",
+     "money": {
+      "amount": "21140",
+      "minUnitVal": 21140,
+      "currency": "KRW"
+     },
+     "amountText": "21,140",
+     "sign": "+",
+     "absText": "21,140"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60390191.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Polyester Wristbands Unisex White",
+    "categoryName": "Wristbands",
+    "articleNumber": "DM3760-136",
+    "currency": "KRW",
+    "skuId": 877383043,
+    "level1CategoryId": 92,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20231023/ea34d37d0cc240e7b78c54d831c068e3.png",
+    "url": "/product/nike-wristbands-unisex-60390191",
+    "displayRecommendLabels": [],
+    "contentCategory": 1000356,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60390191,
+    "sellDate": 1617984000000,
+    "level2CategoryId": 1000091,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1000356,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing Accessories > Hair Accessories > Headbands",
+    "saleTag": "41 sold",
+    "level2CategoryName": "Hair Accessories",
+    "salesTags": [],
+    "level1CategoryName": "Fashion Accessories, Eyewear & Apparel Accessories",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "21,210원",
+     "money": {
+      "amount": "21210",
+      "minUnitVal": 21210,
+      "currency": "KRW"
+     },
+     "amountText": "21,210",
+     "sign": "+",
+     "absText": "21,210"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_580973756.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0,2-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Hair Bands Women's",
+    "categoryName": "Hair Bands",
+    "articleNumber": "DX7127-035",
+    "currency": "KRW",
+    "skuId": 1545778949,
+    "level1CategoryId": 92,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240411/8e38d9cec84245268cf405704e6bbd4d.png",
+    "url": "/product/nike-hair-bands-women-s-580973756",
+    "displayRecommendLabels": [],
+    "contentCategory": 156,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 580973756,
+    "sellDate": 0,
+    "level2CategoryId": 102,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 156,
+    "status": 1
+   },
+   {
+    "saleTag": "24K sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "21,290원",
+     "money": {
+      "amount": "21290",
+      "minUnitVal": 21290,
+      "currency": "KRW"
+     },
+     "amountText": "21,290",
+     "sign": "+",
+     "absText": "21,290"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60714646.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_2-rid_33613656eac4823d-lev_unknown-acn_2-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Crew Socks All Unisex 3 Pack Black",
+    "categoryName": "Crew Socks",
+    "articleNumber": "SX7676-010黑",
+    "currency": "KRW",
+    "skuId": 879742818,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240806/a65129bb0b2c4a0e866be59d7a50c036.jpg",
+    "url": "/product/nike-mid-calf-socks-all-unisex-3-pack-black-60714646",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60714646,
+    "sellDate": 1565798400000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "saleTag": "",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "21,360원",
+     "money": {
+      "amount": "21360",
+      "minUnitVal": 21360,
+      "currency": "KRW"
+     },
+     "amountText": "21,360",
+     "sign": "+",
+     "absText": "21,360"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_611684888.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_2-rid_33613656eac4823d-lev_unknown-acn_2-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Everyday Plus Cushioned Crew Socks 1 Pair",
+    "categoryName": "Crew Socks",
+    "articleNumber": "FZ3076-010",
+    "currency": "KRW",
+    "skuId": 1922302722,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20240820/774ecf0104414a8aa3fd6e9547bbd76c.jpg",
+    "url": "/product/nike-everyday-plus-cushioned-crew-socks-1-pair-611684888",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 611684888,
+    "sellDate": 1714492800000,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   },
+   {
+    "saleTag": "4.3K sold",
+    "level2CategoryName": "Activewear",
+    "salesTags": [],
+    "level1CategoryName": "Women's Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "21,370원",
+     "money": {
+      "amount": "21370",
+      "minUnitVal": 21370,
+      "currency": "KRW"
+     },
+     "amountText": "21,370",
+     "sign": "+",
+     "absText": "21,370"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60721136.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Dry Sweatpants Women's Black",
+    "categoryName": "Sports Pants",
+    "articleNumber": "CU4612-010",
+    "currency": "KRW",
+    "skuId": 879790759,
+    "level1CategoryId": 1000095,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250422/ccb8a6a9c0794699824ad660a68bb665.jpg",
+    "url": "/product/nike-dry-sweatpants-women-s-black-60721136",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60721136,
+    "sellDate": 1598889600000,
+    "level2CategoryId": 1002643,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1002644,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing > Underwear & Socks > Bras",
+    "saleTag": "44 sold",
+    "level2CategoryName": "Activewear",
+    "salesTags": [],
+    "level1CategoryName": "Women's Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "21,390원",
+     "money": {
+      "amount": "21390",
+      "minUnitVal": 21390,
+      "currency": "KRW"
+     },
+     "amountText": "21,390",
+     "sign": "+",
+     "absText": "21,390"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60321986.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_2-rid_33613656eac4823d-lev_unknown-acn_2-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Sports Underwear Women's Black Moderate",
+    "categoryName": "Sports Underwear",
+    "articleNumber": "CZ7645-010",
+    "currency": "KRW",
+    "skuId": 876896839,
+    "level1CategoryId": 1000095,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250701/b3f38c002b464c2abfef5f1bfce0edbe.jpg",
+    "url": "/product/nike-sports-underwear-women-s-black-60321986",
+    "displayRecommendLabels": [],
+    "contentCategory": 1001402,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60321986,
+    "sellDate": 1619798400000,
+    "level2CategoryId": 1002643,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1001402,
+    "status": 1
+   },
+   {
+    "saleTag": "835 sold",
+    "level2CategoryName": "Sports Protective Gear",
+    "salesTags": [],
+    "level1CategoryName": "Indoor & Fitness Sports",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "21,400원",
+     "money": {
+      "amount": "21400",
+      "minUnitVal": 21400,
+      "currency": "KRW"
+     },
+     "amountText": "21,400",
+     "sign": "+",
+     "absText": "21,400"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_68540769.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Patella Bands",
+    "categoryName": "Patella Bands",
+    "articleNumber": "DA6935-010",
+    "currency": "KRW",
+    "skuId": 936504399,
+    "level1CategoryId": 1004489,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20230523/bcd7fdb0ad0c4e2a8a96605b5101e938.jpg",
+    "url": "/product/nike-patella-bands-68540769",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 68540769,
+    "sellDate": 1684598400000,
+    "level2CategoryId": 1017497,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1017513,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing Accessories > Gloves & Mittens",
+    "saleTag": "61 sold",
+    "level2CategoryName": "Gloves",
+    "salesTags": [],
+    "level1CategoryName": "Fashion Accessories, Eyewear & Apparel Accessories",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "21,400원",
+     "money": {
+      "amount": "21400",
+      "minUnitVal": 21400,
+      "currency": "KRW"
+     },
+     "amountText": "21,400",
+     "sign": "+",
+     "absText": "21,400"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_579183972.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike   Knit Gloves Women's Pink",
+    "categoryName": "Knit Gloves",
+    "articleNumber": "DN0579-647",
+    "currency": "KRW",
+    "skuId": 2482755864,
+    "level1CategoryId": 92,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20231211/7c00ed73d8da4eabbf5dacf54d6eee2c.png",
+    "url": "/product/nike-knit-gloves-women-s-pink-579183972",
+    "displayRecommendLabels": [],
+    "contentCategory": 181,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 579183972,
+    "sellDate": 0,
+    "level2CategoryId": 180,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 181,
+    "status": 1
+   },
+   {
+    "saleTag": "51 sold",
+    "level2CategoryName": "Socks & Hosiery",
+    "salesTags": [],
+    "level1CategoryName": "Intimates & Loungewear",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "21,450원",
+     "money": {
+      "amount": "21450",
+      "minUnitVal": 21450,
+      "currency": "KRW"
+     },
+     "amountText": "21,450",
+     "sign": "+",
+     "absText": "21,450"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300092383766349.0.游客组.sc_kr|trans|product-st_2-os_pc-reg_KR-lan_en-cn_0-rid_33613656eac4823d-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779385215",
+    "favoriteStatus": 0,
+    "title": "Nike Everyday Plus \"Lunar New Year\" Cushioned Crew Socks (1 Pair)",
+    "categoryName": "Crew Socks",
+    "articleNumber": "IH8624-612",
+    "currency": "KRW",
+    "skuId": 8301869770136349,
+    "level1CategoryId": 1002857,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260113/185f8df91a8f4e7cb53c9d20fe745294.jpg",
+    "url": "/product/nike-mid-calf-socks-moderate-moisture-wicking-ih8624-612-8300092383766349",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300092383766349,
+    "sellDate": 0,
+    "level2CategoryId": 1003046,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1003050,
+    "status": 1
+   }
+  ],
+  "searchAcmResp": "{\"searchExperienceOptimizeExpValue\":\"1\"}",
+  "aggTotalText": "1.5K",
+  "notFirstSearchNoResult": "No results found. Check out other options!",
+  "filterTagList": [],
+  "fallBackSpuListTitle": "RECOMMENDED"
+ },
+ "status": 200
+}

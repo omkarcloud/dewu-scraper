@@ -1,0 +1,5589 @@
+{
+ "msg": "Successful",
+ "serviceTimeStamp": 1795779410995,
+ "code": 200,
+ "data": {
+  "noResultsTitle": "No results for \"nike\"",
+  "noResultsTips": "Please check the spelling or use more general keywords.",
+  "acmResp": {
+   "deyiInfo": "{\"queryWord\":\"nike\",\"prepWord\":\"nike\",\"deyiWord\":\"nike\",\"language\":\"en\",\"isTruncated\":false,\"translator\":\"cache\",\"searchSource\":\"\"}",
+   "requestId": "d7b2fd3e79cd4d30"
+  },
+  "searchTracer": {
+   "deyiInfo": "{\"queryWord\":\"nike\",\"prepWord\":\"nike\",\"deyiWord\":\"nike\",\"language\":\"en\",\"isTruncated\":false,\"translator\":\"cache\",\"searchSource\":\"\"}",
+   "trackingInfo": "{\"request\":{\"keywords\":\"nike\",\"scene\":1,\"brandIds\":[],\"categoryIds\":[],\"frontLevel3CategoryIds\":[],\"seriesIds\":[],\"fitIds\":[],\"sortType\":0,\"sortMode\":1}}",
+   "requestId": "d7b2fd3e79cd4d30"
+  },
+  "aggTotal": 1500,
+  "sortTabInfo": {
+   "tabSortMappings": [
+    {
+     "sortType": 0,
+     "tabText": "Recommended",
+     "sortModes": [
+      {
+       "sortMode": 1
+      }
+     ]
+    },
+    {
+     "sortType": 1,
+     "tabText": "Best Selling",
+     "sortModes": [
+      {
+       "sortMode": 1
+      }
+     ]
+    },
+    {
+     "sortType": 4,
+     "tabText": "Price",
+     "sortModes": [
+      {
+       "tabText": "low to high",
+       "sortMode": 0
+      },
+      {
+       "tabText": "high to low",
+       "sortMode": 1
+      }
+     ]
+    },
+    {
+     "sortType": 3,
+     "tabText": "New In",
+     "sortModes": [
+      {
+       "sortMode": 1
+      }
+     ]
+    }
+   ],
+   "sortTitle": "Sort By",
+   "sortType": 0,
+   "sortMode": 1
+  },
+  "facetList": [
+   {
+    "module": "filter_have_price",
+    "name": "In-stock only",
+    "defaultShow": true,
+    "type": 5,
+    "items": [
+     {
+      "name": "In-stock only",
+      "count": 0,
+      "btnType": 1,
+      "value": "0"
+     }
+    ],
+    "nested": false,
+    "key": "filterHavePrice",
+    "unfold": true
+   },
+   {
+    "module": "size",
+    "name": "Size",
+    "defaultShow": true,
+    "items": [],
+    "nested": true,
+    "nestedFacets": [
+     {
+      "module": "shoes_size",
+      "name": "Shoes",
+      "defaultShow": true,
+      "items": [],
+      "nested": true,
+      "nestedFacets": [
+       {
+        "module": "core_size",
+        "name": "Common",
+        "defaultShow": true,
+        "type": 2,
+        "items": [
+         {
+          "name": "230",
+          "count": 2836,
+          "btnType": 1,
+          "value": "230"
+         },
+         {
+          "name": "235",
+          "count": 1218,
+          "btnType": 1,
+          "value": "235"
+         },
+         {
+          "name": "240",
+          "count": 1654,
+          "btnType": 1,
+          "value": "240"
+         },
+         {
+          "name": "245",
+          "count": 3600,
+          "btnType": 1,
+          "value": "245"
+         },
+         {
+          "name": "265",
+          "count": 3638,
+          "btnType": 1,
+          "value": "265"
+         },
+         {
+          "name": "270",
+          "count": 3660,
+          "btnType": 1,
+          "value": "270"
+         },
+         {
+          "name": "275",
+          "count": 3480,
+          "btnType": 1,
+          "value": "275"
+         },
+         {
+          "name": "280",
+          "count": 3502,
+          "btnType": 1,
+          "value": "280"
+         }
+        ],
+        "nested": false,
+        "key": "shoesSizes",
+        "unfold": true
+       },
+       {
+        "module": "all_size",
+        "name": "All",
+        "defaultShow": true,
+        "type": 2,
+        "items": [
+         {
+          "name": "210",
+          "count": 8,
+          "btnType": 1,
+          "value": "210"
+         },
+         {
+          "name": "215",
+          "count": 82,
+          "btnType": 1,
+          "value": "215"
+         },
+         {
+          "name": "220",
+          "count": 1188,
+          "btnType": 1,
+          "value": "220"
+         },
+         {
+          "name": "225",
+          "count": 2626,
+          "btnType": 1,
+          "value": "225"
+         },
+         {
+          "name": "250",
+          "count": 3716,
+          "btnType": 1,
+          "value": "250"
+         },
+         {
+          "name": "255",
+          "count": 3654,
+          "btnType": 1,
+          "value": "255"
+         },
+         {
+          "name": "260",
+          "count": 3674,
+          "btnType": 1,
+          "value": "260"
+         },
+         {
+          "name": "285",
+          "count": 3448,
+          "btnType": 1,
+          "value": "285"
+         },
+         {
+          "name": "290",
+          "count": 3472,
+          "btnType": 1,
+          "value": "290"
+         },
+         {
+          "name": "295",
+          "count": 2500,
+          "btnType": 1,
+          "value": "295"
+         },
+         {
+          "name": "300",
+          "count": 2814,
+          "btnType": 1,
+          "value": "300"
+         },
+         {
+          "name": "305",
+          "count": 2214,
+          "btnType": 1,
+          "value": "305"
+         },
+         {
+          "name": "310",
+          "count": 2664,
+          "btnType": 1,
+          "value": "310"
+         },
+         {
+          "name": "315",
+          "count": 1798,
+          "btnType": 1,
+          "value": "315"
+         },
+         {
+          "name": "320",
+          "count": 2302,
+          "btnType": 1,
+          "value": "320"
+         },
+         {
+          "name": "325",
+          "count": 226,
+          "btnType": 1,
+          "value": "325"
+         },
+         {
+          "name": "330",
+          "count": 1350,
+          "btnType": 1,
+          "value": "330"
+         },
+         {
+          "name": "335",
+          "count": 244,
+          "btnType": 1,
+          "value": "335"
+         },
+         {
+          "name": "340",
+          "count": 724,
+          "btnType": 1,
+          "value": "340"
+         },
+         {
+          "name": "345",
+          "count": 76,
+          "btnType": 1,
+          "value": "345"
+         },
+         {
+          "name": "350",
+          "count": 604,
+          "btnType": 1,
+          "value": "350"
+         },
+         {
+          "name": "355",
+          "count": 20,
+          "btnType": 1,
+          "value": "355"
+         },
+         {
+          "name": "360",
+          "count": 68,
+          "btnType": 1,
+          "value": "360"
+         },
+         {
+          "name": "365",
+          "count": 8,
+          "btnType": 1,
+          "value": "365"
+         }
+        ],
+        "nested": false,
+        "key": "shoesSizes",
+        "unfold": true
+       }
+      ],
+      "key": "shoesSizes",
+      "unfold": true
+     },
+     {
+      "module": "clothing_size",
+      "name": "Apparel",
+      "defaultShow": true,
+      "type": 2,
+      "items": [
+       {
+        "name": "XXXS",
+        "count": 10,
+        "btnType": 1,
+        "value": "XXXS"
+       },
+       {
+        "name": "2XS",
+        "count": 144,
+        "btnType": 1,
+        "value": "2XS"
+       },
+       {
+        "name": "XXS",
+        "count": 608,
+        "btnType": 1,
+        "value": "XXS"
+       },
+       {
+        "name": "XS",
+        "count": 2156,
+        "btnType": 1,
+        "value": "XS"
+       },
+       {
+        "name": "S",
+        "count": 2748,
+        "btnType": 1,
+        "value": "S"
+       },
+       {
+        "name": "M",
+        "count": 2766,
+        "btnType": 1,
+        "value": "M"
+       },
+       {
+        "name": "L",
+        "count": 2770,
+        "btnType": 1,
+        "value": "L"
+       },
+       {
+        "name": "XL",
+        "count": 2768,
+        "btnType": 1,
+        "value": "XL"
+       },
+       {
+        "name": "2XL",
+        "count": 884,
+        "btnType": 1,
+        "value": "2XL"
+       },
+       {
+        "name": "XXL",
+        "count": 1696,
+        "btnType": 1,
+        "value": "XXL"
+       },
+       {
+        "name": "3XL",
+        "count": 570,
+        "btnType": 1,
+        "value": "3XL"
+       },
+       {
+        "name": "XXXL",
+        "count": 1092,
+        "btnType": 1,
+        "value": "XXXL"
+       },
+       {
+        "name": "4XL",
+        "count": 442,
+        "btnType": 1,
+        "value": "4XL"
+       },
+       {
+        "name": "XXXXL",
+        "count": 710,
+        "btnType": 1,
+        "value": "XXXXL"
+       },
+       {
+        "name": "5XL",
+        "count": 240,
+        "btnType": 1,
+        "value": "5XL"
+       },
+       {
+        "name": "XXXXXL",
+        "count": 30,
+        "btnType": 1,
+        "value": "XXXXXL"
+       },
+       {
+        "name": "26",
+        "count": 8,
+        "btnType": 1,
+        "value": "26"
+       },
+       {
+        "name": "27",
+        "count": 6,
+        "btnType": 1,
+        "value": "27"
+       },
+       {
+        "name": "28",
+        "count": 18,
+        "btnType": 1,
+        "value": "28"
+       },
+       {
+        "name": "29",
+        "count": 8,
+        "btnType": 1,
+        "value": "29"
+       },
+       {
+        "name": "30",
+        "count": 20,
+        "btnType": 1,
+        "value": "30"
+       },
+       {
+        "name": "31",
+        "count": 8,
+        "btnType": 1,
+        "value": "31"
+       },
+       {
+        "name": "32",
+        "count": 20,
+        "btnType": 1,
+        "value": "32"
+       },
+       {
+        "name": "33",
+        "count": 8,
+        "btnType": 1,
+        "value": "33"
+       },
+       {
+        "name": "34",
+        "count": 20,
+        "btnType": 1,
+        "value": "34"
+       },
+       {
+        "name": "35",
+        "count": 8,
+        "btnType": 1,
+        "value": "35"
+       },
+       {
+        "name": "36",
+        "count": 20,
+        "btnType": 1,
+        "value": "36"
+       },
+       {
+        "name": "38",
+        "count": 6,
+        "btnType": 1,
+        "value": "38"
+       },
+       {
+        "name": "40",
+        "count": 8,
+        "btnType": 1,
+        "value": "40"
+       }
+      ],
+      "nested": false,
+      "key": "clothingSizes",
+      "unfold": true
+     }
+    ],
+    "key": "sizeProperties",
+    "unfold": true
+   },
+   {
+    "module": "fit_type",
+    "name": "Gender",
+    "defaultShow": true,
+    "type": 2,
+    "items": [
+     {
+      "name": "Unisex",
+      "count": 1328,
+      "btnType": 1,
+      "value": "1"
+     },
+     {
+      "name": "Men's",
+      "count": 3690,
+      "btnType": 1,
+      "value": "2"
+     },
+     {
+      "name": "Women's",
+      "count": 1980,
+      "btnType": 1,
+      "value": "3"
+     },
+     {
+      "name": "Kids",
+      "count": 2,
+      "btnType": 1,
+      "value": "4"
+     }
+    ],
+    "nested": false,
+    "key": "fitIds",
+    "unfold": true
+   },
+   {
+    "module": "category",
+    "name": "Category",
+    "defaultShow": true,
+    "items": [],
+    "nested": true,
+    "nestedFacets": [
+     {
+      "module": "l3_category_group_by_l1_500000091",
+      "name": "Sneakers",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000091",
+      "items": [
+       {
+        "name": "All",
+        "count": 0,
+        "btnType": 2,
+        "value": "500000091"
+       },
+       {
+        "name": "Skateboarding",
+        "count": 511,
+        "btnType": 1,
+        "value": "500000371"
+       },
+       {
+        "name": "Running",
+        "count": 692,
+        "btnType": 1,
+        "value": "500000375"
+       },
+       {
+        "name": "Basketball",
+        "count": 209,
+        "btnType": 1,
+        "value": "500000369"
+       },
+       {
+        "name": "Lifestyle",
+        "count": 194,
+        "btnType": 1,
+        "value": "500000373"
+       },
+       {
+        "name": "Cleats",
+        "count": 123,
+        "btnType": 1,
+        "value": "500000379"
+       },
+       {
+        "name": "Training",
+        "count": 173,
+        "btnType": 1,
+        "value": "500000377"
+       },
+       {
+        "name": "Outdoors",
+        "count": 17,
+        "btnType": 1,
+        "value": "500000381"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     },
+     {
+      "module": "l3_category_group_by_l1_500000125",
+      "name": "Apparel",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000125",
+      "items": [
+       {
+        "name": "All",
+        "count": 0,
+        "btnType": 2,
+        "value": "500000125"
+       },
+       {
+        "name": "Down",
+        "count": 35,
+        "btnType": 1,
+        "value": "500000269"
+       },
+       {
+        "name": "Jackets",
+        "count": 266,
+        "btnType": 1,
+        "value": "500000274"
+       },
+       {
+        "name": "Jerseys",
+        "count": 183,
+        "btnType": 1,
+        "value": "500000303"
+       },
+       {
+        "name": "Sweatshirts & Hoodies",
+        "count": 174,
+        "btnType": 1,
+        "value": "500000264"
+       },
+       {
+        "name": "T-Shirts",
+        "count": 182,
+        "btnType": 1,
+        "value": "500000281"
+       },
+       {
+        "name": "Sports Bottoms",
+        "count": 78,
+        "btnType": 1,
+        "value": "500000304"
+       },
+       {
+        "name": "Chinos",
+        "count": 69,
+        "btnType": 1,
+        "value": "500000290"
+       },
+       {
+        "name": "Sweatpants",
+        "count": 82,
+        "btnType": 1,
+        "value": "500000292"
+       },
+       {
+        "name": "Padded Coats",
+        "count": 27,
+        "btnType": 1,
+        "value": "500000270"
+       },
+       {
+        "name": "Shorts",
+        "count": 65,
+        "btnType": 1,
+        "value": "500000295"
+       },
+       {
+        "name": "Vests & Tank Tops",
+        "count": 28,
+        "btnType": 1,
+        "value": "500000282"
+       },
+       {
+        "name": "Cargo Pants",
+        "count": 13,
+        "btnType": 1,
+        "value": "500000289"
+       },
+       {
+        "name": "Waistcoats & Gilets",
+        "count": 22,
+        "btnType": 1,
+        "value": "500000268"
+       },
+       {
+        "name": "Shirts & Blouses",
+        "count": 5,
+        "btnType": 1,
+        "value": "500000280"
+       },
+       {
+        "name": "Sports Sets",
+        "count": 20,
+        "btnType": 1,
+        "value": "500000305"
+       },
+       {
+        "name": "Sweaters & Knitwear",
+        "count": 12,
+        "btnType": 1,
+        "value": "500000277"
+       },
+       {
+        "name": "Skirts",
+        "count": 13,
+        "btnType": 1,
+        "value": "500000296"
+       },
+       {
+        "name": "Underwear",
+        "count": 6,
+        "btnType": 1,
+        "value": "500000311"
+       },
+       {
+        "name": "Sports Tops",
+        "count": 35,
+        "btnType": 1,
+        "value": "500000306"
+       },
+       {
+        "name": "Outdoor Jackets & Coats",
+        "count": 7,
+        "btnType": 1,
+        "value": "500000266"
+       },
+       {
+        "name": "Polo Shirts",
+        "count": 16,
+        "btnType": 1,
+        "value": "500000279"
+       },
+       {
+        "name": "Dresses",
+        "count": 5,
+        "btnType": 1,
+        "value": "500000298"
+       },
+       {
+        "name": "Sports Underwear",
+        "count": 21,
+        "btnType": 1,
+        "value": "500000307"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     },
+     {
+      "module": "l3_category_group_by_l1_500000178",
+      "name": "Bags",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000178",
+      "items": [
+       {
+        "name": "All",
+        "count": 0,
+        "btnType": 2,
+        "value": "500000178"
+       },
+       {
+        "name": "Backpacks",
+        "count": 47,
+        "btnType": 1,
+        "value": "500000322"
+       },
+       {
+        "name": "Duffles",
+        "count": 9,
+        "btnType": 1,
+        "value": "500000328"
+       },
+       {
+        "name": "Shoulder Bags",
+        "count": 9,
+        "btnType": 1,
+        "value": "500000316"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     },
+     {
+      "module": "l3_category_group_by_l1_500000106",
+      "name": "Shoes",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000106",
+      "items": [
+       {
+        "name": "All",
+        "count": 0,
+        "btnType": 2,
+        "value": "500000106"
+       },
+       {
+        "name": "Casual Shoes",
+        "count": 8,
+        "btnType": 1,
+        "value": "500000392"
+       },
+       {
+        "name": "Flip Flops",
+        "count": 9,
+        "btnType": 1,
+        "value": "500000397"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     },
+     {
+      "module": "l3_category_group_by_l1",
+      "name": "Accessories",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000196",
+      "items": [
+       {
+        "name": "Peaked Caps",
+        "count": 5,
+        "btnType": 1,
+        "value": "500000343"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     }
+    ],
+    "key": "frontCategoryIds",
+    "unfold": true
+   },
+   {
+    "module": "main_color",
+    "name": "Color",
+    "defaultShow": true,
+    "type": 2,
+    "items": [
+     {
+      "name": "Beige",
+      "count": 168,
+      "label": "#FBF2D3",
+      "btnType": 1,
+      "value": "Beige"
+     },
+     {
+      "name": "Black",
+      "count": 844,
+      "label": "#14151A",
+      "btnType": 1,
+      "value": "Black"
+     },
+     {
+      "name": "Blue",
+      "count": 278,
+      "label": "#3D86E7",
+      "btnType": 1,
+      "value": "Blue"
+     },
+     {
+      "name": "Brown",
+      "count": 186,
+      "label": "#845F57",
+      "btnType": 1,
+      "value": "Brown"
+     },
+     {
+      "name": "Copper",
+      "count": 10,
+      "labelUrl": "https://cdn-img.poizonapp.com/node-common/fa4c8014-e588-6bcc-f97d-dc0e7803732e-36-36.jpeg",
+      "btnType": 1,
+      "value": "Copper"
+     },
+     {
+      "name": "Cyan",
+      "count": 14,
+      "label": "#8EF1F1",
+      "btnType": 1,
+      "value": "Cyan"
+     },
+     {
+      "name": "Gold",
+      "count": 8,
+      "labelUrl": "https://cdn-img.poizonapp.com/node-common/51e4e13d-b754-3d20-0cce-21566625d831-36-36.jpeg",
+      "btnType": 1,
+      "value": "Gold"
+     },
+     {
+      "name": "Gray",
+      "count": 412,
+      "label": "#D7D5CA",
+      "btnType": 1,
+      "value": "Gray"
+     },
+     {
+      "name": "Green",
+      "count": 242,
+      "label": "#78BB53",
+      "btnType": 1,
+      "value": "Green"
+     },
+     {
+      "name": "Orange",
+      "count": 36,
+      "label": "#FF9500",
+      "btnType": 1,
+      "value": "Orange"
+     },
+     {
+      "name": "Pink",
+      "count": 238,
+      "label": "#F6AFCC",
+      "btnType": 1,
+      "value": "Pink"
+     },
+     {
+      "name": "Purple",
+      "count": 138,
+      "label": "#C361C3",
+      "btnType": 1,
+      "value": "Purple"
+     },
+     {
+      "name": "Red",
+      "count": 180,
+      "label": "#E73A4B",
+      "btnType": 1,
+      "value": "Red"
+     },
+     {
+      "name": "Silver",
+      "count": 52,
+      "labelUrl": "https://cdn-img.poizonapp.com/node-common/b8c56b22-fa7a-5b26-f0bb-b7438ba0ef59-36-36.jpeg",
+      "btnType": 1,
+      "value": "Silver"
+     },
+     {
+      "name": "White",
+      "count": 1218,
+      "label": "#FFFFFF",
+      "btnType": 1,
+      "value": "White"
+     },
+     {
+      "name": "Yellow",
+      "count": 106,
+      "label": "#FFEC5B",
+      "btnType": 1,
+      "value": "Yellow"
+     }
+    ],
+    "nested": false,
+    "key": "mainColor",
+    "unfold": true
+   },
+   {
+    "module": "price_range",
+    "name": "Price",
+    "defaultShow": true,
+    "type": 1,
+    "items": [
+     {
+      "name": "$ Low",
+      "count": 0,
+      "btnType": 1,
+      "value": ""
+     },
+     {
+      "name": "$ High",
+      "count": 0,
+      "btnType": 1,
+      "value": ""
+     }
+    ],
+    "nested": false,
+    "key": "priceRange",
+    "unfold": true
+   }
+  ],
+  "pageNum": 2,
+  "facetPanel": [
+   {
+    "module": "filter_have_price",
+    "name": "In-stock only",
+    "defaultShow": true,
+    "type": 5,
+    "items": [
+     {
+      "name": "In-stock only",
+      "count": 0,
+      "btnType": 1,
+      "value": "0"
+     }
+    ],
+    "nested": false,
+    "key": "filterHavePrice",
+    "unfold": true
+   },
+   {
+    "module": "size",
+    "name": "Size",
+    "defaultShow": true,
+    "items": [],
+    "nested": true,
+    "nestedFacets": [
+     {
+      "module": "core_size",
+      "name": "Shoes - Common",
+      "defaultShow": true,
+      "type": 2,
+      "items": [
+       {
+        "name": "230",
+        "count": 2836,
+        "btnType": 1,
+        "value": "230"
+       },
+       {
+        "name": "235",
+        "count": 1218,
+        "btnType": 1,
+        "value": "235"
+       },
+       {
+        "name": "240",
+        "count": 1654,
+        "btnType": 1,
+        "value": "240"
+       },
+       {
+        "name": "245",
+        "count": 3600,
+        "btnType": 1,
+        "value": "245"
+       },
+       {
+        "name": "265",
+        "count": 3638,
+        "btnType": 1,
+        "value": "265"
+       },
+       {
+        "name": "270",
+        "count": 3660,
+        "btnType": 1,
+        "value": "270"
+       },
+       {
+        "name": "275",
+        "count": 3480,
+        "btnType": 1,
+        "value": "275"
+       },
+       {
+        "name": "280",
+        "count": 3502,
+        "btnType": 1,
+        "value": "280"
+       }
+      ],
+      "nested": false,
+      "key": "shoesSizes",
+      "unfold": true
+     },
+     {
+      "module": "all_size",
+      "name": "Shoes - All",
+      "defaultShow": true,
+      "type": 2,
+      "items": [
+       {
+        "name": "210",
+        "count": 8,
+        "btnType": 1,
+        "value": "210"
+       },
+       {
+        "name": "215",
+        "count": 82,
+        "btnType": 1,
+        "value": "215"
+       },
+       {
+        "name": "220",
+        "count": 1188,
+        "btnType": 1,
+        "value": "220"
+       },
+       {
+        "name": "225",
+        "count": 2626,
+        "btnType": 1,
+        "value": "225"
+       },
+       {
+        "name": "250",
+        "count": 3716,
+        "btnType": 1,
+        "value": "250"
+       },
+       {
+        "name": "255",
+        "count": 3654,
+        "btnType": 1,
+        "value": "255"
+       },
+       {
+        "name": "260",
+        "count": 3674,
+        "btnType": 1,
+        "value": "260"
+       },
+       {
+        "name": "285",
+        "count": 3448,
+        "btnType": 1,
+        "value": "285"
+       },
+       {
+        "name": "290",
+        "count": 3472,
+        "btnType": 1,
+        "value": "290"
+       },
+       {
+        "name": "295",
+        "count": 2500,
+        "btnType": 1,
+        "value": "295"
+       },
+       {
+        "name": "300",
+        "count": 2814,
+        "btnType": 1,
+        "value": "300"
+       },
+       {
+        "name": "305",
+        "count": 2214,
+        "btnType": 1,
+        "value": "305"
+       },
+       {
+        "name": "310",
+        "count": 2664,
+        "btnType": 1,
+        "value": "310"
+       },
+       {
+        "name": "315",
+        "count": 1798,
+        "btnType": 1,
+        "value": "315"
+       },
+       {
+        "name": "320",
+        "count": 2302,
+        "btnType": 1,
+        "value": "320"
+       },
+       {
+        "name": "325",
+        "count": 226,
+        "btnType": 1,
+        "value": "325"
+       },
+       {
+        "name": "330",
+        "count": 1350,
+        "btnType": 1,
+        "value": "330"
+       },
+       {
+        "name": "335",
+        "count": 244,
+        "btnType": 1,
+        "value": "335"
+       },
+       {
+        "name": "340",
+        "count": 724,
+        "btnType": 1,
+        "value": "340"
+       },
+       {
+        "name": "345",
+        "count": 76,
+        "btnType": 1,
+        "value": "345"
+       },
+       {
+        "name": "350",
+        "count": 604,
+        "btnType": 1,
+        "value": "350"
+       },
+       {
+        "name": "355",
+        "count": 20,
+        "btnType": 1,
+        "value": "355"
+       },
+       {
+        "name": "360",
+        "count": 68,
+        "btnType": 1,
+        "value": "360"
+       },
+       {
+        "name": "365",
+        "count": 8,
+        "btnType": 1,
+        "value": "365"
+       }
+      ],
+      "nested": false,
+      "key": "shoesSizes",
+      "unfold": true
+     },
+     {
+      "module": "clothing_size",
+      "name": "Apparel",
+      "defaultShow": true,
+      "type": 2,
+      "items": [
+       {
+        "name": "XXXS",
+        "count": 10,
+        "btnType": 1,
+        "value": "XXXS"
+       },
+       {
+        "name": "2XS",
+        "count": 144,
+        "btnType": 1,
+        "value": "2XS"
+       },
+       {
+        "name": "XXS",
+        "count": 608,
+        "btnType": 1,
+        "value": "XXS"
+       },
+       {
+        "name": "XS",
+        "count": 2156,
+        "btnType": 1,
+        "value": "XS"
+       },
+       {
+        "name": "S",
+        "count": 2748,
+        "btnType": 1,
+        "value": "S"
+       },
+       {
+        "name": "M",
+        "count": 2766,
+        "btnType": 1,
+        "value": "M"
+       },
+       {
+        "name": "L",
+        "count": 2770,
+        "btnType": 1,
+        "value": "L"
+       },
+       {
+        "name": "XL",
+        "count": 2768,
+        "btnType": 1,
+        "value": "XL"
+       },
+       {
+        "name": "2XL",
+        "count": 884,
+        "btnType": 1,
+        "value": "2XL"
+       },
+       {
+        "name": "XXL",
+        "count": 1696,
+        "btnType": 1,
+        "value": "XXL"
+       },
+       {
+        "name": "3XL",
+        "count": 570,
+        "btnType": 1,
+        "value": "3XL"
+       },
+       {
+        "name": "XXXL",
+        "count": 1092,
+        "btnType": 1,
+        "value": "XXXL"
+       },
+       {
+        "name": "4XL",
+        "count": 442,
+        "btnType": 1,
+        "value": "4XL"
+       },
+       {
+        "name": "XXXXL",
+        "count": 710,
+        "btnType": 1,
+        "value": "XXXXL"
+       },
+       {
+        "name": "5XL",
+        "count": 240,
+        "btnType": 1,
+        "value": "5XL"
+       },
+       {
+        "name": "XXXXXL",
+        "count": 30,
+        "btnType": 1,
+        "value": "XXXXXL"
+       },
+       {
+        "name": "26",
+        "count": 8,
+        "btnType": 1,
+        "value": "26"
+       },
+       {
+        "name": "27",
+        "count": 6,
+        "btnType": 1,
+        "value": "27"
+       },
+       {
+        "name": "28",
+        "count": 18,
+        "btnType": 1,
+        "value": "28"
+       },
+       {
+        "name": "29",
+        "count": 8,
+        "btnType": 1,
+        "value": "29"
+       },
+       {
+        "name": "30",
+        "count": 20,
+        "btnType": 1,
+        "value": "30"
+       },
+       {
+        "name": "31",
+        "count": 8,
+        "btnType": 1,
+        "value": "31"
+       },
+       {
+        "name": "32",
+        "count": 20,
+        "btnType": 1,
+        "value": "32"
+       },
+       {
+        "name": "33",
+        "count": 8,
+        "btnType": 1,
+        "value": "33"
+       },
+       {
+        "name": "34",
+        "count": 20,
+        "btnType": 1,
+        "value": "34"
+       },
+       {
+        "name": "35",
+        "count": 8,
+        "btnType": 1,
+        "value": "35"
+       },
+       {
+        "name": "36",
+        "count": 20,
+        "btnType": 1,
+        "value": "36"
+       },
+       {
+        "name": "38",
+        "count": 6,
+        "btnType": 1,
+        "value": "38"
+       },
+       {
+        "name": "40",
+        "count": 8,
+        "btnType": 1,
+        "value": "40"
+       }
+      ],
+      "nested": false,
+      "key": "clothingSizes",
+      "unfold": true
+     }
+    ],
+    "key": "sizeProperties",
+    "unfold": true
+   },
+   {
+    "module": "fit_type",
+    "name": "Gender",
+    "defaultShow": true,
+    "type": 2,
+    "items": [
+     {
+      "name": "Unisex",
+      "count": 1328,
+      "btnType": 1,
+      "value": "1"
+     },
+     {
+      "name": "Men's",
+      "count": 3690,
+      "btnType": 1,
+      "value": "2"
+     },
+     {
+      "name": "Women's",
+      "count": 1980,
+      "btnType": 1,
+      "value": "3"
+     },
+     {
+      "name": "Kids",
+      "count": 2,
+      "btnType": 1,
+      "value": "4"
+     }
+    ],
+    "nested": false,
+    "key": "fitIds",
+    "unfold": true
+   },
+   {
+    "module": "category",
+    "name": "Category",
+    "defaultShow": true,
+    "items": [],
+    "nested": true,
+    "nestedFacets": [
+     {
+      "module": "l3_category_group_by_l1_500000091",
+      "name": "Sneakers",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000091",
+      "items": [
+       {
+        "name": "All",
+        "count": 0,
+        "btnType": 2,
+        "value": "500000091"
+       },
+       {
+        "name": "Skateboarding",
+        "count": 511,
+        "btnType": 1,
+        "value": "500000371"
+       },
+       {
+        "name": "Running",
+        "count": 692,
+        "btnType": 1,
+        "value": "500000375"
+       },
+       {
+        "name": "Basketball",
+        "count": 209,
+        "btnType": 1,
+        "value": "500000369"
+       },
+       {
+        "name": "Lifestyle",
+        "count": 194,
+        "btnType": 1,
+        "value": "500000373"
+       },
+       {
+        "name": "Cleats",
+        "count": 123,
+        "btnType": 1,
+        "value": "500000379"
+       },
+       {
+        "name": "Training",
+        "count": 173,
+        "btnType": 1,
+        "value": "500000377"
+       },
+       {
+        "name": "Outdoors",
+        "count": 17,
+        "btnType": 1,
+        "value": "500000381"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     },
+     {
+      "module": "l3_category_group_by_l1_500000125",
+      "name": "Apparel",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000125",
+      "items": [
+       {
+        "name": "All",
+        "count": 0,
+        "btnType": 2,
+        "value": "500000125"
+       },
+       {
+        "name": "Down",
+        "count": 35,
+        "btnType": 1,
+        "value": "500000269"
+       },
+       {
+        "name": "Jackets",
+        "count": 266,
+        "btnType": 1,
+        "value": "500000274"
+       },
+       {
+        "name": "Jerseys",
+        "count": 183,
+        "btnType": 1,
+        "value": "500000303"
+       },
+       {
+        "name": "Sweatshirts & Hoodies",
+        "count": 174,
+        "btnType": 1,
+        "value": "500000264"
+       },
+       {
+        "name": "T-Shirts",
+        "count": 182,
+        "btnType": 1,
+        "value": "500000281"
+       },
+       {
+        "name": "Sports Bottoms",
+        "count": 78,
+        "btnType": 1,
+        "value": "500000304"
+       },
+       {
+        "name": "Chinos",
+        "count": 69,
+        "btnType": 1,
+        "value": "500000290"
+       },
+       {
+        "name": "Sweatpants",
+        "count": 82,
+        "btnType": 1,
+        "value": "500000292"
+       },
+       {
+        "name": "Padded Coats",
+        "count": 27,
+        "btnType": 1,
+        "value": "500000270"
+       },
+       {
+        "name": "Shorts",
+        "count": 65,
+        "btnType": 1,
+        "value": "500000295"
+       },
+       {
+        "name": "Vests & Tank Tops",
+        "count": 28,
+        "btnType": 1,
+        "value": "500000282"
+       },
+       {
+        "name": "Cargo Pants",
+        "count": 13,
+        "btnType": 1,
+        "value": "500000289"
+       },
+       {
+        "name": "Waistcoats & Gilets",
+        "count": 22,
+        "btnType": 1,
+        "value": "500000268"
+       },
+       {
+        "name": "Shirts & Blouses",
+        "count": 5,
+        "btnType": 1,
+        "value": "500000280"
+       },
+       {
+        "name": "Sports Sets",
+        "count": 20,
+        "btnType": 1,
+        "value": "500000305"
+       },
+       {
+        "name": "Sweaters & Knitwear",
+        "count": 12,
+        "btnType": 1,
+        "value": "500000277"
+       },
+       {
+        "name": "Skirts",
+        "count": 13,
+        "btnType": 1,
+        "value": "500000296"
+       },
+       {
+        "name": "Underwear",
+        "count": 6,
+        "btnType": 1,
+        "value": "500000311"
+       },
+       {
+        "name": "Sports Tops",
+        "count": 35,
+        "btnType": 1,
+        "value": "500000306"
+       },
+       {
+        "name": "Outdoor Jackets & Coats",
+        "count": 7,
+        "btnType": 1,
+        "value": "500000266"
+       },
+       {
+        "name": "Polo Shirts",
+        "count": 16,
+        "btnType": 1,
+        "value": "500000279"
+       },
+       {
+        "name": "Dresses",
+        "count": 5,
+        "btnType": 1,
+        "value": "500000298"
+       },
+       {
+        "name": "Sports Underwear",
+        "count": 21,
+        "btnType": 1,
+        "value": "500000307"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     },
+     {
+      "module": "l3_category_group_by_l1_500000178",
+      "name": "Bags",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000178",
+      "items": [
+       {
+        "name": "All",
+        "count": 0,
+        "btnType": 2,
+        "value": "500000178"
+       },
+       {
+        "name": "Backpacks",
+        "count": 47,
+        "btnType": 1,
+        "value": "500000322"
+       },
+       {
+        "name": "Duffles",
+        "count": 9,
+        "btnType": 1,
+        "value": "500000328"
+       },
+       {
+        "name": "Shoulder Bags",
+        "count": 9,
+        "btnType": 1,
+        "value": "500000316"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     },
+     {
+      "module": "l3_category_group_by_l1_500000106",
+      "name": "Shoes",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000106",
+      "items": [
+       {
+        "name": "All",
+        "count": 0,
+        "btnType": 2,
+        "value": "500000106"
+       },
+       {
+        "name": "Casual Shoes",
+        "count": 8,
+        "btnType": 1,
+        "value": "500000392"
+       },
+       {
+        "name": "Flip Flops",
+        "count": 9,
+        "btnType": 1,
+        "value": "500000397"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     },
+     {
+      "module": "l3_category_group_by_l1",
+      "name": "Accessories",
+      "defaultShow": true,
+      "type": 2,
+      "value": "500000196",
+      "items": [
+       {
+        "name": "Peaked Caps",
+        "count": 5,
+        "btnType": 1,
+        "value": "500000343"
+       }
+      ],
+      "nested": false,
+      "key": "frontCategoryIds",
+      "unfold": true
+     }
+    ],
+    "key": "frontCategoryIds",
+    "unfold": true
+   },
+   {
+    "module": "series",
+    "name": "Collection",
+    "defaultShow": true,
+    "type": 2,
+    "items": [
+     {
+      "name": "Air Force 1",
+      "count": 196,
+      "btnType": 1,
+      "value": "1000681"
+     },
+     {
+      "name": "Dunk",
+      "count": 122,
+      "btnType": 1,
+      "value": "1000827"
+     },
+     {
+      "name": "Vomero 5",
+      "count": 23,
+      "btnType": 1,
+      "value": "1072548"
+     },
+     {
+      "name": "Blazer",
+      "count": 30,
+      "btnType": 1,
+      "value": "1000825"
+     },
+     {
+      "name": "Dunk SB",
+      "count": 16,
+      "btnType": 1,
+      "value": "1000871"
+     },
+     {
+      "name": "SB Force 58",
+      "count": 5,
+      "btnType": 1,
+      "value": "1003338"
+     },
+     {
+      "name": "Air Max 90",
+      "count": 32,
+      "btnType": 1,
+      "value": "1000149"
+     },
+     {
+      "name": "Air Max 97",
+      "count": 20,
+      "btnType": 1,
+      "value": "1000146"
+     },
+     {
+      "name": "Sportswear",
+      "count": 35,
+      "btnType": 1,
+      "value": "1020537"
+     },
+     {
+      "name": "Air Max 270",
+      "count": 13,
+      "btnType": 1,
+      "value": "1000151"
+     },
+     {
+      "name": "Ja 1",
+      "count": 5,
+      "btnType": 1,
+      "value": "1013376"
+     },
+     {
+      "name": "Pegasus 41",
+      "count": 13,
+      "btnType": 1,
+      "value": "1032748"
+     },
+     {
+      "name": "P-6000",
+      "count": 22,
+      "btnType": 1,
+      "value": "460"
+     },
+     {
+      "name": "Dunk High",
+      "count": 19,
+      "btnType": 1,
+      "value": "1000826"
+     },
+     {
+      "name": "Vomero 18",
+      "count": 24,
+      "btnType": 1,
+      "value": "1069451"
+     },
+     {
+      "name": "WINDRUNNER",
+      "count": 5,
+      "btnType": 1,
+      "value": "1076815"
+     },
+     {
+      "name": "Pegasus 40",
+      "count": 5,
+      "btnType": 1,
+      "value": "1017048"
+     },
+     {
+      "name": "Vomero Plus",
+      "count": 16,
+      "btnType": 1,
+      "value": "1077203"
+     },
+     {
+      "name": "Air Force1 Shadow",
+      "count": 5,
+      "btnType": 1,
+      "value": "1040232"
+     },
+     {
+      "name": "Air Max 1",
+      "count": 24,
+      "btnType": 1,
+      "value": "1000154"
+     },
+     {
+      "name": "ACG",
+      "count": 67,
+      "btnType": 1,
+      "value": "444"
+     },
+     {
+      "name": "Air Max Scorpion",
+      "count": 6,
+      "btnType": 1,
+      "value": "1009943"
+     },
+     {
+      "name": "Air Max Pre-Day",
+      "count": 5,
+      "btnType": 1,
+      "value": "1001877"
+     },
+     {
+      "name": "Court Vision 1",
+      "count": 5,
+      "btnType": 1,
+      "value": "1012178"
+     },
+     {
+      "name": "Pegasus Premium",
+      "count": 10,
+      "btnType": 1,
+      "value": "1070866"
+     },
+     {
+      "name": "Zoom Vapor 15",
+      "count": 6,
+      "btnType": 1,
+      "value": "1060926"
+     },
+     {
+      "name": "Zoom Gravity 1",
+      "count": 5,
+      "btnType": 1,
+      "value": "1010815"
+     },
+     {
+      "name": "Air Max Plus",
+      "count": 13,
+      "btnType": 1,
+      "value": "1000158"
+     },
+     {
+      "name": "Dri-Fit",
+      "count": 43,
+      "btnType": 1,
+      "value": "1025838"
+     },
+     {
+      "name": "Tiempo Legend 10",
+      "count": 6,
+      "btnType": 1,
+      "value": "1023427"
+     },
+     {
+      "name": "Pegasus Plus",
+      "count": 6,
+      "btnType": 1,
+      "value": "1052988"
+     },
+     {
+      "name": "Mercurial Vapor 16",
+      "count": 5,
+      "btnType": 1,
+      "value": "1039200"
+     },
+     {
+      "name": "Shox TL",
+      "count": 5,
+      "btnType": 1,
+      "value": "1010819"
+     },
+     {
+      "name": "Therma-FIT",
+      "count": 13,
+      "btnType": 1,
+      "value": "1029679"
+     },
+     {
+      "name": "Heritage",
+      "count": 6,
+      "btnType": 1,
+      "value": "1009253"
+     },
+     {
+      "name": "Swoosh",
+      "count": 10,
+      "btnType": 1,
+      "value": "1029829"
+     },
+     {
+      "name": "Phantom 6",
+      "count": 7,
+      "btnType": 1,
+      "value": "1081676"
+     },
+     {
+      "name": "Sportswear Tech Fleece",
+      "count": 5,
+      "btnType": 1,
+      "value": "1029682"
+     },
+     {
+      "name": "SuperRep",
+      "count": 9,
+      "btnType": 1,
+      "value": "995"
+     },
+     {
+      "name": "Air Max 95",
+      "count": 13,
+      "btnType": 1,
+      "value": "1000148"
+     },
+     {
+      "name": "Vapor Pro 3",
+      "count": 6,
+      "btnType": 1,
+      "value": "1067771"
+     },
+     {
+      "name": "Club",
+      "count": 10,
+      "btnType": 1,
+      "value": "1029699"
+     },
+     {
+      "name": "Shox R4",
+      "count": 6,
+      "btnType": 1,
+      "value": "1010818"
+     },
+     {
+      "name": "Nike x Nocta",
+      "count": 8,
+      "btnType": 1,
+      "value": "1017301"
+     },
+     {
+      "name": "Structure 26",
+      "count": 6,
+      "btnType": 1,
+      "value": "1084874"
+     },
+     {
+      "name": "Air Superfly",
+      "count": 5,
+      "btnType": 1,
+      "value": "1070962"
+     },
+     {
+      "name": "Air Max Moto 2K",
+      "count": 5,
+      "btnType": 1,
+      "value": "1079285"
+     },
+     {
+      "name": "Air Max Dn8",
+      "count": 5,
+      "btnType": 1,
+      "value": "1069192"
+     },
+     {
+      "name": "Court Slam",
+      "count": 13,
+      "btnType": 1,
+      "value": "1036879"
+     },
+     {
+      "name": "Matte",
+      "count": 13,
+      "btnType": 1,
+      "value": "1089370"
+     },
+     {
+      "name": "Nike clothing",
+      "count": 15,
+      "btnType": 1,
+      "value": "321"
+     }
+    ],
+    "nested": false,
+    "key": "frontSeries",
+    "unfold": true
+   },
+   {
+    "module": "main_color",
+    "name": "Color",
+    "defaultShow": true,
+    "type": 2,
+    "items": [
+     {
+      "name": "Beige",
+      "count": 168,
+      "label": "#FBF2D3",
+      "btnType": 1,
+      "value": "Beige"
+     },
+     {
+      "name": "Black",
+      "count": 844,
+      "label": "#14151A",
+      "btnType": 1,
+      "value": "Black"
+     },
+     {
+      "name": "Blue",
+      "count": 278,
+      "label": "#3D86E7",
+      "btnType": 1,
+      "value": "Blue"
+     },
+     {
+      "name": "Brown",
+      "count": 186,
+      "label": "#845F57",
+      "btnType": 1,
+      "value": "Brown"
+     },
+     {
+      "name": "Copper",
+      "count": 10,
+      "labelUrl": "https://cdn-img.poizonapp.com/node-common/fa4c8014-e588-6bcc-f97d-dc0e7803732e-36-36.jpeg",
+      "btnType": 1,
+      "value": "Copper"
+     },
+     {
+      "name": "Cyan",
+      "count": 14,
+      "label": "#8EF1F1",
+      "btnType": 1,
+      "value": "Cyan"
+     },
+     {
+      "name": "Gold",
+      "count": 8,
+      "labelUrl": "https://cdn-img.poizonapp.com/node-common/51e4e13d-b754-3d20-0cce-21566625d831-36-36.jpeg",
+      "btnType": 1,
+      "value": "Gold"
+     },
+     {
+      "name": "Gray",
+      "count": 412,
+      "label": "#D7D5CA",
+      "btnType": 1,
+      "value": "Gray"
+     },
+     {
+      "name": "Green",
+      "count": 242,
+      "label": "#78BB53",
+      "btnType": 1,
+      "value": "Green"
+     },
+     {
+      "name": "Orange",
+      "count": 36,
+      "label": "#FF9500",
+      "btnType": 1,
+      "value": "Orange"
+     },
+     {
+      "name": "Pink",
+      "count": 238,
+      "label": "#F6AFCC",
+      "btnType": 1,
+      "value": "Pink"
+     },
+     {
+      "name": "Purple",
+      "count": 138,
+      "label": "#C361C3",
+      "btnType": 1,
+      "value": "Purple"
+     },
+     {
+      "name": "Red",
+      "count": 180,
+      "label": "#E73A4B",
+      "btnType": 1,
+      "value": "Red"
+     },
+     {
+      "name": "Silver",
+      "count": 52,
+      "labelUrl": "https://cdn-img.poizonapp.com/node-common/b8c56b22-fa7a-5b26-f0bb-b7438ba0ef59-36-36.jpeg",
+      "btnType": 1,
+      "value": "Silver"
+     },
+     {
+      "name": "White",
+      "count": 1218,
+      "label": "#FFFFFF",
+      "btnType": 1,
+      "value": "White"
+     },
+     {
+      "name": "Yellow",
+      "count": 106,
+      "label": "#FFEC5B",
+      "btnType": 1,
+      "value": "Yellow"
+     }
+    ],
+    "nested": false,
+    "key": "mainColor",
+    "unfold": true
+   },
+   {
+    "module": "price_range",
+    "name": "Price",
+    "defaultShow": true,
+    "type": 1,
+    "items": [
+     {
+      "name": "$ Low",
+      "count": 0,
+      "btnType": 1,
+      "value": ""
+     },
+     {
+      "name": "$ High",
+      "count": 0,
+      "btnType": 1,
+      "value": ""
+     }
+    ],
+    "nested": false,
+    "key": "priceRange",
+    "unfold": true
+   }
+  ],
+  "showFavoriteSwitch": true,
+  "facets": [
+   {
+    "name": "Category",
+    "type": 2,
+    "items": [
+     {
+      "name": "Skateboarding",
+      "count": 508,
+      "value": "500000371"
+     },
+     {
+      "name": "Running",
+      "count": 696,
+      "value": "500000375"
+     },
+     {
+      "name": "Basketball",
+      "count": 208,
+      "value": "500000369"
+     },
+     {
+      "name": "Lifestyle",
+      "count": 194,
+      "value": "500000373"
+     },
+     {
+      "name": "Down",
+      "count": 35,
+      "value": "500000269"
+     },
+     {
+      "name": "Jackets",
+      "count": 265,
+      "value": "500000274"
+     },
+     {
+      "name": "Cleats",
+      "count": 122,
+      "value": "500000379"
+     },
+     {
+      "name": "Backpacks",
+      "count": 47,
+      "value": "500000322"
+     },
+     {
+      "name": "Jerseys",
+      "count": 183,
+      "value": "500000303"
+     },
+     {
+      "name": "Sweatshirts & Hoodies",
+      "count": 174,
+      "value": "500000264"
+     },
+     {
+      "name": "Training",
+      "count": 173,
+      "value": "500000377"
+     },
+     {
+      "name": "Outdoors",
+      "count": 17,
+      "value": "500000381"
+     },
+     {
+      "name": "T-Shirts",
+      "count": 183,
+      "value": "500000281"
+     },
+     {
+      "name": "Sports Bottoms",
+      "count": 78,
+      "value": "500000304"
+     },
+     {
+      "name": "Chinos",
+      "count": 69,
+      "value": "500000290"
+     },
+     {
+      "name": "Sweatpants",
+      "count": 83,
+      "value": "500000292"
+     },
+     {
+      "name": "Padded Coats",
+      "count": 27,
+      "value": "500000270"
+     },
+     {
+      "name": "Shorts",
+      "count": 65,
+      "value": "500000295"
+     },
+     {
+      "name": "Casual Shoes",
+      "count": 8,
+      "value": "500000392"
+     },
+     {
+      "name": "Flip Flops",
+      "count": 9,
+      "value": "500000397"
+     },
+     {
+      "name": "Duffles",
+      "count": 9,
+      "value": "500000328"
+     },
+     {
+      "name": "Vests & Tank Tops",
+      "count": 28,
+      "value": "500000282"
+     },
+     {
+      "name": "Shirts & Blouses",
+      "count": 6,
+      "value": "500000280"
+     },
+     {
+      "name": "Cargo Pants",
+      "count": 13,
+      "value": "500000289"
+     },
+     {
+      "name": "Waistcoats & Gilets",
+      "count": 22,
+      "value": "500000268"
+     },
+     {
+      "name": "Sports Sets",
+      "count": 20,
+      "value": "500000305"
+     },
+     {
+      "name": "Peaked Caps",
+      "count": 5,
+      "value": "500000343"
+     },
+     {
+      "name": "Sweaters & Knitwear",
+      "count": 12,
+      "value": "500000277"
+     },
+     {
+      "name": "Skirts",
+      "count": 13,
+      "value": "500000296"
+     },
+     {
+      "name": "Underwear",
+      "count": 6,
+      "value": "500000311"
+     },
+     {
+      "name": "Sports Tops",
+      "count": 35,
+      "value": "500000306"
+     },
+     {
+      "name": "Shoulder Bags",
+      "count": 9,
+      "value": "500000316"
+     },
+     {
+      "name": "Outdoor Jackets & Coats",
+      "count": 7,
+      "value": "500000266"
+     },
+     {
+      "name": "Polo Shirts",
+      "count": 16,
+      "value": "500000279"
+     },
+     {
+      "name": "Dresses",
+      "count": 5,
+      "value": "500000298"
+     },
+     {
+      "name": "Sports Underwear",
+      "count": 21,
+      "value": "500000307"
+     }
+    ],
+    "key": "frontCategoryIds",
+    "unfold": true
+   },
+   {
+    "name": "Gender",
+    "type": 2,
+    "items": [
+     {
+      "name": "Unisex",
+      "count": 1326,
+      "value": "1"
+     },
+     {
+      "name": "Men",
+      "count": 3690,
+      "value": "2"
+     },
+     {
+      "name": "Women",
+      "count": 1982,
+      "value": "3"
+     },
+     {
+      "name": "Kids",
+      "count": 2,
+      "value": "4"
+     }
+    ],
+    "key": "fitIds",
+    "unfold": true
+   },
+   {
+    "name": "Shoes",
+    "type": 2,
+    "items": [
+     {
+      "name": "220",
+      "count": 638,
+      "value": "220"
+     },
+     {
+      "name": "225",
+      "count": 878,
+      "value": "225"
+     },
+     {
+      "name": "230",
+      "count": 1176,
+      "value": "230"
+     },
+     {
+      "name": "235",
+      "count": 746,
+      "value": "235"
+     },
+     {
+      "name": "240",
+      "count": 786,
+      "value": "240"
+     },
+     {
+      "name": "245",
+      "count": 1718,
+      "value": "245"
+     },
+     {
+      "name": "250",
+      "count": 2048,
+      "value": "250"
+     },
+     {
+      "name": "255",
+      "count": 2038,
+      "value": "255"
+     },
+     {
+      "name": "260",
+      "count": 2134,
+      "value": "260"
+     },
+     {
+      "name": "265",
+      "count": 2070,
+      "value": "265"
+     },
+     {
+      "name": "270",
+      "count": 2164,
+      "value": "270"
+     },
+     {
+      "name": "275",
+      "count": 1786,
+      "value": "275"
+     },
+     {
+      "name": "280",
+      "count": 1778,
+      "value": "280"
+     },
+     {
+      "name": "285",
+      "count": 1570,
+      "value": "285"
+     },
+     {
+      "name": "290",
+      "count": 1446,
+      "value": "290"
+     },
+     {
+      "name": "295",
+      "count": 570,
+      "value": "295"
+     },
+     {
+      "name": "300",
+      "count": 1016,
+      "value": "300"
+     },
+     {
+      "name": "305",
+      "count": 160,
+      "value": "305"
+     },
+     {
+      "name": "310",
+      "count": 578,
+      "value": "310"
+     },
+     {
+      "name": "315",
+      "count": 14,
+      "value": "315"
+     },
+     {
+      "name": "320",
+      "count": 154,
+      "value": "320"
+     },
+     {
+      "name": "330",
+      "count": 138,
+      "value": "330"
+     },
+     {
+      "name": "340",
+      "count": 6,
+      "value": "340"
+     },
+     {
+      "name": "360",
+      "count": 8,
+      "value": "360"
+     }
+    ],
+    "key": "shoesSizes",
+    "unfold": true
+   },
+   {
+    "name": "Apparel",
+    "type": 2,
+    "items": [
+     {
+      "name": "2XS",
+      "count": 34,
+      "value": "2XS"
+     },
+     {
+      "name": "XXS",
+      "count": 40,
+      "value": "XXS"
+     },
+     {
+      "name": "XS",
+      "count": 446,
+      "value": "XS"
+     },
+     {
+      "name": "S",
+      "count": 1340,
+      "value": "S"
+     },
+     {
+      "name": "M",
+      "count": 1712,
+      "value": "M"
+     },
+     {
+      "name": "L",
+      "count": 1732,
+      "value": "L"
+     },
+     {
+      "name": "XL",
+      "count": 1568,
+      "value": "XL"
+     },
+     {
+      "name": "2XL",
+      "count": 448,
+      "value": "2XL"
+     },
+     {
+      "name": "XXL",
+      "count": 612,
+      "value": "XXL"
+     },
+     {
+      "name": "3XL",
+      "count": 124,
+      "value": "3XL"
+     },
+     {
+      "name": "XXXL",
+      "count": 114,
+      "value": "XXXL"
+     },
+     {
+      "name": "4XL",
+      "count": 26,
+      "value": "4XL"
+     },
+     {
+      "name": "XXXXL",
+      "count": 36,
+      "value": "XXXXL"
+     },
+     {
+      "name": "5XL",
+      "count": 8,
+      "value": "5XL"
+     },
+     {
+      "name": "30",
+      "count": 10,
+      "value": "30"
+     },
+     {
+      "name": "32",
+      "count": 12,
+      "value": "32"
+     },
+     {
+      "name": "34",
+      "count": 8,
+      "value": "34"
+     },
+     {
+      "name": "44",
+      "count": 6,
+      "value": "44"
+     }
+    ],
+    "key": "clothingSizes",
+    "unfold": true
+   },
+   {
+    "name": "Price",
+    "type": 1,
+    "items": [
+     {
+      "name": "100,020원",
+      "count": 0,
+      "value": "100020"
+     },
+     {
+      "name": "199,880원",
+      "count": 0,
+      "value": "199880"
+     }
+    ],
+    "key": "priceRange",
+    "unfold": true
+   }
+  ],
+  "facetCountInfo": {
+   "hitsCount": 1200,
+   "hitsCountText": "23K",
+   "hitsMax": true,
+   "hitsCountDisplayText": "View 23K items"
+  },
+  "total": 1200,
+  "requestId": "d7b2fd3e79cd4d30",
+  "spuList": [
+   {
+    "saleTag": "1.8K sold",
+    "level2CategoryName": "Tops",
+    "salesTags": [],
+    "level1CategoryName": "Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "101,680원",
+     "money": {
+      "amount": "101680",
+      "minUnitVal": 101680,
+      "currency": "KRW"
+     },
+     "amountText": "101,680",
+     "sign": "+",
+     "absText": "101,680"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_638652134.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike WINDRUNNER Sweatshirt Men's Red Black",
+    "categoryName": "Sweatshirts",
+    "articleNumber": "HV0950-687",
+    "currency": "KRW",
+    "skuId": 2413178563,
+    "level1CategoryId": 2,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250407/53a7053763bd4a318e70919131e38364.jpg",
+    "url": "/product/nike-windrunner-sweatshirt-men-s-red-black-638652134",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 638652134,
+    "sellDate": 1738339200000,
+    "level2CategoryId": 3,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1002848,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "1.2K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "124,300원",
+     "money": {
+      "amount": "124300",
+      "minUnitVal": 124300,
+      "currency": "KRW"
+     },
+     "amountText": "124,300",
+     "sign": "+",
+     "absText": "124,300"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300182459217514.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Vomero Plus Abrasion-Resistant Breathable Rebound Low-top Running Shoes Men's Black Red",
+    "categoryName": "Running Shoes",
+    "articleNumber": "HV8150-017",
+    "currency": "KRW",
+    "skuId": 8303790177657514,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260615/eb55fa35699347969e576ef67ab78817.jpg",
+    "url": "/product/nike-vomero-plus-running-shoes-men-s-carbon-black-bright-dark-red-university-red-black-8300182459217514",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300182459217514,
+    "sellDate": 1781452800000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "16K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "156,200원",
+     "money": {
+      "amount": "156200",
+      "minUnitVal": 156200,
+      "currency": "KRW"
+     },
+     "amountText": "156,200",
+     "sign": "+",
+     "absText": "156,200"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300018455842783.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Vomero Plus Cushioning Slip-Resistant Breathable Low-top ZoomX Midsole Casual Long Distance Running Sprint",
+    "categoryName": "Running Shoes",
+    "articleNumber": "HV8150-003",
+    "currency": "KRW",
+    "skuId": 8300353056852783,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260327/dc3ee1478136440a8d5ba7cf06f51545.jpg",
+    "url": "/product/nike-vomero-plus-slip-resistant-abrasion-resistant-low-top-running-shoes-unisex-black-8300018455842783",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300018455842783,
+    "sellDate": 1754236800000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "saleTag": "12K sold",
+    "level2CategoryName": "Sandals & Slippers",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "109,570원",
+     "money": {
+      "amount": "109570",
+      "minUnitVal": 109570,
+      "currency": "KRW"
+     },
+     "amountText": "109,570",
+     "sign": "+",
+     "absText": "109,570"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300070443540033.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Mind 001 Closed Toe Slippers Unisex Black",
+    "categoryName": "Closed Toe Slippers",
+    "articleNumber": "HQ4307-001",
+    "currency": "KRW",
+    "skuId": 8301428003930033,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260209/370b586fbb0f4a05b302cc790a199d73.jpg",
+    "url": "/product/nike-mind-001-closed-toe-slippers-men-s-black-8300070443540033",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300070443540033,
+    "sellDate": 1793462400000,
+    "level2CategoryId": 410,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1002453,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "2.6M sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "108,900원",
+     "money": {
+      "amount": "108900",
+      "minUnitVal": 108900,
+      "currency": "KRW"
+     },
+     "amountText": "108,900",
+     "sign": "+",
+     "absText": "108,900"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60672682.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4,24-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Air Force 1 Low '07 'Triple White'",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "CW2288-111",
+    "currency": "KRW",
+    "skuId": 879447851,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260703/dc5a5e9bac6c49afa2c6a34f25747312.jpg",
+    "url": "/product/nike-air-force-1-low-07-triple-white-60672682",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60672682,
+    "sellDate": 1613318400000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "19K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "112,690원",
+     "money": {
+      "amount": "112690",
+      "minUnitVal": 112690,
+      "currency": "KRW"
+     },
+     "amountText": "112,690",
+     "sign": "+",
+     "absText": "112,690"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300024629001956.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Zoom Fly 6 Abrasion Resistant Support Height Increasing Rebound Low top Casual Marathon Racing Running Shoes Men's",
+    "categoryName": "Running Shoes",
+    "articleNumber": "FN8454-402",
+    "currency": "KRW",
+    "skuId": 8300471766731956,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251210/65a0f499b54c49bda0caf1c266f1b431.jpg",
+    "url": "/product/nike-zoom-fly-6-abrasion-resistant-low-top-casual-running-shoes-men-s-blue-8300024629001956",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300024629001956,
+    "sellDate": 1751299200000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "13K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "132,000원",
+     "money": {
+      "amount": "132000",
+      "minUnitVal": 132000,
+      "currency": "KRW"
+     },
+     "amountText": "132,000",
+     "sign": "+",
+     "absText": "132,000"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300146857100268.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Vomero Plus Cushioning Breathable Rebound Low top Running Shoes Men's White Black",
+    "categoryName": "Running Shoes",
+    "articleNumber": "II7181-102",
+    "currency": "KRW",
+    "skuId": 8303071632990268,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260315/7efa0b1d28aa4dacaf5241d6c34813e2.jpg",
+    "url": "/product/nike-vomero-plus-running-shoes-black-lace-up-platform-round-tip-rubber-white-ii7181-102-8300146857100268",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300146857100268,
+    "sellDate": 1773504000000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "5.1K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "119,900원",
+     "money": {
+      "amount": "119900",
+      "minUnitVal": 119900,
+      "currency": "KRW"
+     },
+     "amountText": "119,900",
+     "sign": "+",
+     "absText": "119,900"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300099581124813.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Vomero Plus Running Shoes Men's Hydrogen Blue",
+    "categoryName": "Running Shoes",
+    "articleNumber": "HV8150-404",
+    "currency": "KRW",
+    "skuId": 8302029567284813,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260327/7ebd269fde4943a0b3654a3a03119779.jpg",
+    "url": "/product/nike-vomero-plus-running-shoes-blue-lace-up-mesh-platform-round-tip-rubber-hv8150-404-8300099581124813",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300099581124813,
+    "sellDate": 1769875200000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "saleTag": "15K sold",
+    "level2CategoryName": "Sandals & Slippers",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "110,000원",
+     "money": {
+      "amount": "110000",
+      "minUnitVal": 110000,
+      "currency": "KRW"
+     },
+     "amountText": "110,000",
+     "sign": "+",
+     "absText": "110,000"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300062220234351.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Mind 001 Closed Toe Slippers Men's Light Smoke Gray",
+    "categoryName": "Closed Toe Slippers",
+    "articleNumber": "HQ4307-003",
+    "currency": "KRW",
+    "skuId": 8301271329714351,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260112/1b05bed0ad2b4092a36eb2de82e65d8f.jpg",
+    "url": "/product/nike-mind-001-no-special-function-closed-toe-slippers-men-s-white-8300062220234351",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300062220234351,
+    "sellDate": 1793462400000,
+    "level2CategoryId": 410,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1002453,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "40K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "134,080원",
+     "money": {
+      "amount": "134080",
+      "minUnitVal": 134080,
+      "currency": "KRW"
+     },
+     "amountText": "134,080",
+     "sign": "+",
+     "absText": "134,080"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_628634536.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Support Rebound Low top Marathon Training Long Distance Running Shoes Men's White Gray Black",
+    "categoryName": "Running Shoes",
+    "articleNumber": "FN8454-100",
+    "currency": "KRW",
+    "skuId": 2336239480,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251209/6cad807c659d4c11911975bed17ad1b8.jpg",
+    "url": "/product/nike-zoom-fly-6-white-smoke-grey-628634536",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 628634536,
+    "sellDate": 1730390400000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Luggage & Bags > Backpacks",
+    "saleTag": "116 sold",
+    "level2CategoryName": "Bags",
+    "salesTags": [],
+    "level1CategoryName": "Bags & Luggage",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "101,410원",
+     "money": {
+      "amount": "101410",
+      "minUnitVal": 101410,
+      "currency": "KRW"
+     },
+     "amountText": "101,410",
+     "sign": "+",
+     "absText": "101,410"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300223092073808.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Varsity Elite Polyester Gym Bags Men's Black & Baltic Sea Blue & Metallic Silver",
+    "categoryName": "Gym Bags",
+    "articleNumber": "IW1856-010",
+    "currency": "KRW",
+    "skuId": 8304565275873808,
+    "level1CategoryId": 48,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20261004/e269d728e008423e8dea8d843b535e0f.jpg",
+    "url": "/product/nike-gym-bags-independent-shoe-compartment-polyester-regular-iw1856-010-8300223092073808",
+    "displayRecommendLabels": [],
+    "contentCategory": 1000797,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300223092073808,
+    "sellDate": 0,
+    "level2CategoryId": 49,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1000797,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "5.5K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "121,170원",
+     "money": {
+      "amount": "121170",
+      "minUnitVal": 121170,
+      "currency": "KRW"
+     },
+     "amountText": "121,170",
+     "sign": "+",
+     "absText": "121,170"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300025731605359.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Zoom Fly 6 Cushioning Breathable Low top Marathon Training Long Distance Running Sprint Running Shoes Men's Green",
+    "categoryName": "Running Shoes",
+    "articleNumber": "FN8454-003",
+    "currency": "KRW",
+    "skuId": 8300494685725359,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251210/4a8f8fe1fb0149a2a96e18e5af32fc74.jpg",
+    "url": "/product/nike-zoom-fly-6-cushioning-and-breathable-low-top-training-for-sprint-and-long-distance-running-shoes-men-s-green-8300025731605359",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300025731605359,
+    "sellDate": 1759248000000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing > Outerwear > Coats & Jackets",
+    "saleTag": "8.6K sold",
+    "level2CategoryName": "Outerwear",
+    "salesTags": [],
+    "level1CategoryName": "Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "111,560원",
+     "money": {
+      "amount": "111560",
+      "minUnitVal": 111560,
+      "currency": "KRW"
+     },
+     "amountText": "111,560",
+     "sign": "+",
+     "absText": "111,560"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300064607555290.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Sportswear FW25 WINDRUNNER Down Jacket Men's",
+    "categoryName": "Down Jackets",
+    "articleNumber": "IB2961-010",
+    "currency": "KRW",
+    "skuId": 8301310763665290,
+    "level1CategoryId": 2,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260401/710c446e98564b60a58db6f308b963eb.jpg",
+    "url": "/product/nike-sportswear-fw25-windrunner-down-jacket-men-s-8300064607555290",
+    "displayRecommendLabels": [],
+    "contentCategory": 12,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300064607555290,
+    "sellDate": 1755187200000,
+    "level2CategoryId": 1002606,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 12,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "4.6K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "137,500원",
+     "money": {
+      "amount": "137500",
+      "minUnitVal": 137500,
+      "currency": "KRW"
+     },
+     "amountText": "137,500",
+     "sign": "+",
+     "absText": "137,500"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300180963996770.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Vomero Plus Running Shoes Men's Low-top White",
+    "categoryName": "Running Shoes",
+    "articleNumber": "HV8150-109",
+    "currency": "KRW",
+    "skuId": 8303761299916770,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260611/112a5c33a2bf4fde8f424f1913493617.jpg",
+    "url": "/product/nike-vomero-plus-running-shoes-men-s-white-8300180963996770",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300180963996770,
+    "sellDate": 1781452800000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "5.2K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "148,290원",
+     "money": {
+      "amount": "148290",
+      "minUnitVal": 148290,
+      "currency": "KRW"
+     },
+     "amountText": "148,290",
+     "sign": "+",
+     "absText": "148,290"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300146874353245.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Vomero Plus Abrasion Resistant Breathable Low top Running Shoes Men's White",
+    "categoryName": "Running Shoes",
+    "articleNumber": "HV8150-110",
+    "currency": "KRW",
+    "skuId": 8303072048323245,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260315/9a73863449a6453093f79f275f0f9f8e.jpg",
+    "url": "/product/nike-vomero-plus-running-shoes-green-lace-up-platform-round-tip-rubber-white-hv8150-110-8300146874353245",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300146874353245,
+    "sellDate": 1751904000000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "17K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "129,230원",
+     "money": {
+      "amount": "129230",
+      "minUnitVal": 129230,
+      "currency": "KRW"
+     },
+     "amountText": "129,230",
+     "sign": "+",
+     "absText": "129,230"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_641444513.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Zoom Fly 6 White Black Magic Ember",
+    "categoryName": "Running Shoes",
+    "articleNumber": "IB6657-108",
+    "currency": "KRW",
+    "skuId": 2468186511,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251210/f99f5382a5d04b4089e645efc5279486.jpg",
+    "url": "/product/nike-zoom-fly-6-white-black-magic-ember-641444513",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 641444513,
+    "sellDate": 1738339200000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "3.6K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "130,900원",
+     "money": {
+      "amount": "130900",
+      "minUnitVal": 130900,
+      "currency": "KRW"
+     },
+     "amountText": "130,900",
+     "sign": "+",
+     "absText": "130,900"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_613758646.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike x Travis Scott ZOOM Field JAXX Breathable Low top Casual Shoes Unisex Beige Blue",
+    "categoryName": "Casual Shoes",
+    "articleNumber": "HQ3072-400",
+    "currency": "KRW",
+    "skuId": 1958586583,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251212/7c964b5a01ef48f8910780ded09f1728.jpg",
+    "url": "/product/jordan-nike-zoom-field-jaxx-travis-scott-leche-blue-613758646",
+    "displayRecommendLabels": [],
+    "contentCategory": 1001189,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 613758646,
+    "sellDate": 1747324800000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1001189,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "5.2K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "109,560원",
+     "money": {
+      "amount": "109560",
+      "minUnitVal": 109560,
+      "currency": "KRW"
+     },
+     "amountText": "109,560",
+     "sign": "+",
+     "absText": "109,560"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300051075444677.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Zoom Fly 6 ZoomX Foam Casual Marathon Running Shoes Men's Blue White",
+    "categoryName": "Running Shoes",
+    "articleNumber": "FN8454-403",
+    "currency": "KRW",
+    "skuId": 8301058157934677,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251209/85a536f37ef74bc18a89612a1a915f8d.jpg",
+    "url": "/product/nike-zoom-fly-6-zoomx-foam-casual-running-shoes-men-s-blue-white-8300051075444677",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300051075444677,
+    "sellDate": 1759248000000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "19K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "110,000원",
+     "money": {
+      "amount": "110000",
+      "minUnitVal": 110000,
+      "currency": "KRW"
+     },
+     "amountText": "110,000",
+     "sign": "+",
+     "absText": "110,000"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_637901564.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Breathable Low top Casual Training City Commuting Running Shoes Men's Beige",
+    "categoryName": "Running Shoes",
+    "articleNumber": "HM6803-101",
+    "currency": "KRW",
+    "skuId": 2399643614,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251209/2992cc4674a84ec59651dbe9f0174f5a.jpg",
+    "url": "/product/nike-vomero-18-summit-white-coconut-milk-637901564",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 637901564,
+    "sellDate": 1740758400000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "1K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "102,300원",
+     "money": {
+      "amount": "102300",
+      "minUnitVal": 102300,
+      "currency": "KRW"
+     },
+     "amountText": "102,300",
+     "sign": "+",
+     "absText": "102,300"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_625366623.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Lunar Force 1 Duckboot Baroque Brown",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "DZ5320-201",
+    "currency": "KRW",
+    "skuId": 2180569994,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251205/8129017347704002b8b1b3a35b05e0a6.jpg",
+    "url": "/product/nike-lunar-force-1-duckboot-baroque-brown-625366623",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 625366623,
+    "sellDate": 1729612800000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "11K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "177,100원",
+     "money": {
+      "amount": "177100",
+      "minUnitVal": 177100,
+      "currency": "KRW"
+     },
+     "amountText": "177,100",
+     "sign": "+",
+     "absText": "177,100"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_59728169.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike X Off White Air Force 1 Mid 'Black'",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "DO6290-001",
+    "currency": "KRW",
+    "skuId": 872483516,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251205/65ce92110a574fddb1ce0d68136cb6d3.jpg",
+    "url": "/product/nike-x-off-white-air-force-1-mid-black-59728169",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 59728169,
+    "sellDate": 1655913600000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing > Outerwear > Coats & Jackets",
+    "saleTag": "64 sold",
+    "level2CategoryName": "Outerwear",
+    "salesTags": [],
+    "level1CategoryName": "Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "100,110원",
+     "money": {
+      "amount": "100110",
+      "minUnitVal": 100110,
+      "currency": "KRW"
+     },
+     "amountText": "100,110",
+     "sign": "+",
+     "absText": "100,110"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_64574235.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Puffer Jackets Men's White Stand Collar Moderate",
+    "categoryName": "Puffer Jackets",
+    "articleNumber": "BV4875-085",
+    "currency": "KRW",
+    "skuId": 905115947,
+    "level1CategoryId": 2,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250402/b4ecf46da605427fba621322d6021bdb.jpg",
+    "url": "/product/nike-puffer-jackets-men-s-white-64574235",
+    "displayRecommendLabels": [],
+    "contentCategory": 9,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 64574235,
+    "sellDate": 1571068800000,
+    "level2CategoryId": 1002606,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 9,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "7.5K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "132,190원",
+     "money": {
+      "amount": "132190",
+      "minUnitVal": 132190,
+      "currency": "KRW"
+     },
+     "amountText": "132,190",
+     "sign": "+",
+     "absText": "132,190"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300092338870512.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Zoom Fly 6 Marathon Running Shoes Men's Lemon",
+    "categoryName": "Running Shoes",
+    "articleNumber": "FN8454-800",
+    "currency": "KRW",
+    "skuId": 8301868895200512,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/cut-img/20261124/90871f99448348e0817f8ecdc78f308b.jpg",
+    "url": "/product/nike-zoom-fly-6-breathable-running-shoes-unisex-lemon-8300092338870512",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300092338870512,
+    "sellDate": 1769875200000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "12K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "172,460원",
+     "money": {
+      "amount": "172460",
+      "minUnitVal": 172460,
+      "currency": "KRW"
+     },
+     "amountText": "172,460",
+     "sign": "+",
+     "absText": "172,460"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300019530412775.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Vomero Plus Breathable Low top ZOOMX Marathon Long Distance Running Sprint Running Shoes Men's White",
+    "categoryName": "Running Shoes",
+    "articleNumber": "IH2268-100",
+    "currency": "KRW",
+    "skuId": 8300372382492775,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251210/d62416eaadac489ba1b423bd9ba94ed0.jpg",
+    "url": "/product/nike-vomero-plus-slip-resistant-abrasion-resistant-low-top-zoomx-marathon-long-distance-running-sprint-running-shoes-8300019530412775",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300019530412775,
+    "sellDate": 1754496000000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "1.3K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "103,400원",
+     "money": {
+      "amount": "103400",
+      "minUnitVal": 103400,
+      "currency": "KRW"
+     },
+     "amountText": "103,400",
+     "sign": "+",
+     "absText": "103,400"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300155599895131.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Zoom Fly 6 Slip Resistant And Breathable Low top Running Shoes Men's Black Red",
+    "categoryName": "Running Shoes",
+    "articleNumber": "IR1995-010",
+    "currency": "KRW",
+    "skuId": 8303253021615131,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260407/47dbc7b19cfa4e8893bae65a5cb0a66c.jpg",
+    "url": "/product/nike-zoom-fly-6-running-shoes-black-lace-up-platform-red-round-tip-ir1995-010-8300155599895131",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300155599895131,
+    "sellDate": 1777564800000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "3.5K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "118,000원",
+     "money": {
+      "amount": "118000",
+      "minUnitVal": 118000,
+      "currency": "KRW"
+     },
+     "amountText": "118,000",
+     "sign": "+",
+     "absText": "118,000"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60998413.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Shox TL Pu Low top Casual Shoes Women's Liquid Silver",
+    "categoryName": "Casual Shoes",
+    "articleNumber": "AR3566-100",
+    "currency": "KRW",
+    "skuId": 882053974,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251225/43df1359b79049ddb6168a455097f833.jpg",
+    "url": "/product/nike-shox-tl-white-silver-women-s-60998413",
+    "displayRecommendLabels": [],
+    "contentCategory": 1001189,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60998413,
+    "sellDate": 1556640000000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1001189,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "45K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "117,700원",
+     "money": {
+      "amount": "117700",
+      "minUnitVal": 117700,
+      "currency": "KRW"
+     },
+     "amountText": "117,700",
+     "sign": "+",
+     "absText": "117,700"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60653636.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4,24-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Air Force 1 Mid \"Triple Black\"",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "CW2289-001",
+    "currency": "KRW",
+    "skuId": 879322364,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251205/6aafa4aa7ff44948867ea31bc9996d95.jpg",
+    "url": "/product/nike-air-force-1-mid-triple-black-60653636",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60653636,
+    "sellDate": 1602691200000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "7.7K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "128,950원",
+     "money": {
+      "amount": "128950",
+      "minUnitVal": 128950,
+      "currency": "KRW"
+     },
+     "amountText": "128,950",
+     "sign": "+",
+     "absText": "128,950"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300151138640778.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike P-6000 Breathable Low-top Running Shoes Men's Blue Gray Ecru",
+    "categoryName": "Running Shoes",
+    "articleNumber": "IU7549-400",
+    "currency": "KRW",
+    "skuId": 8303159140050778,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260326/3da6e7ca589c4d2c8b547529255b5812.jpg",
+    "url": "/product/nike-p-6000-running-shoes-breathable-lace-up-platform-round-tip-rubber-synthetic-leather-iu7549-400-8300151138640778",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300151138640778,
+    "sellDate": 0,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "13K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "167,200원",
+     "money": {
+      "amount": "167200",
+      "minUnitVal": 167200,
+      "currency": "KRW"
+     },
+     "amountText": "167,200",
+     "sign": "+",
+     "absText": "167,200"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_59820898.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike X Off White Air Force 1 Mid 'White'",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "DO6290-100",
+    "currency": "KRW",
+    "skuId": 873080767,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251205/a7d848a5d4de4ce7baf61bce9d2bcdd5.jpg",
+    "url": "/product/nike-x-off-white-air-force-1-mid-white-59820898",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 59820898,
+    "sellDate": 1655913600000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "11K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "126,470원",
+     "money": {
+      "amount": "126470",
+      "minUnitVal": 126470,
+      "currency": "KRW"
+     },
+     "amountText": "126,470",
+     "sign": "+",
+     "absText": "126,470"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300099998266461.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Pegasus 42 Abrasion Resistant Breathable Rebound Running Shoes Men's White Black Green",
+    "categoryName": "Running Shoes",
+    "articleNumber": "IB1873-110",
+    "currency": "KRW",
+    "skuId": 8302038908146461,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260225/68ea1d74eb5844c1b0bef4d0514b8814.jpg",
+    "url": "/product/nike-running-shoes-black-lace-up-platform-road-round-tip-rubber-white-ib1873-110-8300099998266461",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300099998266461,
+    "sellDate": 1777564800000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "1.3K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "150,630원",
+     "money": {
+      "amount": "150630",
+      "minUnitVal": 150630,
+      "currency": "KRW"
+     },
+     "amountText": "150,630",
+     "sign": "+",
+     "absText": "150,630"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300060625224239.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Shox TL Low top Kids Lifestyle Shoes Women's Red",
+    "categoryName": "Casual Shoes",
+    "articleNumber": "IB1087-600",
+    "currency": "KRW",
+    "skuId": 8301244873584239,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251225/d7ee7c98b5af4423b1909ccaf71db9cd.jpg",
+    "url": "/product/nike-shox-tl-series-breathable-casual-long-distance-running-sprint-running-shoes-women-s-red-8300060625224239",
+    "displayRecommendLabels": [],
+    "contentCategory": 1001189,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300060625224239,
+    "sellDate": 1759248000000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1001189,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "6.4K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "125,400원",
+     "money": {
+      "amount": "125400",
+      "minUnitVal": 125400,
+      "currency": "KRW"
+     },
+     "amountText": "125,400",
+     "sign": "+",
+     "absText": "125,400"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300181130526786.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Streakfly 2 Running Shoes Men's Low-top Fir Wood Light Blue Gray/Phantom Gray White/Ice Peach/Dark Blue Black",
+    "categoryName": "Running Shoes",
+    "articleNumber": "HF6416-003",
+    "currency": "KRW",
+    "skuId": 8303764838096786,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260725/f9118033f2dc407ba6b2b97a4a1c0832.jpg",
+    "url": "/product/2-8300181130526786",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300181130526786,
+    "sellDate": 1781452800000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "1.1M sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "130,900원",
+     "money": {
+      "amount": "130900",
+      "minUnitVal": 130900,
+      "currency": "KRW"
+     },
+     "amountText": "130,900",
+     "sign": "+",
+     "absText": "130,900"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60988270.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Air Force 107 LV8 Workboot Cow Leather Utility Classic Retro Style Non-Slip Wear-Resistant Lightweight Breathable Low-Top Skate Shoes Men Wheat",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "CJ9179-200",
+    "currency": "KRW",
+    "skuId": 881975701,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251205/cce47a111e60409ba6e4c1b4ebf0c1d1.jpg",
+    "url": "/product/nike-air-force-1-low-flax-wheat-60988270",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60988270,
+    "sellDate": 1571068800000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "2.1K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "129,800원",
+     "money": {
+      "amount": "129800",
+      "minUnitVal": 129800,
+      "currency": "KRW"
+     },
+     "amountText": "129,800",
+     "sign": "+",
+     "absText": "129,800"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300180035427686.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Vomero Plus Running Shoes Men's Low-top",
+    "categoryName": "Running Shoes",
+    "articleNumber": "HV8150-111",
+    "currency": "KRW",
+    "skuId": 8303744114117686,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260609/3216e2a1d191454c9627740ecb6ef9cd.jpg",
+    "url": "/product/nike-running-shoes-men-s-low-top-8300180035427686",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300180035427686,
+    "sellDate": 1781452800000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "saleTag": "12 sold",
+    "level2CategoryName": "Sports Apparel",
+    "salesTags": [],
+    "level1CategoryName": "Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "104,180원",
+     "money": {
+      "amount": "104180",
+      "minUnitVal": 104180,
+      "currency": "KRW"
+     },
+     "amountText": "104,180",
+     "sign": "+",
+     "absText": "104,180"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_72381933.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Rugby Jerseys Men's Black Moderate",
+    "categoryName": "Rugby Jerseys",
+    "articleNumber": "45NM-00A-9ZF-000",
+    "currency": "KRW",
+    "skuId": 966809842,
+    "level1CategoryId": 2,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250411/88d05ec1a8c44fdcb76592aa0c35987f.jpg",
+    "url": "/product/nfl-soccer-jerseys-men-s-black-72381933",
+    "displayRecommendLabels": [],
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 72381933,
+    "sellDate": 1643644800000,
+    "level2CategoryId": 1002618,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1002781,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Clothing > Outerwear > Coats & Jackets",
+    "saleTag": "9.8K sold",
+    "level2CategoryName": "Outerwear",
+    "salesTags": [],
+    "level1CategoryName": "Apparel",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "115,500원",
+     "money": {
+      "amount": "115500",
+      "minUnitVal": 115500,
+      "currency": "KRW"
+     },
+     "amountText": "115,500",
+     "sign": "+",
+     "absText": "115,500"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_58883653.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Therma FIT Puffer Jacket Winter Men's Black",
+    "categoryName": "Puffer Jackets",
+    "articleNumber": "DD5645-010",
+    "currency": "KRW",
+    "skuId": 866416320,
+    "level1CategoryId": 2,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20250401/4b4008cdc0d343e2a2645750e379d2f6.jpg",
+    "url": "/product/nike-therma-fit-puffer-jacket-winter-men-s-black-58883653",
+    "displayRecommendLabels": [],
+    "contentCategory": 9,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 58883653,
+    "sellDate": 1633017600000,
+    "level2CategoryId": 1002606,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 9,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "4.2K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "119,080원",
+     "money": {
+      "amount": "119080",
+      "minUnitVal": 119080,
+      "currency": "KRW"
+     },
+     "amountText": "119,080",
+     "sign": "+",
+     "absText": "119,080"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300078282896496.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Zoom Fly 6 Support Casual Marathon Running Shoes Men's Black Blue",
+    "categoryName": "Running Shoes",
+    "articleNumber": "IO9572-400",
+    "currency": "KRW",
+    "skuId": 8301577618266496,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251226/ac4b0c412f6e4400b4a580a8b99fb841.jpg",
+    "url": "/product/nike-zoom-fly-6-support-casual-running-shoes-unisex-black-blue-8300078282896496",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300078282896496,
+    "sellDate": 1766592000000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "1K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "115,000원",
+     "money": {
+      "amount": "115000",
+      "minUnitVal": 115000,
+      "currency": "KRW"
+     },
+     "amountText": "115,000",
+     "sign": "+",
+     "absText": "115,000"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300050568593008.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Dragonfly 2 Low-top Casual Running Shoes Men's Orange",
+    "categoryName": "Running Shoes",
+    "articleNumber": "FZ9315-800",
+    "currency": "KRW",
+    "skuId": 8301046310863008,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20261102/b73e4143df9047efa3a19708e26bba12.jpg",
+    "url": "/product/nike-dragonfly-2-casual-running-shoes-men-s-orange-8300050568593008",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300050568593008,
+    "sellDate": 1755619200000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "5.1K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "148,500원",
+     "money": {
+      "amount": "148500",
+      "minUnitVal": 148500,
+      "currency": "KRW"
+     },
+     "amountText": "148,500",
+     "sign": "+",
+     "absText": "148,500"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_61021784.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Shox TL Abrasion-Resistant Breathable Support Low-top Casual Shoes Men's Black",
+    "categoryName": "Casual Shoes",
+    "articleNumber": "AV3595-002",
+    "currency": "KRW",
+    "skuId": 882320927,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251225/9383d81209e749baa196296b2bd8df41.jpg",
+    "url": "/product/nike-shox-tl-black-metallic-hematite-61021784",
+    "displayRecommendLabels": [],
+    "contentCategory": 1001189,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 61021784,
+    "sellDate": 1565798400000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1001189,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "115 sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "189,200원",
+     "money": {
+      "amount": "189200",
+      "minUnitVal": 189200,
+      "currency": "KRW"
+     },
+     "amountText": "189,200",
+     "sign": "+",
+     "absText": "189,200"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300158498590183.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Air Zoom Alphafly Next% 3 Breathable Support Running Shoes Men's White",
+    "categoryName": "Running Shoes",
+    "articleNumber": "IR1817-100",
+    "currency": "KRW",
+    "skuId": 8303310201510183,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260429/65119169340841f4bf59e23fe5c0e8eb.jpg",
+    "url": "/product/nike-air-zoom-alphafly-next-3-running-shoes-unisex-white-8300158498590183",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300158498590183,
+    "sellDate": 1776182400000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "483 sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "125,810원",
+     "money": {
+      "amount": "125810",
+      "minUnitVal": 125810,
+      "currency": "KRW"
+     },
+     "amountText": "125,810",
+     "sign": "+",
+     "absText": "125,810"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300053705677735.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,2,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Shox TL Textile, Synthetic Leather Casual Shoes Unisex Light Blue",
+    "categoryName": "Casual Shoes",
+    "articleNumber": "IH1336-403",
+    "currency": "KRW",
+    "skuId": 8301117326987735,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251225/a91d0ae0d5f94da887a9e1819653f6a6.jpg",
+    "url": "/product/nike-shox-tl-series-casual-training-city-commute-running-shoes-women-s-light-blue-8300053705677735",
+    "displayRecommendLabels": [],
+    "contentCategory": 1001189,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300053705677735,
+    "sellDate": 1759248000000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1001189,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "2.2K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "101,200원",
+     "money": {
+      "amount": "101200",
+      "minUnitVal": 101200,
+      "currency": "KRW"
+     },
+     "amountText": "101,200",
+     "sign": "+",
+     "absText": "101,200"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300187429998445.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Streakfly 2 Running Shoes Men's Low-top Atomic Pink/Racing Blue/Blue Lightning/White",
+    "categoryName": "Running Shoes",
+    "articleNumber": "HF6416-601",
+    "currency": "KRW",
+    "skuId": 8303885913818445,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260731/ad1a7b964d3f43a9844cbd4bcf2e8c88.jpg",
+    "url": "/product/nike-streakfly-2-running-shoes-lace-up-low-top-mesh-round-tip-hf6416-601-8300187429998445",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300187429998445,
+    "sellDate": 1784044800000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "797 sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "188,100원",
+     "money": {
+      "amount": "188100",
+      "minUnitVal": 188100,
+      "currency": "KRW"
+     },
+     "amountText": "188,100",
+     "sign": "+",
+     "absText": "188,100"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300217843037784.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Caitlin 1 Breathable Support Rebound Grip Low-top Basketball Shoes Unisex Red",
+    "categoryName": "Basketball Shoes",
+    "articleNumber": "IH7421-600",
+    "currency": "KRW",
+    "skuId": 8304519540927784,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20261019/56007718134b4cccad6357097e0cef31.jpg",
+    "url": "/product/nike-caitlin-1-basketball-shoes-lace-up-low-top-red-ih7421-600-8300217843037784",
+    "displayRecommendLabels": [],
+    "contentCategory": 31,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300217843037784,
+    "sellDate": 1791907200000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 31,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "2.7K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "108,070원",
+     "money": {
+      "amount": "108070",
+      "minUnitVal": 108070,
+      "currency": "KRW"
+     },
+     "amountText": "108,070",
+     "sign": "+",
+     "absText": "108,070"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300082353661859.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike G.T. Future Basketball Shoes Unisex Gray",
+    "categoryName": "Basketball Shoes",
+    "articleNumber": "FZ5591-002",
+    "currency": "KRW",
+    "skuId": 8301657199601859,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251206/74e0d8a448a24fb581f70b4ee2392591.jpg",
+    "url": "/product/nike-gt-future-rebound-grip-basketball-shoes-unisex-gray-8300082353661859",
+    "displayRecommendLabels": [],
+    "contentCategory": 31,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300082353661859,
+    "sellDate": 1766160000000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 31,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "2K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "101,190원",
+     "money": {
+      "amount": "101190",
+      "minUnitVal": 101190,
+      "currency": "KRW"
+     },
+     "amountText": "101,190",
+     "sign": "+",
+     "absText": "101,190"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300050141837827.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Shox TL Fabric Fashion Cushioning Breathable Support Low top Casual Shoes Unisex Gray",
+    "categoryName": "Casual Shoes",
+    "articleNumber": "AV3595-015",
+    "currency": "KRW",
+    "skuId": 8301037641357827,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260701/48d03edc75e64f929e0a7a7fffa14145.jpg",
+    "url": "/product/nike-shox-tl-series-support-long-distance-running-sprint-running-shoes-unisex-gray-8300050141837827",
+    "displayRecommendLabels": [],
+    "contentCategory": 1001189,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300050141837827,
+    "sellDate": 1756656000000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 1001189,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Luggage & Bags > Backpacks",
+    "saleTag": "48K sold",
+    "level2CategoryName": "Bags",
+    "salesTags": [],
+    "level1CategoryName": "Bags & Luggage",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "171,170원",
+     "money": {
+      "amount": "171170",
+      "minUnitVal": 171170,
+      "currency": "KRW"
+     },
+     "amountText": "171,170",
+     "sign": "+",
+     "absText": "171,170"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_69323208.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Polyester Backpack Backpacks Unisex Black & White",
+    "categoryName": "Backpacks",
+    "articleNumber": "DX9786-100",
+    "currency": "KRW",
+    "skuId": 942607934,
+    "level1CategoryId": 48,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20230612/9135d3d0d6764a658eba33cfc24c7312.jpg",
+    "url": "/product/nike-hoops-elite-32l-backpack-white-gold-black-69323208",
+    "displayRecommendLabels": [],
+    "contentCategory": 50,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 69323208,
+    "sellDate": 1692028800000,
+    "level2CategoryId": 49,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 50,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "13K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "118,800원",
+     "money": {
+      "amount": "118800",
+      "minUnitVal": 118800,
+      "currency": "KRW"
+     },
+     "amountText": "118,800",
+     "sign": "+",
+     "absText": "118,800"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_63214943.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Vomero 5 Abrasion-Resistant Breathable Low-top Casual Training City Commuting Running Shoes Women's White",
+    "categoryName": "Running Shoes",
+    "articleNumber": "FD0884-025",
+    "currency": "KRW",
+    "skuId": 898687083,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251209/11f530794018455aa6673d4d841560bc.jpg",
+    "url": "/product/nike-air-zoom-vomero-5-photon-dust-metallic-silver-women-s-63214943",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 63214943,
+    "sellDate": 1665763200000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "11K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "118,060원",
+     "money": {
+      "amount": "118060",
+      "minUnitVal": 118060,
+      "currency": "KRW"
+     },
+     "amountText": "118,060",
+     "sign": "+",
+     "absText": "118,060"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300181514857898.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike P-6000 Running Shoes Men's Low-top Light Silver Gray/Sail White/Coal Black/Metallic Silver",
+    "categoryName": "Running Shoes",
+    "articleNumber": "IV5761-094",
+    "currency": "KRW",
+    "skuId": 8303772386197898,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260723/b2df74bb3ae84106905fc1e187696fe4.jpg",
+    "url": "/product/nike-p-6000-running-shoes-men-s-low-top-light-silver-gray-sail-white-coal-black-metallic-silver-8300181514857898",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300181514857898,
+    "sellDate": 1781452800000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "400 sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "191,420원",
+     "money": {
+      "amount": "191420",
+      "minUnitVal": 191420,
+      "currency": "KRW"
+     },
+     "amountText": "191,420",
+     "sign": "+",
+     "absText": "191,420"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300213845382459.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Vomero Plus Running Shoes Men's Low-top Black Blue Purple",
+    "categoryName": "Running Shoes",
+    "articleNumber": "IQ6942-001",
+    "currency": "KRW",
+    "skuId": 8304442934642459,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260929/c72edcbe6d6a42c7badd11fc8d77c89e.jpg",
+    "url": "/product/nike-vomero-plus-running-shoes-men-s-low-top-black-blue-purple-8300213845382459",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300213845382459,
+    "sellDate": 0,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "8.6K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "106,510원",
+     "money": {
+      "amount": "106510",
+      "minUnitVal": 106510,
+      "currency": "KRW"
+     },
+     "amountText": "106,510",
+     "sign": "+",
+     "absText": "106,510"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_630756217.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Zoom Fly 6 Fabric Slip Resistant Abrasion Resistant Low top Marathon Training Long Distance Running Shoes",
+    "categoryName": "Running Shoes",
+    "articleNumber": "FN8455-102",
+    "currency": "KRW",
+    "skuId": 2276287611,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251209/6af03091c8954f2880f31d91748f9fe7.jpg",
+    "url": "/product/nike-zoom-fly-6-pale-ivory-crimson-tint-women-s-630756217",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 630756217,
+    "sellDate": 1728921600000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "358K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "142,450원",
+     "money": {
+      "amount": "142450",
+      "minUnitVal": 142450,
+      "currency": "KRW"
+     },
+     "amountText": "142,450",
+     "sign": "+",
+     "absText": "142,450"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60653632.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4,24-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Air Force 1 Mid '07 Triple White",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "CW2289-111",
+    "currency": "KRW",
+    "skuId": 879322324,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251206/b9d3bba20af144e4a46b37688073e7cd.jpg",
+    "url": "/product/nike-air-force-1-mid-07-triple-white-60653632",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60653632,
+    "sellDate": 1602691200000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "360 sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "137,500원",
+     "money": {
+      "amount": "137500",
+      "minUnitVal": 137500,
+      "currency": "KRW"
+     },
+     "amountText": "137,500",
+     "sign": "+",
+     "absText": "137,500"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300103349692275.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Vomero Plus Breathable Rebound Low top Running Shoes Men's Neon Green",
+    "categoryName": "Running Shoes",
+    "articleNumber": "HV8150-702",
+    "currency": "KRW",
+    "skuId": 8302099164352275,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260428/496a368fd48540e18b98fbdbf6e4af65.jpg",
+    "url": "/product/nike-vomero-plus-running-shoes-unisex-neon-green-8300103349692275",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300103349692275,
+    "sellDate": 1773504000000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "270K sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "130,220원",
+     "money": {
+      "amount": "130220",
+      "minUnitVal": 130220,
+      "currency": "KRW"
+     },
+     "amountText": "130,220",
+     "sign": "+",
+     "absText": "130,220"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_60205407.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Air Force 1 Leather Cushioning Mid-top Skateboard Shoes Men's Wheat",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "DJ9158-200",
+    "currency": "KRW",
+    "skuId": 876015356,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251205/fcba0608007943e9938fe65a86a1e78e.jpg",
+    "url": "/product/nike-air-force-1-mid-07-flax-60205407",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 60205407,
+    "sellDate": 1619798400000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "17K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "164,930원",
+     "money": {
+      "amount": "164930",
+      "minUnitVal": 164930,
+      "currency": "KRW"
+     },
+     "amountText": "164,930",
+     "sign": "+",
+     "absText": "164,930"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300091070581069.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Ja 3 Rebound Grip Basketball Shoes Men's Turquoises Green",
+    "categoryName": "Basketball Shoes",
+    "articleNumber": "IQ6754-300",
+    "currency": "KRW",
+    "skuId": 8301838413231069,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260427/4a662d99d41b4f20a472d7a556b5fd03.jpg",
+    "url": "/product/nike-ja-morant-3-slip-resistant-basketball-shoes-unisex-turquoises-green-8300091070581069",
+    "displayRecommendLabels": [],
+    "contentCategory": 31,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300091070581069,
+    "sellDate": 1768838400000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 31,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "6.8K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "101,560원",
+     "money": {
+      "amount": "101560",
+      "minUnitVal": 101560,
+      "currency": "KRW"
+     },
+     "amountText": "101,560",
+     "sign": "+",
+     "absText": "101,560"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_629688826.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Zoom Vomero Roam Mink Brown Medium Olive",
+    "categoryName": "Running Shoes",
+    "articleNumber": "FV2295-201",
+    "currency": "KRW",
+    "skuId": 2256470547,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251209/63c4444c65ef4715b41bccccae6a37f9.jpg",
+    "url": "/product/nike-zoom-vomero-roam-mink-brown-medium-olive-629688826",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 629688826,
+    "sellDate": 1730390400000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "13K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "132,550원",
+     "money": {
+      "amount": "132550",
+      "minUnitVal": 132550,
+      "currency": "KRW"
+     },
+     "amountText": "132,550",
+     "sign": "+",
+     "absText": "132,550"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300155711571045.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Ja 3 Rebound Grip Low top Basketball Shoes Men's Yellow",
+    "categoryName": "Basketball Shoes",
+    "articleNumber": "HF2794-702",
+    "currency": "KRW",
+    "skuId": 8303255343631045,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20260506/30dd3a2186444043bd1d7adfee9842cf.jpg",
+    "url": "/product/nike-ja-morant-3-basketball-shoes-unisex-yellow-8300155711571045",
+    "displayRecommendLabels": [],
+    "contentCategory": 31,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300155711571045,
+    "sellDate": 1778083200000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 31,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "5K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "100,100원",
+     "money": {
+      "amount": "100100",
+      "minUnitVal": 100100,
+      "currency": "KRW"
+     },
+     "amountText": "100,100",
+     "sign": "+",
+     "absText": "100,100"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_629856040.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Shox R4 Breathable Low top Casual City Commuting Running Shoes Men's Silver Black",
+    "categoryName": "Running Shoes",
+    "articleNumber": "HQ1988-002",
+    "currency": "KRW",
+    "skuId": 2259482822,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251209/f812556179b84ef29f457aa44906a1cf.jpg",
+    "url": "/product/nike-shox-r4-black-metallic-silver-2025-629856040",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 629856040,
+    "sellDate": 1733500800000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "56 sold",
+    "level2CategoryName": "Trendy Sneakers & Casual Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "195,800원",
+     "money": {
+      "amount": "195800",
+      "minUnitVal": 195800,
+      "currency": "KRW"
+     },
+     "amountText": "195,800",
+     "sign": "+",
+     "absText": "195,800"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300159466368405.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike X Union LA Dunk Suede Skateboard Shoes Unisex Light Brown",
+    "categoryName": "Skate Shoes",
+    "articleNumber": "IF7380-200",
+    "currency": "KRW",
+    "skuId": 8303327135918405,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20261024/58f912ebb0d44461b85fc36afaed55b6.jpg",
+    "url": "/product/nike-x-union-la-dunk-skateboard-shoes-unisex-green-8300159466368405",
+    "displayRecommendLabels": [],
+    "contentCategory": 38,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300159466368405,
+    "sellDate": 1786723200000,
+    "level2CategoryId": 35,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 38,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "69K sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "126,980원",
+     "money": {
+      "amount": "126980",
+      "minUnitVal": 126980,
+      "currency": "KRW"
+     },
+     "amountText": "126,980",
+     "sign": "+",
+     "absText": "126,980"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_628643094.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Zoom Fly 6 Fabric Slip Resistant Support Rebound Low top Carbon Plate Marathon Training Long Distance Running",
+    "categoryName": "Running Shoes",
+    "articleNumber": "FN8454-001",
+    "currency": "KRW",
+    "skuId": 2239977068,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251209/9cc24bc1709a4a098ab22a9e12e7e719.jpg",
+    "url": "/product/nike-zoom-fly-6-black-smoke-grey-628643094",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 628643094,
+    "sellDate": 1723651200000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   },
+   {
+    "googleProductCategory": "Apparel & Accessories > Shoes",
+    "saleTag": "513 sold",
+    "level2CategoryName": "Athletic Shoes",
+    "salesTags": [],
+    "level1CategoryName": "Shoes",
+    "minSpuPrice": {
+     "symbol": "KRW",
+     "localizedDisplayText": "130,900원",
+     "money": {
+      "amount": "130900",
+      "minUnitVal": 130900,
+      "currency": "KRW"
+     },
+     "amountText": "130,900",
+     "sign": "+",
+     "absText": "130,900"
+    },
+    "language": "en",
+    "acm": "1.srh.spuid_8300016810655035.0.游客组.sc_kr|trans|product-st_0-os_pc-reg_KR-lan_en-cn_0-rid_d7b2fd3e79cd4d30-lev_unknown-acn_0,2,4-osc_kr|trans|product-ts_1795779410375",
+    "favoriteStatus": 0,
+    "title": "Nike Vomero Plus Mesh Breathable Low top Running Shoes Men's White",
+    "categoryName": "Running Shoes",
+    "articleNumber": "HV8150-102",
+    "currency": "KRW",
+    "skuId": 8300320608615035,
+    "level1CategoryId": 29,
+    "brandName": "Nike",
+    "logoUrl": "https://cdn-img.poizonapp.com/pro-img/origin-img/20251210/4d156bc181ab40e68c7bc97cfc8f547f.jpg",
+    "url": "/product/nike-vomero-plus-white-8300016810655035",
+    "displayRecommendLabels": [],
+    "contentCategory": 33,
+    "tradingRoles": [
+     0,
+     1
+    ],
+    "brandId": 144,
+    "spuId": 8300016810655035,
+    "sellDate": 1754496000000,
+    "level2CategoryId": 30,
+    "labelModel": {
+     "id": 78,
+     "labelName": "trends"
+    },
+    "region": "KR",
+    "categoryId": 33,
+    "status": 1
+   }
+  ],
+  "searchAcmResp": "{\"searchExperienceOptimizeExpValue\":\"1\"}",
+  "aggTotalText": "1.5K",
+  "notFirstSearchNoResult": "No results found. Check out other options!",
+  "filterTagList": [],
+  "fallBackSpuListTitle": "RECOMMENDED"
+ },
+ "status": 200
+}
