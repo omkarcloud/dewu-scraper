@@ -195,12 +195,18 @@ def fetch_search(query, page, limit, sort, filters, language=None):
 
 
 def fetch_category(category, page, limit, sort, filters, language=None):
+    """One page of a category. By id: the list call with the category as its
+    filter (scene 2), as the site's category tabs send it. By link: the call
+    of the category's own page (the v2 list), which also names the category.
+    The v2 list keys a category by its page path only: an id sent there, or a
+    path it does not know, answers its default list (Sneakers) with no
+    category (2026-11-28: 500000369 Basketball came back as Sneakers)."""
     body = _listing_body(page, limit, sort, filters)
-    body.update({"frontCategoryIds": [category["id"]] if category["id"] else [],
-                 "url": category["path"] or "/category/" + str(category["id"])})
     if category["id"]:
-        body["scene"] = 2
-    return _post(CATEGORY_API, body, f"category {category['id'] or category['slug']}", language, listing=True)
+        body.update({"scene": 2, "frontCategoryIds": [category["id"]]})
+        return _post(SEARCH_API, body, f"category {category['id']}", language, listing=True)
+    body.update({"frontCategoryIds": [], "url": category["path"]})
+    return _post(CATEGORY_API, body, f"category {category['slug']}", language, listing=True)
 
 
 def fetch_details(product, language=None):

@@ -65,7 +65,9 @@ def resolve_category(value):
         if not match or not match.group(1):
             raise ValueError(CATEGORY_HELP)
         slug = match.group(1)
-        return {"id": int(slug) if slug.isdigit() else None, "slug": slug, "path": "/category/" + slug}
+        if slug.isdigit() and CATEGORY_ID_RE.match(slug):     # /category/500000091: the id, listed as one
+            return {"id": int(slug), "slug": None, "path": None}
+        return {"id": None, "slug": slug, "path": "/category/" + slug}
     if CATEGORY_ID_RE.match(value):
         return {"id": int(value), "slug": None, "path": None}
     raise ValueError(CATEGORY_HELP)

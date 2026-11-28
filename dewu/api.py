@@ -34,19 +34,26 @@ def products_search(**data):
     return cached_call("dewu.search", data, _products_search, ttl.LISTING_CACHE)
 
 
+def _category_has_products(category_id, language):
+    """True when the category lists anything with no filter: a filtered page
+    of a real category may be empty, an unknown category always is."""
+    payload = fetch_category({"id": category_id, "slug": None, "path": None}, 1, 1, (0, 1), [], language)
+    return bool(((payload.get("data") or {}).get("spuList")))
+
+
 def _categories_products(**data):
-    category = data["category"]
-    if category["id"] and not category["path"]:
-        probe = fetch_search("nike", 1, 1, (0, 1), [{"key": "frontCategoryIds", "values": [str(category["id"])]}],
-                             data.get("language"))
-        probe_data = (probe.get("data") or {})
-        if not probe_data.get("spuList") and not probe_data.get("searchTracer") and category["id"] != 500000091:
+    category, language = data["category"], data.get("language")
+    payload = fetch_category(category, data["page"], data["limit"], _sort(data), _filters(data), language)
+    if category["id"]:
+        parsed = parsers.parse_category_by_id(payload, category["id"], data["page"], data["limit"])
+        if data["page"] == 1 and not parsed["results"] and (
+                not _filters(data) or not _category_has_products(category["id"], language)):
             raise DewuNotFound(f"category {category['id']} not found")
-    payload = fetch_category(category, data["page"], data["limit"], _sort(data), _filters(data),
-                             data.get("language"))
-    parsed = parsers.parse_category(payload, data["page"], data["limit"])
-    if data["page"] == 1 and not parsed["results"] and not parsed["category"]["id"]:
-        raise DewuNotFound(f"category {category['id'] or category['slug']} not found")
+    else:
+        parsed = parsers.parse_category(payload, data["page"], data["limit"])
+        if not parsed["category"]["id"]:
+            # the site answers a page path it does not know with its default list (Sneakers) and no category
+            raise DewuNotFound(f"category {category['path']} not found")
     return {"sort": data["sort"], **parsed}
 
 

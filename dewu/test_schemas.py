@@ -31,6 +31,9 @@ def test_resolve_category():
     assert refs.resolve_category("500000091") == {"id": 500000091, "slug": None, "path": None}
     assert refs.resolve_category("https://www.poizon.com/category/sneakers") == {
         "id": None, "slug": "sneakers", "path": "/category/sneakers"}
+    # a link that names the id is listed by the id: the page call does not know /category/<id>
+    assert refs.resolve_category("https://www.poizon.com/category/500000369") == {
+        "id": 500000369, "slug": None, "path": None}
     with pytest.raises(ValueError):
         refs.resolve_category("https://example.com/category/sneakers")
 

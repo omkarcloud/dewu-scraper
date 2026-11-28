@@ -1,4 +1,5 @@
 """Focused transport taxonomy tests for Dewu's HTTP-200 error answers."""
+import json
 import os
 import sys
 
@@ -82,6 +83,29 @@ def test_details_with_the_product_block_pass(monkeypatch):
     assert fetch.fetch_details("60672682") is payload
     # the lists and the reviews carry no such block and are not asked for one
     assert fetch.fetch_reviews("60672682", 1, 20) is payload
+
+
+class _Recorder(_Session):
+    def __init__(self, payload):
+        super().__init__(payload)
+        self.url = self.body = None
+
+    def post(self, *args, **kwargs):
+        self.url, self.body = args[0], json.loads(kwargs["data"])
+        return super().post(*args, **kwargs)
+
+
+def test_category_by_id_is_the_list_call_and_by_link_the_page_call(monkeypatch):
+    # the page call keys a category by its path only: an id sent there answers Sneakers (2026-11-28)
+    session = _Recorder({"code": 200, "data": {}})
+    monkeypatch.setattr(fetch, "_session", lambda: session)
+    monkeypatch.setattr(fetch, "_retrying", lambda fn: fn())
+    fetch.fetch_category({"id": 500000369, "slug": None, "path": None}, 1, 60, (0, 1), [])
+    assert session.url == fetch.SEARCH_API
+    assert session.body["scene"] == 2 and session.body["frontCategoryIds"] == [500000369] and "url" not in session.body
+    fetch.fetch_category({"id": None, "slug": "basketball", "path": "/category/basketball"}, 1, 60, (0, 1), [])
+    assert session.url == fetch.CATEGORY_API
+    assert session.body["url"] == "/category/basketball" and session.body["frontCategoryIds"] == []
 
 
 def test_language_header_per_call(monkeypatch):

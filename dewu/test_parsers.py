@@ -106,6 +106,35 @@ def test_product_shoes_full_details():
     assert "<span" not in product["delivery"]["estimate"]
 
 
+def test_category_by_id_has_the_keys_of_a_category_page():
+    # the list call (scene 2) answers in the search shape and names no category
+    result = parsers.parse_category_by_id(load("search_nike.json"), 500000369, 1, 60)
+    assert result["category"] == {"id": 500000369, "name": None, "link": None, "title": None, "description": None}
+    assert len(result["results"]) == 60 and result["pagination"]["total_pages"] == 20
+    assert set(result) == set(parsers.parse_category(load("category_sneakers.json"), 1, 60))
+    markers = [(facet["key"], facet["module"]) for facet in result["facets"]]
+    assert len(markers) == len(set(markers))
+
+
+def test_size_guide_images_are_read_from_their_groups():
+    # the site sends groups of images, each with a title (65693982, 2026-11-28); the links were null before
+    payload = load("product_shoes.json")
+    payload["data"]["sizeImageList"] = [{"title": "DIMENSIONS & CAPACITY", "images": [
+        {"url": "https://cdn.poizon.com/algo/commodity-image-synthesis/81b1d3ac_cm.png", "width": 938, "height": 533}]}]
+    assert parsers.parse_product(payload)["size_guide_images"] == [{
+        "link": "https://cdn.poizon.com/algo/commodity-image-synthesis/81b1d3ac_cm.png", "width": 938, "height": 533,
+        "color_style": None, "is_model_wear": None}]
+
+
+def test_no_date_placeholder_is_null():
+    # 628264730 and 8300069701390891 answer -28800000 / "1970.01.01": 1970-01-01 in China time, no release date
+    payload = load("product_shoes.json")
+    detail = payload["data"]["buyDialogModel"]["detail"]
+    detail["sellDateTimestamp"], detail["sellDate"] = -28800000, "1970.01.01"
+    product = parsers.parse_product(payload)
+    assert product["release_date"] is None and product["release_month"] is None
+
+
 def test_product_jewelry_sparse_media_and_rating():
     product = parsers.parse_product(load("product_jewelry.json"))
     assert product["id"] == 60900979 and product["brand"]["name"] == "Swarovski"

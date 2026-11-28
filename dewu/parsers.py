@@ -40,8 +40,9 @@ def _money(node):
 
 
 def _epoch_day(value):
+    # the site's "no date" is 1970-01-01 in China time (-28800000, sellDate "1970.01.01"), never a release
     milliseconds = to_int(value)
-    if not milliseconds:
+    if not milliseconds or milliseconds <= 0:
         return None
     try:
         return datetime.fromtimestamp(milliseconds / 1000, timezone(timedelta(hours=8))).date().isoformat()
@@ -175,6 +176,20 @@ def parse_search(payload, page, limit):
     rows = as_list(data.get("spuList"))
     return {
         "results": [parse_product_row(row) for row in rows],
+        "facets": _unique_facets(parse_facets(as_list(data.get("facetPanel")) + as_list(data.get("facetList")))),
+        "available_sorts": parse_sorts(data),
+        "aggregate_total": count(data.get("aggTotal")),
+        "pagination": _pagination(data, page, limit),
+    }
+
+
+def parse_category_by_id(payload, category_id, page, limit):
+    """A category listed by its id (the list call, scene 2), with the keys of
+    parse_category. That call names no category, so only its id is known."""
+    data = as_dict(as_dict(payload).get("data"))
+    return {
+        "category": {"id": category_id, "name": None, "link": None, "title": None, "description": None},
+        "results": [parse_product_row(row) for row in as_list(data.get("spuList"))],
         "facets": _unique_facets(parse_facets(as_list(data.get("facetPanel")) + as_list(data.get("facetList")))),
         "available_sorts": parse_sorts(data),
         "aggregate_total": count(data.get("aggTotal")),
@@ -359,7 +374,7 @@ def parse_product(payload):
         "detail_images": [_image(image) for image in as_list(data.get("detailImageList"))],
         "price": _money(data.get("price")),
         "release_date": _epoch_day(detail.get("sellDateTimestamp")),
-        "release_month": _text(detail.get("sellDate")),
+        "release_month": None if (_text(detail.get("sellDate")) or "").startswith("1970") else _text(detail.get("sellDate")),
         "region": _text(detail.get("areaName")),
         "language": _text(detail.get("language")),
         "gender": _text(detail.get("gender")),
@@ -392,7 +407,9 @@ def parse_product(payload):
             "return_policy_link": refs.absolute_link(g(data, "easyReturnInfo", "jumpUrl")),
             "is_shipping_protection_available": bool(g(data, "shipProtectionInfo", "support")),
         },
-        "size_guide_images": [_image(image) for image in as_list(data.get("sizeImageList"))],
+        # sizeImageList holds groups ({"title": "DIMENSIONS & CAPACITY", "images": [{url, width, height}]}, 65693982)
+        "size_guide_images": [_image(image) for group in as_list(data.get("sizeImageList"))
+                              for image in (as_list(as_dict(group).get("images")) or [group])],
         "payment_methods": text_list(data.get("paymentMethods")),
         "support": _text(g(data, "shoppingAtEase", "content")),
         "status": to_int(detail.get("status")),
